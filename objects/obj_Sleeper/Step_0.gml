@@ -26,7 +26,7 @@ if bossPassiveAttackDelay[1] <= 0 and bossPassiveAttackCooldown[1] <= 0 {
     boss_radius = 0;
     
 if bossPassiveAttack[1] = 1 {
-	scr_Boss_Stretch("Horizontal", 0.4);
+	scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 	
     bullet_count = 18;
     bullet_spread = 360 / bullet_count;

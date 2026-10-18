@@ -70,7 +70,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		scr_Jump_Movement_v2(4);	
 		
 		if pattern_count = 1 {
-			scr_Boss_Stretch("Horizontal", 0.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 			attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(direction, 30)
 			attack_stats.bullet_count = 2;
 			attack_stats.bullet_spread = 180;
@@ -88,7 +88,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		scr_Jump_Movement_v2(8);
 		
 		if pattern_count = 1 {
-			scr_Boss_Stretch("Horizontal", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1);
 			attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(45, 5)
 			attack_stats.bullet_count = 4;
 			attack_stats.bullet_spread = 90;
@@ -122,7 +122,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		scr_Jump_Movement_v2(6);	
 		
 		if pattern_count = 1 {
-			scr_Boss_Stretch("Horizontal", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1);
 			attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(270, 30)
 			attack_stats.bullet_count = 2;
 			attack_stats.bullet_spread = 180;

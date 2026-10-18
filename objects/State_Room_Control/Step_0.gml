@@ -1,11 +1,10 @@
-
 if instance_number(obj_Item_Parent) = 0 and global.bosscount <= 1 and bossSpawn < 1 {
 
 
-	var difficulty = global.floor[global.currentroom,24];
-	var boss = global.floor[global.currentroom,21];
-	var champ = global.floor[global.currentroom,22];
-	var boost = global.floor[global.currentroom,23];
+	var difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY];
+	var boss = global.floor[global.currentroom,FLOOR_VALUES.BOSS];
+	var champ = global.floor[global.currentroom,FLOOR_VALUES.CHAMPION];
+	var boost = global.floor[global.currentroom,FLOOR_VALUES.BOSS_BOOST];
 
 	scr_Boss_Summon(boss,champ,boost,difficulty);
 	
@@ -29,16 +28,16 @@ if global.bosscount < 1 and (bossSpawn = 1) {
         
         fieldSpawn = 1;
 		
-        global.floor[global.currentroom,0] = "Normal"
+        global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Normal"
         
     } else {
 	    if instance_number(obj_Item_Parent) = 0 {
-	        global.floor[global.currentroom,0] = "Normal"
+	        global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Normal"
 	    }
     }   
 
 	if instance_number(obj_Item_Parent) = 0 {
-	    global.floor[global.currentroom,0] = "Normal"
+	    global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Normal"
 	}
 }
 

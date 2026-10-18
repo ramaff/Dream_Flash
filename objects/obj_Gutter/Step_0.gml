@@ -179,7 +179,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_speed = bossbulletspeed * 2.5;
         bullet_type = obj_Basic_Bullet;
@@ -206,7 +206,7 @@ if bossActiveAttackDelay[1] <= 0 {
     }
     
     if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical",0.25);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.25);
 		
         minion_count = 4;
         minion_type = obj_Spooked_Ghoul;
@@ -239,7 +239,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if (bossPatternCount mod 10 = 0) and (whit = 1) {
 			
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 			
 			bullet_speed = bossbulletspeed * 2.5;
 	        bullet_type = obj_Basic_Bullet;
@@ -293,7 +293,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		//if (ghit = 1 and state = states.normal) {
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 1.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1.3);
 			scr_Screen_Shake(10,5);
 			
 			bullet_speed = bossbulletspeed * 2.5;
@@ -346,7 +346,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if (bossPatternCount mod 10 = 0) and (whit = 1) {
 			
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 			
 			if champ = 0 {
 				bullet_speed = bossbulletspeed * 2.5;

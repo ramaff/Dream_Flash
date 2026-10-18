@@ -3,7 +3,5 @@
 
 // Make a color from an array of integers
 function scr_Color_From_Array(_color){
-
 	return make_color_rgb(_color[0], _color[1], _color[2])
-
 }

@@ -3,8 +3,6 @@
 
 	with obj_Item_Parent {
 		stacks++;
-		
-		scr_Stat_Item_Extra_Stats(stacks)
 	}
 	
 	instance_destroy();

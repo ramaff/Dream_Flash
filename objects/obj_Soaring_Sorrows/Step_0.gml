@@ -295,7 +295,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternsCooldown[1] <= 0 and bossPatternsCount[1] > 0 {
         
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
         bullet_type = obj_Phase_Bullet;
         bullet_sprite = spr_Glowy_Enemy_Shot;
@@ -320,7 +320,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternsCooldown[1] <= 0 and bossPatter
     }
 	
     if bossActiveAttack[1] = 2 { 
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
         bullet_type = obj_Phase_Bullet;
         bullet_sprite = spr_Glowy_Enemy_Shot;
@@ -349,7 +349,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternsCooldown[1] <= 0 and bossPatter
         scr_Just_Shoot();
     }
     if bossActiveAttack[1] = 3 { 
-		scr_Boss_Stretch("Horizontal", 0.04);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.04);
 		
         bullet_type = obj_Phase_Bullet;
         bullet_sprite = spr_Glowy_Enemy_Shot;
@@ -377,7 +377,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternsCooldown[1] <= 0 and bossPatter
 		
     }
     if bossActiveAttack[1] = 4 { 
-		scr_Boss_Stretch("Horizontal", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.15);
 		
         bullet_type = obj_Echolocation_Shot;
         bullet_sprite = spr_Soaring_Echo;
@@ -430,7 +430,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternsCooldown[1] <= 0 and bossPatter
 		
 		
 		if frac(bossPatternsCount[1] / 35) = 0 {
-			scr_Boss_Stretch("Horizontal", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 			
 			bullet_power = bosspower;
 			bullet_type = obj_Phase_Bullet;
@@ -471,7 +471,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternsCooldown[1] <= 0 and bossPatter
     
         if bossPatternsCount[1] < 330 {
 			if bossPatternsCount[1] mod 10 = 0 {
-				scr_Boss_Stretch("Horizontal", 0.1);	
+				scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);	
 			}
 			
 			bullet_direction = -bossPatternDirection + image_angle - 90 + (-0.1 + random(0.2)) / bossaccuracy;
@@ -505,7 +505,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternsCooldown[1] <= 0 and bossPatter
         }
 		
 		if frac(bossPatternsCount[1] / 100) = 0 {
-			scr_Boss_Stretch("Horizontal", 0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.15);
 			
 			bullet_power = bosspower;
 			bullet_type = obj_Arcane_Echo;

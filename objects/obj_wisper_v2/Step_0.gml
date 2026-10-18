@@ -51,7 +51,7 @@ scr_Default_Attack_Settings();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 
 		bullet_type = obj_Smart_Home_Bullet;
 		bullet_sprite = spr_Glowy_Teal_Shot;
@@ -75,7 +75,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 2 {
 		
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 			
 		bullet_sprite = spr_Big_Glowy_Green_Shot
 		bullet_type = obj_Whisper_Strike_Bullet;
@@ -101,7 +101,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 3 {
 		
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 			
 		bullet_sprite = spr_Big_Glowy_Shot
 		bullet_type = obj_Whisper_Mine_Bullet;
@@ -139,7 +139,7 @@ if currentphase = finalphase and split = 0 {
         global.bosscount += 1;
 		scr_Boss_Stats_Setup(2);
 		scr_Boss_Height_Setup(80);
-		difficulty = global.floor[global.currentroom,24] / 2;
+		difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY] / 2;
 		
 		death_sprite = spr_wisper_v2_ko;
 		boss_palette = spr_wisper_v2_palette;
@@ -160,7 +160,7 @@ if currentphase = finalphase and split = 0 {
         global.bosscount += 1;
 		scr_Boss_Stats_Setup(2);
 		scr_Boss_Height_Setup(80);
-		difficulty = global.floor[global.currentroom,24] / 2;
+		difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY] / 2;
 		death_sprite = spr_wisper_v2_ko;
 		boss_palette = spr_wisper_v2_palette;
 		boss_palette_index = 0;

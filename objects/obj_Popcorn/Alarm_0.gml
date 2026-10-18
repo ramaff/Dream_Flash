@@ -14,7 +14,7 @@
 bossattack = 1;
 
 if bossattack = 1 {
-	scr_Boss_Stretch("Horizontal", 0.5);
+	scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
     bullet_count = 1;
     scr_Soul_Shoot();
 }

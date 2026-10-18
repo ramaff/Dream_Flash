@@ -77,7 +77,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
         bullet_count = 16;
         bullet_spread = 360 / bullet_count;
@@ -94,7 +94,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = -5;
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
         minion_count = 2;
         minion_type = obj_Scary_Heart;
@@ -125,7 +125,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
         bullet_count = 1;
         var startspeed = 2.1 + random(0.15);
@@ -148,7 +148,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		*/
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
         bullet_direction = random(360);
         bullet_count = 6;
@@ -174,16 +174,16 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Vertical", 0.05);	
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.05);	
 		}
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 			bullet_count = 16;
 			bullet_spread = 360 / bullet_count;
 			scr_Just_Shoot();
 		}
 		if bossPatternCount mod 20 = 0 {
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 			bullet_count = 8;
 			bullet_spread = 360 / bullet_count;
 			scr_Just_Shoot();

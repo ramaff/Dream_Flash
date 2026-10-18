@@ -65,7 +65,7 @@ scr_default_attack_settings_v2();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 30)
 		attack_stats.bullet_sprite = "spr_dark_bullet_v2"
@@ -105,7 +105,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	 if active_attack = 3 {
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(patternDirection, 60)
 		attack_stats.bullet_sprite = "spr_dark_bullet_v2"

@@ -128,7 +128,7 @@ scr_Default_Attack_Settings();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Horizontal", 0.5);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 		
 		bullet_count = 4;
 		bullet_spread = 90;
@@ -175,7 +175,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
 		bullet_sprite = choose(spr_Glowy_Enemy_Shot, spr_Glowy_Blue_Shot, spr_Glowy_Green_Shot, spr_Glowy_Yellow_Shot, spr_Glowy_Pink_Shot)
 		
@@ -198,7 +198,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 3 {
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 		boss_xoffset = 0;
 		boss_yoffset = -40;
@@ -284,7 +284,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 5 {
 		
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 		if !scr_Over_Minion_Count(2) {
 		

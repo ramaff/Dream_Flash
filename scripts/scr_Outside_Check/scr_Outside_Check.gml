@@ -18,7 +18,4 @@ function scr_Outside_Check() {
 	    x = clamp(x,(room_width / 2) - ((global.roomSizeX / 2) - abs(yval)),(room_width / 2) + ((global.roomSizeY / 2) - abs(yval)));
 	    y = clamp(y,(room_height / 2) - ((global.roomSizeY / 2) - abs(xval)),(room_height / 2) + ((global.roomSizeX / 2) - abs(xval)));
 	}
-
-
-
 }

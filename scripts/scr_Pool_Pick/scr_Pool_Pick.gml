@@ -9,15 +9,6 @@ function scr_Pool_Pick(pool){
 	ds_list_shuffle(pool);
 	itemtype = ds_list_find_value(pool, 0);
 	ds_list_delete(pool, 0);
-	//show_debug_message(pool)
-	//itemtype = variable_struct_get(pool, 0);
-	//variable_struct_remove(pool, 0);
 	
 	return itemtype;
-	/*
-	if array_length(pool) > 0 {
-		itemtype = pool[0];
-		array_delete(pool, 0, 1);
-		return itemtype;
-	} */
 }

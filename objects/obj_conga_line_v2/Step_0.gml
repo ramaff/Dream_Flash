@@ -104,7 +104,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count = 1 {
 			image_index = 11;
-			scr_Boss_Stretch("Horizontal", 1)
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1)
 			attack_stats.bullet_direction = direction
 			attack_stats.bullet_sprite = "spr_red_bullet_v2"
 			attack_stats.bullet_count = 2;
@@ -131,7 +131,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count = 1 {
 			image_index = 7;
-			scr_Boss_Stretch("Horizontal", 1)
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1)
 			attack_stats.bullet_direction = direction
 			attack_stats.bullet_sprite = "spr_red_bullet_v2"
 			attack_stats.bullet_count = 6;

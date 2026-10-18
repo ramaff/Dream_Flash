@@ -50,7 +50,7 @@ scr_default_attack_settings_v2();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 360)
 		attack_stats.bullet_type = "obj_decreasing_homing_spike_trail"
@@ -67,7 +67,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 2 {
 	
-		scr_Boss_Stretch("Vertical", 0.5);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.5);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(pattern_direction, 10)
 		attack_stats.bullet_type = "obj_normal_mallet_bullet"
@@ -85,7 +85,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 3 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 360)
 		attack_stats.bullet_type = "obj_hammer_hole"

@@ -56,7 +56,7 @@ with instance_create_depth(_xx,_yy,0,obj_sleep_hound) {
 			
 	champ = other.champ;
 	boost = other.boost;
-	difficulty = global.floor[global.currentroom,24];
+	difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY];
 }
 
 hound = _ct;

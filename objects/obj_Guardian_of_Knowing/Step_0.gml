@@ -183,7 +183,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 1 {
 		
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		}
 		
         bullet_direction = patterndirection + (-120 + random(120)) / bossaccuracy;
@@ -203,7 +203,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
 	if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
 		bullet_type = obj_Knowledge_Ball;
 		bullet_sprite = spr_Knowledge_Ball;
@@ -222,7 +222,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 3 {
 		if bossPatternCount mod 20 = 0 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		}
 		
         if frac(bossPatternCount / 18) = 0 {

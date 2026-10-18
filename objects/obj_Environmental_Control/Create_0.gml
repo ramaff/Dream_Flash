@@ -22,8 +22,8 @@ with instance_create_depth(room_width / 2,room_height / 2, 0,obj_LightS) {
 
 var h2 = 0;
 
-properSize = global.floor[global.currentroom,3];
-properBG = global.floor[global.currentroom,4];
+properSize = global.floor[global.currentroom,FLOOR_VALUES.SIZE];
+properBG = global.floor[global.currentroom,FLOOR_VALUES.BACKGROUND];
 
 var _bg = sprite_get_name(properBG) 
 		
@@ -41,8 +41,8 @@ var _large_bgs = {
 	"spr_dungeon_brick_g": spr_dungeon_brick_g_xl,
 }
 		
-if global.floor[global.currentroom, 3] >= 1280 and variable_struct_exists(_large_bgs, _bg) {
-	global.floor[global.currentroom,4] = variable_struct_get(_large_bgs, _bg);
+if global.floor[global.currentroom, FLOOR_VALUES.SIZE] >= 1280 and variable_struct_exists(_large_bgs, _bg) {
+	global.floor[global.currentroom, FLOOR_VALUES.BACKGROUND] = variable_struct_get(_large_bgs, _bg);
 }
 
 xx = (room_width / 2);
@@ -60,7 +60,7 @@ deeper_layer = instance_create_depth(x, y, 1000000, obj_background_drawing);
 
 deep_layer = instance_create_depth(x, y, 10000, obj_background_drawing);
 	
-var roomBG = global.floor[global.currentroom,4];
+var roomBG = global.floor[global.currentroom,FLOOR_VALUES.BACKGROUND];
 var bgType = "Flash";
 
 ground = roomBG

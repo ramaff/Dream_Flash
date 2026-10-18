@@ -1,27 +1,24 @@
 function scr_Recollect_Item_Store() {
 	//within the Item Status Store
-
-	//recollection[0,0] = 0;
-
-	for(i = 1; i <= 999; i++) {
+	for(var i = 1; i <= 999; i++) {
 	    global.recollectionWeap[i] = 0;
 	}
 	global.recollectionWeap[1] = 2;
 
-	for(i = 1; i <= 999; i++) {
+	for(var i = 1; i <= 999; i++) {
 	    global.recollectionFloorWeap[i] = 0;
 	}
 
-	for(i = 1; i <= 200; i++) {
+	for(var i = 1; i <= 200; i++) {
 	    global.recollectionBoss[i] = 0;
 	}
 	
-	for(i = 1; i <= 20; i++) {
+	for(var i = 1; i <= 20; i++) {
 	    global.recollectionState[i] = 0;
 	}
 	global.recollectionStateUnlocked = 0;
 	
-	for(i = 1; i <= 49; i++) {
+	for(var i = 1; i <= 49; i++) {
 	    global.recollectionA[i] = 0;
 	    global.recollectionB[i] = 0;
 	    global.recollectionC[i] = 0;
@@ -51,7 +48,5 @@ function scr_Recollect_Item_Store() {
 		global.recollectionXB[i] = 0;
 		global.recollectionXC[i] = 0;
 	}
-
-
 
 }

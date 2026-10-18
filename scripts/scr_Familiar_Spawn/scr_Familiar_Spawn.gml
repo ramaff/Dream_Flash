@@ -66,7 +66,7 @@ function scr_Familiar_Spawn() {
 		dis += 5 + (300 / dis);
 	}
 	
-	var _ct = id;
+	_ct = id;
 	
 	for(var i = 0; i < array_length(minions); i++) {
 		_ct = scr_spawn_familar(x + lengthdir_x(dis, ang), y + lengthdir_y(dis, ang), minions[i], _ct);
@@ -74,7 +74,7 @@ function scr_Familiar_Spawn() {
 		dis += 5 + (300 / dis);
 	}
 	
-	var _ct = id;
+	_ct = id;
 	
 	for(var i = 0; i < array_length(exemptminions); i++) {
 		_ct = scr_spawn_familar(x + lengthdir_x(dis, ang), y + lengthdir_y(dis, ang), exemptminions[i], _ct);

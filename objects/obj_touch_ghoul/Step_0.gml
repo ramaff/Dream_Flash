@@ -110,7 +110,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
 		if pattern_count = pattern_count_max {
-			scr_Boss_Stretch("Vertical", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		}
 	
 		// If you gotta change the pattern aim direction
@@ -120,7 +120,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	if active_attack = 2 {
 		
 		if pattern_count = pattern_count_max {
-			scr_Boss_Stretch("Vertical", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		}
 	
 		minion_count = 1;

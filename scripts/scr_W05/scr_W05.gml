@@ -5,8 +5,6 @@ function scr_W05() {
 		
 		scr_Screen_Shake(20, 14);
 		
-		//scr_Screen_Flash(7);
-		
 		scr_Disk_Effect(20, 1, c_white)
 		scr_Disk_Effect(25, 1.25, c_white)
 		scr_Disk_Effect(30, 1.5, c_white)

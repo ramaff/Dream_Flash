@@ -41,7 +41,7 @@ if bossPassiveAttackDelay[1] <= 0 and bossPassiveAttackCooldown[1] <= 0 {
     }
     
 if bossPassiveAttack[1] = 1 {
-	scr_Boss_Stretch("Horizontal", 0.3);
+	scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 	
     bullet_count = 10 + (irandom(2) * 5);
     bullet_spread = 360 / bullet_count;
@@ -120,7 +120,7 @@ if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 1 {
 		
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
         
         bullet_count = 5;
         bullet_spread = 15 + irandom(15);

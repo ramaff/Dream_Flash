@@ -117,7 +117,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bullet_type = obj_Nightmare_Bullet;
         bullet_size = 1;
         bullet_speed = bossbulletspeed * (1.55 + random(0.2));

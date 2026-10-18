@@ -28,18 +28,18 @@ for (var i = 0; i < 5; i++) {
 instance_destroy(Floor_Layout_Control)
 instance_destroy(Gui_Control)
 with instance_create_depth(x,y,-100,Floor_Layout_Control) {
-    global.floor[0,3] = 1024;
+    global.floor[0,FLOOR_VALUES.SIZE] = 1024;
     if global.currentchapter = 1 {
-        global.floor[0,4] = spr_flash_base_g;
+        global.floor[0,FLOOR_VALUES.BACKGROUND] = spr_flash_base_g;
     }
     if global.currentchapter = 2 {
-        global.floor[0,4] = spr_feel_base_g;
+        global.floor[0,FLOOR_VALUES.BACKGROUND] = spr_feel_base_g;
     }
     if global.currentchapter = 3 {
-        global.floor[0,4] = spr_dream_base_g;
+        global.floor[0,FLOOR_VALUES.BACKGROUND] = spr_dream_base_g;
     }
 	if global.currentchapter = 4 {
-        global.floor[0,4] = spr_nightmare_base_g;
+        global.floor[0,FLOOR_VALUES.BACKGROUND] = spr_nightmare_base_g;
     }
 }
 

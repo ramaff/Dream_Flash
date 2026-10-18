@@ -26,7 +26,7 @@ with instance_create_depth(x,y,0,obj_will_wisp_mask) {
 			
 	champ = other.champ;
 	boost = other.boost;
-	difficulty = global.floor[global.currentroom,24];
+	difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY];
 }
 
 target_x = x;

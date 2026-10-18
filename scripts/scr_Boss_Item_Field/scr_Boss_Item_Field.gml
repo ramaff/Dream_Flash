@@ -5,8 +5,6 @@ function scr_Boss_Item_Field(roomType){
 	
 	global.emoteFieldSpawn--;
 	
-	//Print_DF(global.emoteFieldSpawn)
-	
 	if roomType = "Super Boss" {
 		exit;	
 	}

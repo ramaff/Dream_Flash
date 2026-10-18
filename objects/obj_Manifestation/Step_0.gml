@@ -138,7 +138,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
         bullet_speed = bossbulletspeed * (1.35 + random(0.9));
 		bullet_lifespan = 160;
@@ -150,7 +150,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
         bullet_type = obj_Nightmare_Bullet;
         bullet_size = 1;
@@ -168,7 +168,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.75);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.75);	
 			
 			bullet_type = obj_Basic_Bullet;
 			bullet_sprite = spr_Glowy_Enemy_Shot;

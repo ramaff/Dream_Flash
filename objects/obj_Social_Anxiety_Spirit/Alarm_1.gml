@@ -43,7 +43,7 @@ if souldist < 320 {
         
 		    scr_Minion_Shot_Creation();
 			
-			scr_Boss_Stretch("Vertical", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		}
 	
 	}
@@ -101,7 +101,7 @@ if souldist < 320 {
 		
 		scr_Minion_Shot_Creation();
 	
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 	}
 
 }

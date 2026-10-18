@@ -1,88 +1,3 @@
-enum BOSS_TYPE {
-    WALL_WATCHER,
-    DEEP_WATCHER,
-    GROWING_SORROWS,
-    SOARING_SORROWS,
-    THOUGH_CLOUD,
-    INFATUATION_CLOUD,
-    WALL_OF_THOUGHTS,
-    DARK_STORM_CLOUD,
-    AMORPHOUS_JELLO,
-    ANGRY_AMORPHOUS,
-    AMORPHOUS_PRIME,
-    HAND_OF_THE_ACCUSOR,
-    CURSED_CLAPPER,
-    FRIGHTFUL_SPIRIT,
-    WICKED_SPECTRE,
-    HORROR_STACK,
-    TWISTER_DEMON,
-    FIRE_STARTER,
-    WHACK_A_SOUL,
-    SPIRE,
-    BLIND_HUNGER,
-    GUARDIAN_OF_KNOWING,
-    HEART_ACHE,
-    NINJA_SPIRIT,
-    WISPER,
-    MANIC_WALL_MAGE,
-    CRAZY_EYE,
-    PHASE_CRAWLER,
-    BARRIER_DEMON,
-    BEHEMOTH,
-    SLEEPER,
-    BRAIN_DEAD,
-    RESTLESS,
-    LOCUST,
-    GRIM_APPARITION,
-    DREAM_INVADER,
-    POGO_PAL,
-    CRUSH,
-    MIGRAINE,
-    VILLAIN,
-    THE_VEIL,
-    POCKET,
-    GUTTER_BALL,
-    CONGA_LINE,
-    TOUGH_LUCK,
-    SOUL_COLLECTOR,
-    FLEEING_TWIN_HORROR,
-    SCARECROW,
-    MIND_CORRUPTOR,
-    THE_HOST,
-    DREAM_CRALWER,
-    BOXER,
-    SLEEP_WALKER,
-    WISP_HEART,
-    WALL_KING,
-    RED_BOSS_BEAD,
-    PUCK,
-    PUCK_MASS,
-    TOUCH_GHOUL,
-    SMELL_GHOUL,
-    TASTE_GHOUL,
-    HEAR_GHOUL,
-    SIGHT_GHOUL,
-    SNAKE_EYES,
-    KING_OF_BEASTS,
-    THE_CONSTRUCT,
-    BRAINWASH,
-    BED_BUG,
-    DUNGEON_MASTER,
-    SLEEP_CASTER,
-    HEAD_IN_THE_CLOUDS,
-    SPIRIT_OF_MISCHIEF,
-    FLASH_KNIGHT,
-    SANDMAN,
-    DREAMER_X_NIGHTMARE,
-    MASKED_HOPE_SPIRIT,
-    MASKED_BLISS_SPIRIT,
-    MASKED_VANITY_SPIRIT,
-    MASKED_LOATHING_SPIRIT,
-    MASKED_PARANOIA_SPIRIT,
-    MASKED_DESPAIR_SPIRIT
-}
-
-
 function scr_Boss_Choose(roomNum, exclude, difficultyAdd = 0) {
 	var simRoom = (roomNum + difficultyAdd)
 	
@@ -93,12 +8,14 @@ function scr_Boss_Choose(roomNum, exclude, difficultyAdd = 0) {
 	if roomDifficulty < stage_base_diff {
 		roomDifficulty = stage_base_diff;	
 	}
+    var _minion_picked = false
 
 	var bossform = BOSS_TYPE.WALL_WATCHER;
 	global.champ = 0;
 	global.boost = 0;
 	var difficulty = 0;
 	
+    var _picked_boss = false
 	var _base_pool = []
 	var _mini_boss_pool = []
 	var _state_pool = [
@@ -121,6 +38,7 @@ function scr_Boss_Choose(roomNum, exclude, difficultyAdd = 0) {
 		_mini_chance = 2;
     	if roomNum = 15 {
     	    bossform = BOSS_TYPE.FLASH_KNIGHT;
+            _picked_boss = true
     	}
 	}
 	if global.currentchapter = 2 {
@@ -136,6 +54,7 @@ function scr_Boss_Choose(roomNum, exclude, difficultyAdd = 0) {
 		_mini_chance = 2.8
     	if roomNum = 15 {
     	    bossform = BOSS_TYPE.SANDMAN;
+            _picked_boss = true
     	}
 	}
 	if global.currentchapter = 3 {
@@ -149,6 +68,7 @@ function scr_Boss_Choose(roomNum, exclude, difficultyAdd = 0) {
 		_mini_chance = 6.5
         if roomNum == 18{
             bossform = BOSS_TYPE.DREAMER_X_NIGHTMARE;
+            _picked_boss = true
         }
 	}
 	if global.currentchapter >= 4 {
@@ -159,22 +79,25 @@ function scr_Boss_Choose(roomNum, exclude, difficultyAdd = 0) {
 		]
         if roomNum == 15{
             bossform = BOSS_TYPE.DREAMER_X_NIGHTMARE;
+            _picked_boss = true
         }
 	}
 	
-	if scr_Chance(array_length(_base_pool) * 4 / global.currentchapter) {
-		bossform = _state_pool[irandom(array_length(_state_pool) - 1)]
-	} else {
-		bossform = _base_pool[irandom(array_length(_base_pool) - 1)]
-	}
-	
-	var _minion_picked = false
-	
-	if array_length(_mini_boss_pool) > 0 and scr_Chance(_mini_chance) {
-		_minion_picked = true;
-		bossform = _mini_boss_pool[irandom(array_length(_mini_boss_pool) - 1)]
-	}
-
+    if !_picked_boss{
+    	if scr_Chance(array_length(_base_pool) * 4 / global.currentchapter) {
+    		bossform = _state_pool[irandom(array_length(_state_pool) - 1)]
+    	} else {
+    		bossform = _base_pool[irandom(array_length(_base_pool) - 1)]
+    	}
+    	
+    	var _minion_picked = false
+    	
+    	if array_length(_mini_boss_pool) > 0 and scr_Chance(_mini_chance) {
+    		_minion_picked = true;
+    		bossform = _mini_boss_pool[irandom(array_length(_mini_boss_pool) - 1)]
+    	}
+    }
+    
 	// Default boost. Individual bosses below can override it.
 	global.boost = 0 + irandom(2);
 	if array_length(_mini_boss_pool) > 0 {
@@ -310,15 +233,8 @@ function scr_Boss_Choose(roomNum, exclude, difficultyAdd = 0) {
 
 	global.difficultyReward = difficulty;
 
-
 	var repeatBoss = 0;
-	if i > roomNum and global.currentchapter != 4{
-		for(j = 1; j < roomNum; j++) {
-			if bossform = global.floor[j,21] {
-				repeatBoss = 1;	
-			}
-		}
-	}
+
 	
 	if repeatBoss = 1 {
 		return scr_Boss_Choose(roomNum, exclude)

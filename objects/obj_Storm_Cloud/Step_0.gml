@@ -180,7 +180,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {   
 
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.3);
 		
 		bullet_lifespan = 80;
 		bullet_image_speed = 0.5;
@@ -202,7 +202,7 @@ if bossActiveAttackDelay[1] <= 0 {
 	
 	///// Triple Vomit Splash Attack
 	if bossActiveAttack[1] = 8 {
-		scr_Boss_Stretch("Horizontal",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.3);
 		
 		bullet_speed = bossbulletspeed * 1.25;
         bullet_type = obj_Direction_Bullet;
@@ -247,7 +247,7 @@ if bossActiveAttackDelay[1] <= 0 {
 	
 	///// 8 Way Zig Zag Lightning
 	if bossActiveAttack[1] = 9 {
-		scr_Boss_Stretch("Horizontal",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.3);
 		
         bullet_direction = random(360);
         bullet_count = 8;
@@ -276,7 +276,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     if bossActiveAttack[1] = 1 {
 		if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
         bullet_direction = bossPatternDirection + (-0.2 + random(0.4)) / bossaccuracy;
@@ -289,7 +289,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 2 {
 		if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
         bullet_direction = bossPatternDirection + (-0.2 + random(0.4)) / bossaccuracy;
@@ -307,7 +307,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		scr_Just_Shoot();
     }
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.3);
 		
 		bullet_speed = bossbulletspeed * 1.5;
         bullet_type = obj_Direction_Bullet;
@@ -355,7 +355,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 6 {
 		if (bossPatternCount mod 5 = 0) {
-			scr_Boss_Stretch("Vertical",0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.05);
 		}
 		
         if champ = 2 and bossPatternCount = bossPatternCountMax{
@@ -378,7 +378,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 				bossPatternCountMax = 60;;
 			}
 			
-			scr_Boss_Stretch("Horizontal",0.75);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.75);
         
 	        bullet_type = obj_Direction_Bullet;
 	        bullet_sprite = spr_Lightning_Bullet;
@@ -431,7 +431,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     } 
     if bossActiveAttack[1] = 7 {
 		//if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		//}
 		
 		bullet_part = 2;

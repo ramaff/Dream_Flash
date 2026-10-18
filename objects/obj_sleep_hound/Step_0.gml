@@ -115,7 +115,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 2 {
 		
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 		bullet_type = obj_Accel_Accel_Bullet;
 		bullet_speed = bossbulletspeed * 0.7
@@ -138,7 +138,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		//if pattern_count mod 60 = 10 || pattern_count mod 60 = 20 {
 		if pattern_count = 1 {
 			
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 			
 			
@@ -182,7 +182,7 @@ if active_attack = 1 {
 	var _hold_frame = 2;
 	scr_Boss_Attack_Sprite_v2(spr_sleep_hound_bark, _hold_frame, 2, 4, 20);
 	if image_index = 4 {
-		scr_Boss_Stretch("Horizontal", 0.4);	
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);	
 	}
 	if image_index = _hold_frame {
 		scr_Boss_Wobble("Horizontal", 2, 0.4, 0)	
@@ -199,7 +199,7 @@ if active_attack = 1 {
 	} else if currentphase = 2 {
 		scr_Boss_Phase_Transition_Animation(2, spr_sleep_hound_p2_transition, spr_sleep_hound_p2_bark, 4)
 		if image_index = 0 and sprite_index = spr_sleep_hound_p2_bark {
-			scr_Boss_Stretch("Horizontal", 0.4);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);	
 		}
 	}
 }

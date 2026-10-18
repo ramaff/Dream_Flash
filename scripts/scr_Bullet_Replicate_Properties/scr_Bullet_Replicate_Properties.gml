@@ -32,8 +32,6 @@ function scr_Bullet_Replicate_Properties(_keep_part = false) {
 	bulletdepth = other.bulletdepth;
 	depth = bulletdepth;
             
-	//scr_Room_Depth(0.05);
-            
 	bulletfade = other.bulletfade;
 	bulletblend = other.bulletblend;
 	bulletsize = other.bulletsize;

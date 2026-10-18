@@ -22,12 +22,12 @@ function scr_Soul_Spiritual_Add(_spirit) {
 	    if global.goodSpirits = 1 and global.badSpirits = 0 {
 	        badSpiritRoom = global.currentroom + 1;
 	        for(i = badSpiritRoom; i <= global.maxRooms; i++) {
-	            if global.floor[i,0] = "Boss" {
+	            if global.floor[i,FLOOR_VALUES.TYPE] = "Boss" {
 	                badSpiritRoom = i;
 	                break;
 	            }
 	        }
-	        global.floor[badSpiritRoom,26] = scr_Spirit_Choose(true);
+	        global.floor[badSpiritRoom,FLOOR_VALUES.BAD_SPIRIT] = scr_Spirit_Choose(true);
 	        global.evilSpiritRoom = badSpiritRoom;
 	    }
 	}

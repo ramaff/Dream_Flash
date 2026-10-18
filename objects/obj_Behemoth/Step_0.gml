@@ -155,7 +155,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_speed = bossbulletspeed * 1.75;
         bullet_type = obj_5_Way_Split_Bullet;
@@ -204,7 +204,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 		bullet_direction = scr_Soul_Point();
 		bullet_direction += -90 + random(180);
@@ -235,7 +235,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 3 {
 		
 		if bossPatternCountMax - bossPatternCount = 0 {
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		}
 		
 		scr_Boss_Dash_Movement(30,30);
@@ -249,7 +249,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if bossPatternCount <= 1 {
 			
-			scr_Boss_Stretch("Horizontal", 0.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 			scr_Screen_Shake(10,5);	
 			
 			state = states.normal	
@@ -321,7 +321,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         if (bossPatternCount < bFrame) {
 			
 			if bossPatternCount mod 10 {
-				scr_Boss_Stretch("Vertical", 0.05);	
+				scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.05);	
 			}
 			
             souldir = scr_Soul_Point();
@@ -383,7 +383,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 		if champ != 1 {
 		
@@ -415,7 +415,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 6 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Vertical", 0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		}
 		
 		bullet_direction = bossPatternDirection;
@@ -457,7 +457,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         if (bossPatternCount < bFrame) {
 			
 			if bossPatternCount mod 10 {
-				scr_Boss_Stretch("Vertical", 0.05);	
+				scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.05);	
 			}
 			
             souldir = scr_Soul_Point();

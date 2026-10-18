@@ -40,7 +40,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
     if bossActiveAttack[1] = 1 {
 		
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
         var bossdirection = random(360)
         speed = (0.7 + random(0.6)) * bossmovespeed;

@@ -149,7 +149,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 			scr_Boss_Attack_Time_Setup(1,20,0,45,15,0)
 		}
 		
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
         
         direction = scr_Soul_Point();
     }
@@ -244,7 +244,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     if bossActiveAttack[1] = 1 {
 		if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
 		bullet_speed = bossbulletspeed * (1.05 + random(0.6));
@@ -265,7 +265,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 2 {
 		if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
         bullet_direction = bossPatternDirection + (-15 + random(30)) / bossaccuracy;
@@ -289,7 +289,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 3 {
 		if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
         bullet_sprite = spr_Blood_Tear;
@@ -299,7 +299,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 4 {
 		if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
         bullet_sprite = spr_Blood_Tear;
@@ -310,7 +310,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 5 {
 		if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
 		bullet_count = 5;
@@ -336,7 +336,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
     }
     if bossActiveAttack[1] = 6 {
-		scr_Boss_Stretch("Horizontal",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		
         bullet_sprite = spr_Rainbow_Tear;
         bullet_direction = bossPatternDirection + (-36 + random(72)) / bossaccuracy;
@@ -358,7 +358,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 7 {
-		scr_Boss_Stretch("Horizontal",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.3);
 		
 		bullet_speed = bossbulletspeed * (1.05 + random(0.6));
         bullet_direction = bossPatternDirection + (-15 + random(30)) / bossaccuracy;
@@ -375,7 +375,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         scr_Soul_Shoot_Vomit()
 	}
 	if bossActiveAttack[1] = 8 {
-		scr_Boss_Stretch("Horizontal",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		
 		bullet_speed = bossbulletspeed * (1.05 + random(0.6));
         bullet_direction = bossPatternDirection + (-15 + random(30)) / bossaccuracy;

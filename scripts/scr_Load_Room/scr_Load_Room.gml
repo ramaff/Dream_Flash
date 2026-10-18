@@ -49,13 +49,13 @@ function scr_Load_Room() {
 	global.soulSpawnXAdd = 0;
 	global.soulSpawnYAdd = 0;
 
-	nextRoomType = global.floor[nextRoom,0];
+	nextRoomType = global.floor[nextRoom,FLOOR_VALUES.TYPE];
 
 	if global.currentroom = nextRoom {
     
 	    if nextRoomType = "Boss" || nextRoomType = "Super Boss" {
 	        room_goto(Medium_Flash_Boss_Room);
-	        if global.floor[nextRoom,3] = 1216 {
+	        if global.floor[nextRoom,FLOOR_VALUES.SIZE] = 1216 {
 	            room_goto(Large_Flash_Boss_Room);
 	        }
 	        global.currentroom = nextRoom;

@@ -1,10 +1,12 @@
 function scr_Stat_Up_Choose(classform) {
+    var _class = ""
     switch (classform) {
-    	case "Strength Field": return "A00"
-        case "Vitality Field": return "B00"
-        case "Essence Field": return "C00"
-        case "Dexterity Field": return "D00"
-        case "Perception Field": return "E00"
-        case "State Field": return "F00"
+    	case "Strength Field": _class = "A00" break;
+        case "Vitality Field": _class = "B00" break;
+        case "Essence Field": _class = "C00" break;
+        case "Dexterity Field": _class = "D00" break;
+        case "Perception Field": _class = "E00" break;
+        case "State Field": _class = "F00"
     }
+    _class = _class
 }

@@ -136,7 +136,7 @@ if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 3 {
         
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_count = 16;
         bullet_spread = 360 / bullet_count;
@@ -161,7 +161,7 @@ if bossActiveAttackDelay[1] <= 0 {
 
     if bossActiveAttack[1] = 6 {
 		
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
         
         with(obj_Sandmans_Sword) {
             deathSlash = 1;
@@ -176,7 +176,7 @@ if bossActiveAttackDelay[1] <= 0 {
     
     if bossActiveAttack[1] = 7 {
         
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_direction = random(360);
         bullet_count = 4;
@@ -235,7 +235,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     if bossActiveAttack[1] = 1 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		}
 		
         bullet_direction = bossPatternDirection;
@@ -254,7 +254,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     
     if bossActiveAttack[1] = 2 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		}
 		
         bullet_direction = bossPatternDirection;
@@ -276,7 +276,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
         bullet_direction = 90;
         bullet_lifespan = 240 + random(30);
@@ -291,7 +291,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     
     if bossActiveAttack[1] = 5 {
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Horizontal", 0.2);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);	
 		}
 		
         bullet_direction = 90;

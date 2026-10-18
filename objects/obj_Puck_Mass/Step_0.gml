@@ -124,7 +124,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         scr_Boss_Dash_Movement(33,25);
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 			bullet_power = bosspower;
 	        bullet_size = 0.85;
@@ -140,7 +140,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
     if bossActiveAttack[1] = 2 {
 		if bossPatternCount mod 2 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);	
 		}
         bullet_direction = patterndirection + (-75 + random(150)) / bossaccuracy;
         bullet_speed = bossbulletspeed * 1.65;
@@ -163,7 +163,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 3 {
 		if bossPatternCount mod 2 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);	
 		}
 		
         bullet_direction = patterndirection + (-120 + random(120)) / bossaccuracy;
@@ -191,7 +191,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 			
         bullet_direction = patterndirection + (-15 + random(30)) / bossaccuracy;
         bullet_count = 8;
@@ -215,7 +215,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         scr_Boss_Dash_Movement(60,25);
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 			bullet_power = bosspower;
 	        bullet_size = 0.85;
@@ -230,7 +230,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
     if bossActiveAttack[1] = 6 {
-		scr_Boss_Stretch("Horizontal", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		
         bullet_direction = 45 + (-1 + random(2)) / bossaccuracy;
         bullet_power = bosspower;

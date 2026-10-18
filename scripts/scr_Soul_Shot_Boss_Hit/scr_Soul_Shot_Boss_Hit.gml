@@ -284,9 +284,9 @@ function scr_Soul_Shot_Boss_Hit(_shot = other) {
 		var _mag = 0.05 + (sqrt(1 + _shot_damage) / 30)
 					
 		if abs(_svspeed) > abs(_shspeed) {
-			scr_Boss_Stretch("Horizontal", _mag);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, _mag);
 		} else {
-			scr_Boss_Stretch("Vertical", _mag);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, _mag);
 		}	
 
 		

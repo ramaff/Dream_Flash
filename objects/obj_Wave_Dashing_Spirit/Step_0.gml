@@ -61,7 +61,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
 		
-		scr_Boss_Stretch("Vertical", 0.6)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.6)
 		
 		bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 1)
 		bullet_speed = bossbulletspeed * 1.75;

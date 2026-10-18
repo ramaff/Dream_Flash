@@ -7,14 +7,12 @@ function scr_F03(full_power = false) {
 			potency = 0.075;
 		}
 	    with(obj_Boss_Parent) {
-	        //if distance_to_object(other) <= (1000) {
-	            var _dmg = (1 + global.F[3]) * 2 * potency * ((40 + global.soulstate + global.soulstateTemp) / 40);
-	            bosshealth -= _dmg;
-				
-				if scr_Chance(10) {
-					scr_setup_dmg_indicator(x,y, _dmg * 10, c_white);
-				}
-	        //}
+            var _dmg = (1 + global.F[3]) * 2 * potency * ((40 + global.soulstate + global.soulstateTemp) / 40);
+            bosshealth -= _dmg;
+            
+            if scr_Chance(10) {
+                scr_setup_dmg_indicator(x,y, _dmg * 10, c_white);
+            }
 	    }
 	    var suckpow = potency * (10 + (10 * global.F[3]));
 	    scr_Enemy_Bullet_Suck(-suckpow);

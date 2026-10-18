@@ -125,7 +125,7 @@ if bossActiveAttackDuration[1] > 0 and (bossActiveAttack[1] = 1 || bossActiveAtt
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		
 		bullet_count = 3;
         bullet_spread = 25;
@@ -173,7 +173,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		bullet_spread = 20;
 	    boss_radius = 0;
 		
-		scr_Boss_Stretch("Horizontal",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		
         if bossPatternCount = 2 {
             bullet_count = 4;
@@ -187,7 +187,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal",0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.05);
 		
 	    if currentphase = 2 {
 	        bullet_count = 2;
@@ -228,7 +228,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 	}
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal",0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.05);
 		
 	    bullet_type = obj_Toxic_Sorrow_Bullet;
 	    bullet_sprite = spr_Toxic_Sorrow_Bullet;
@@ -261,7 +261,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	}
 	if bossActiveAttack[1] = 5 {
 		
-		scr_Boss_Stretch("Horizontal",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 			
 		if currentphase = 1 {
 			if currentphase = 2 {

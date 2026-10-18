@@ -15,13 +15,12 @@ function scr_XA02_Shot_Mod(){
 		image_xscale = shot_stats.Shot_Size;
 		image_yscale = shot_stats.Shot_Size;
 		
-		//if shot_stats.Shot_Trail = 0 {
-			shot_stats.Shot_Trail = 2;
-			shot_stats.Shot_Trail_Sprite = "spr_Soul_Big_Bit";
-			shot_stats.Shot_Trail_Color_1 = c_red;
-			shot_stats.Shot_Trail_Color_2 = c_red
-			shot_stats.Shot_Trail_Life = 15;
-			shot_stats.Shot_Trail_Area = 30;
-			shot_stats.Shot_Trail_Frequency = 2;
+        shot_stats.Shot_Trail = 2;
+        shot_stats.Shot_Trail_Sprite = "spr_Soul_Big_Bit";
+        shot_stats.Shot_Trail_Color_1 = c_red;
+        shot_stats.Shot_Trail_Color_2 = c_red
+        shot_stats.Shot_Trail_Life = 15;
+        shot_stats.Shot_Trail_Area = 30;
+        shot_stats.Shot_Trail_Frequency = 2;
 	}
 }

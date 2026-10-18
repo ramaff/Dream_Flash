@@ -84,10 +84,10 @@ if bossPassiveAttackDelay[1] <= 0 and bossPassiveAttackCooldown[1] <= 0 {
 	
 	if bossPassiveAttack[1] != 0 {
 		if currentphase = 1 {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 			x += 8;
 		} else {
-			scr_Boss_Stretch("Horizontal",0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.075);
 			x += 4;
 		}
 	}

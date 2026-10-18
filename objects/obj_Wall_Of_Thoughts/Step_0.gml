@@ -148,7 +148,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     
 	if bossActiveAttack[1] = 1 {
 		if bossPatternCount mod 3 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		}
 		
         bullet_speed = bossbulletspeed * (1.7 + random(0.5));
@@ -176,7 +176,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 2 {  
-		scr_Boss_Stretch("Horizontal" , 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL , 0.1);
 		
 		bullet_direction = image_angle - 90 - 30 + random(60);
 		
@@ -191,7 +191,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 3 {
 		
-		scr_Boss_Stretch("Horizontal" , 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL , 0.1);
 		
 		minion_count = 1;
 	    minion_type = obj_Thought_Spawn;
@@ -201,7 +201,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 4 {  
 		if bossPatternCount mod 3 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		}
 		
 		bullet_direction = image_angle - 90 - 7.5 + random(15);

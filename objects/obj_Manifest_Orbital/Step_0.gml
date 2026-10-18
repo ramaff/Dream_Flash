@@ -114,7 +114,7 @@ if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 1 {
 		
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
         
         bullet_count = 5;
         bullet_spread = 15 + irandom(5);

@@ -85,17 +85,17 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
     }
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (210 + random(30));
         bossActiveAttackDuration[1] = 30;
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (210 + random(30));
         bossActiveAttackDuration[1] = 60;
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (210 + random(30));
         bossPatternCount = 1;
         bossPatternCooldown = 30;
@@ -103,7 +103,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
         bossActiveAttackDuration[1] = 15 + bossPatternCooldownMax * bossPatternCount;
     }
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         speed = 0.1 * bossmovespeed;   
         bossActiveAttackCooldown[1] = (180 + random(30));
         bossPatternCount = 200;
@@ -138,7 +138,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {        
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_count = 6;
         if tier >= 1 {
@@ -151,7 +151,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = 0;   
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         minion_count = 2;
         if tier >= 1 {
@@ -191,7 +191,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		bullet_part_color1 = make_color_rgb(255,125,255);
 		bullet_part_color2 = make_color_rgb(255,200,255);
 		
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
         bullet_speed = bossbulletspeed * (2.85 + random(0.3));
         bullet_power = bosspower * 4;
         scr_Soul_Shoot();
@@ -219,7 +219,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
         if bossPatternCount < 180 {
 			if bossPatternCount mod 5 = 0 {
-				scr_Boss_Stretch("Vertical", 0.05);	
+				scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.05);	
 			}
         } 
         

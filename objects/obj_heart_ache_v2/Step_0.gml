@@ -105,7 +105,7 @@ attack_stats.bullet_sprite = "spr_bloody_bullet_v2"
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		if pattern_count mod 2 = 1 {
 			attack_stats.bullet_type = "obj_heart_beat_bullet_v2_alt";	
@@ -132,7 +132,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	if active_attack = 2 {	
 		
 		if pattern_count = floor(pattern_count_max) || pattern_count = floor(pattern_count_max / 2) {
-			scr_Boss_Stretch("Vertical", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 			attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 180)
 			attack_stats.bullet_count = 6;
 			attack_stats.bullet_spread = 60;
@@ -152,7 +152,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 3 {
 		
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 	
 		minion_count = 3;
 		minion_type = obj_heart_attacker;

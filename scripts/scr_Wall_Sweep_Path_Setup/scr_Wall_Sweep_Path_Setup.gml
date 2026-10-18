@@ -5,7 +5,7 @@ function scr_Wall_Sweep_Path_Setup() {
 
 	var sizeadd = 0;
 
-	sizeadd = ((roomSizeX - 1024) / 2);
+	sizeadd = ((global.roomSizeX - 1024) / 2);
 
 	path_add_point(wallPath, 2528 + sizeadd, 2048, 100);
 	path_add_point(wallPath, 2480 + sizeadd, 2000, 100);

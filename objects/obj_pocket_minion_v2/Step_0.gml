@@ -64,7 +64,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		scr_Jump_Movement_v2(3);
 		
 		if pattern_count = floor(pattern_count_max / 2) {
-			scr_Boss_Stretch("Vertical", 1)
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1)
 			
 			bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 30)
 		

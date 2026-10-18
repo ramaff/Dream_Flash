@@ -143,7 +143,7 @@ if !scr_Room_Leavable() {
         }
 	}
 
-    var _rm_type = global.floor[global.currentroom,0];
+    var _rm_type = global.floor[global.currentroom,FLOOR_VALUES.TYPE];
     
     if _rm_type = "Shop" {
         if global.currentchapter = 1 {

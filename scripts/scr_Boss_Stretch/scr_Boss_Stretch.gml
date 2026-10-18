@@ -1,9 +1,14 @@
+enum STRETCH_SIDE {
+    HORIZONTAL,
+    VERTICAL
+}
+
 function scr_Boss_Stretch(ori, amt) {
-	if ori = "Horizontal" {
+	if ori = STRETCH_SIDE.HORIZONTAL {
 		bossSizeX += amt * bossSize;
 		bossSizeY -= 1 - (1 / (1 + (amt * bossSize)));
 	}
-	if ori = "Vertical" {
+	else{
 		bossSizeX -= amt * bossSize;
 		bossSizeY += 1 - (1 / (1 + (amt * bossSize)));
 	}

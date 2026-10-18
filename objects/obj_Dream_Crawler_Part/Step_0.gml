@@ -154,7 +154,7 @@ scr_Default_Attack_Settings();
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
     
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 		
         bullet_speed = bossbulletspeed * 1.5;
 		bullet_count = 2;
@@ -169,7 +169,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Horizontal",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.3);
 		
 		bullet_type = obj_Speed_UpDown_Bullet;
         bullet_speed = bossbulletspeed * 2.5;
@@ -184,7 +184,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 6 {
 		
 		//if bossSizeY > 0.7 {
-			scr_Boss_Stretch("Horizontal",0.03);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.03);
 		//}
         
 		scr_Boss_Dash_Movement(15,5);

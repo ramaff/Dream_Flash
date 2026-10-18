@@ -14,8 +14,7 @@ function scr_OC05(){
 	var xx = x;
 	var yy = y;
 	var tangle = global.Tunnel_Vision_Angle;
-		
-	//var convergeVelocity = convergeSpeed * 0.4;
+    
 	var convergeLerpSpeed = convergeSpeed * 0.0125
 		
 	with (obj_Projectile_Parent) {
@@ -28,8 +27,6 @@ function scr_OC05(){
 				
 			x = lerp(x, tarPositionX, lerp_amount)
 			y = lerp(y, tarPositionY, lerp_amount)
-				
-				
 		}
 	}
 

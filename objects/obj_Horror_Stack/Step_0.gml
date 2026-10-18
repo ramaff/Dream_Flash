@@ -85,9 +85,9 @@ if bossActiveAttackDelay[1] <= 0 {
     if bossActiveAttack[1] = 1 {
 		
 		if currentphase = 2 {
-			scr_Boss_Stretch("Horizontal",0.25);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.25);
 		} else {
-			scr_Boss_Stretch("Horizontal",0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.075);
 		}
 		
         bullet_count = 10;

@@ -34,7 +34,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 	state = states.normal;
 	
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 		
         bossActiveAttackDelay[1] = 30;
         bossPatternCount = 15;
@@ -68,7 +68,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 1 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Vertical",0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.2);
 		}
 		
 		bullet_speed += bossbulletspeed * (0.025 * bossPatternCount);

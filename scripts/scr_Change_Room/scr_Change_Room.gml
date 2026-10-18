@@ -18,10 +18,10 @@ function scr_Change_Room(roomGoX, roomGoY) {
 	//global.currentroom += 1;
 	if roomGoX != 0 {
 	    for(i = 0; i <= global.maxRooms; i++) {
-	        if global.floor[global.currentroom,1] = global.floor[i,1] + roomGoX
-	        if global.floor[global.currentroom,2] = global.floor[i,2] {
+	        if global.floor[global.currentroom,FLOOR_VALUES.X_POS] = global.floor[i,FLOOR_VALUES.X_POS] + roomGoX
+	        if global.floor[global.currentroom,FLOOR_VALUES.Y_POS] = global.floor[i,FLOOR_VALUES.Y_POS] {
 	            nextRoomX = roomGoX;
-	            nextRoomY = global.floor[global.currentroom,2];
+	            nextRoomY = global.floor[global.currentroom,FLOOR_VALUES.Y_POS];
 	            nextRoom = i
 	        }
 	    }
@@ -29,10 +29,10 @@ function scr_Change_Room(roomGoX, roomGoY) {
 
 	if roomGoY != 0 {
 	    for(i = 0; i <= global.maxRooms; i++) {
-	        if global.floor[global.currentroom,1] = global.floor[i,1]
-	        if global.floor[global.currentroom,2] = global.floor[i,2] + roomGoY {
+	        if global.floor[global.currentroom,FLOOR_VALUES.X_POS] = global.floor[i,FLOOR_VALUES.X_POS]
+	        if global.floor[global.currentroom,FLOOR_VALUES.Y_POS] = global.floor[i,FLOOR_VALUES.Y_POS] + roomGoY {
 	            nextRoomY = roomGoY;
-	            nextRoomX = global.floor[global.currentroom,1];
+	            nextRoomX = global.floor[global.currentroom,FLOOR_VALUES.X_POS];
 	            nextRoom = i
 	        }
 	    }
@@ -41,7 +41,7 @@ function scr_Change_Room(roomGoX, roomGoY) {
 	global.soulSpawnXAdd = -200 * roomGoX + 200 * roomGoY;
 	global.soulSpawnYAdd = -200 * roomGoX - 200 * roomGoY;
 
-	var nextRoomType = global.floor[nextRoom,0];
+	var nextRoomType = global.floor[nextRoom,FLOOR_VALUES.TYPE];
 
 	if global.currentroom != nextRoom {
     

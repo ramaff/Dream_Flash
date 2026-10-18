@@ -2,7 +2,6 @@
 
 function scr_OB04() {
 	
-		
 		var _c_wp = global.currentweapon
 		
 		if scr_Non_Projectile_Weapon(_c_wp) {

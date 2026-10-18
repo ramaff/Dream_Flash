@@ -61,7 +61,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		
         bullet_direction = bossPatternDirection + (-15 + random(30)) / bossaccuracy;
         scr_Just_Shoot();
@@ -70,7 +70,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         bossPatternCooldown += bossPatternCooldownMax;
     }
 	if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Horizontal",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		
         bullet_direction = bossPatternDirection + (-2.5 + random(5)) / bossaccuracy;
 		bullet_count = 2;

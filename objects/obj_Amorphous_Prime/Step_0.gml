@@ -108,7 +108,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Horizontal", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		
 		boss_yoffset = -160;
 		
@@ -125,7 +125,7 @@ if bossActiveAttackDelay[1] <= 0 {
 		bossActiveAttack[1] = -2;
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.25);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.25);
 		
 		boss_yoffset = -120;
 		boss_xoffset = 80 * image_xscale;
@@ -144,7 +144,7 @@ if bossActiveAttackDelay[1] <= 0 {
 		bossActiveAttack[1] = -3;
 	}
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.25);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.25);
 		
         minion_count = 4;
         minion_type = obj_Hand_Slime;
@@ -176,7 +176,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.25);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.25);
 		
 		boss_yoffset = -120;
 		boss_xoffset = 80 * image_xscale;
@@ -203,7 +203,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		//}
 		
 		if bossPatternCount <= 1 {
-			scr_Boss_Stretch("Horizontal", 0.6);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.6);
 			
 			state = states.normal	
 			

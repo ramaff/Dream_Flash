@@ -6,7 +6,7 @@ function scr_Wall_Boss_Path_Setup() {
 
 	var sizeadd = 0;
 
-	sizeadd = ((roomSizeX - 1024) / 2) - 16;
+	sizeadd = ((global.roomSizeX - 1024) / 2) - 16;
 
 	path_add_point(wallPath, 2528 - 848 + sizeadd, 2048 - 1248, 100);
 	path_add_point(wallPath, 2480 - 848 + sizeadd, 1984 - 1248, 100);

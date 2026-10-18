@@ -1,6 +1,6 @@
 
 if !scr_Room_Leavable() {
-	global.floor[global.currentroom,0] = "Chamber"	
+	global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Chamber"	
 }
 
 if instance_number(obj_Item_Parent) = 0 and instance_number(obj_Main_Boss_Parent) <= 0 and bossSpawn < 3 {
@@ -12,24 +12,24 @@ if instance_number(obj_Item_Parent) = 0 and instance_number(obj_Main_Boss_Parent
 	
 	global.bossval = 0;
 
-	var difficulty = global.floor[global.currentroom,24];
-	var boss = global.floor[global.currentroom,21];
-	var champ = global.floor[global.currentroom,22];
-	var boost = global.floor[global.currentroom,23];
-	if bossSpawn = 1 {
-		boss = global.floor[global.currentroom,28];
-		champ = global.floor[global.currentroom,29];
-		boost = global.floor[global.currentroom,30];
-	}
-	if bossSpawn = 2 {
-		boss = global.floor[global.currentroom,31];
-		champ = global.floor[global.currentroom,32];
-		boost = global.floor[global.currentroom,33];
-	}
+    var difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY];
+    var boss = global.floor[global.currentroom,FLOOR_VALUES.BOSS];
+    var champ = global.floor[global.currentroom,FLOOR_VALUES.CHAMPION];
+    var boost = global.floor[global.currentroom,FLOOR_VALUES.BOSS_BOOST];
+    if bossSpawn = 1 {
+    	boss = global.floor[global.currentroom,FLOOR_VALUES.BOSS_2];
+    	champ = global.floor[global.currentroom,FLOOR_VALUES.CHAMPION_2];
+    	boost = global.floor[global.currentroom,FLOOR_VALUES.BOSS_BOOST_2];
+    }
+    if bossSpawn = 2 {
+    	boss = global.floor[global.currentroom,FLOOR_VALUES.BOSS_3];
+    	champ = global.floor[global.currentroom,FLOOR_VALUES.CHAMPION_3];
+    	boost = global.floor[global.currentroom,FLOOR_VALUES.BOSS_BOOST_3];
+    }
 
 	scr_Boss_Summon(boss,champ,boost,difficulty);
 	
-	global.floor[global.currentroom,0] = "Chamber"
+	global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Chamber"
 	
 	bossSpawn += 1;
 	
@@ -47,12 +47,6 @@ if instance_number(obj_Main_Boss_Parent) <= 0 and (bossSpawn >= 3) {
 	}
 
 	if instance_number(obj_Item_Parent) = 0 {
-	    global.floor[global.currentroom,0] = "Normal"
+	    global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Normal"
 	}
 }
-
-/*if bossSpawn > 0 and bossSpawn < 3 {
-	if global.bosscount < 1 {
-		global.bosscount = 1;
-	}
-} */

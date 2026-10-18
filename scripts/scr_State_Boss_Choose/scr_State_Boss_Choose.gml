@@ -11,14 +11,14 @@ function scr_State_Boss_Choose(only_forced_bosses = false) {
 	var bosstype = noone;
 	var cMaxProg = 2;
 	
-	var snakedis = global.snakeprogress;
-	var beastdis = global.beastprogress;
-	var mechdis = global.mechprogress;
-	var scrubdis = global.scrubprogress;
-	var spikedis = global.spikeprogress;
-	var bleedingdis = global.bleedingprogress;
-	var castingdis = global.castingprogress;
-	var ascendingdis = global.ascendingprogress;
+	snakedis = global.snakeprogress;
+	beastdis = global.beastprogress;
+	mechdis = global.mechprogress;
+	scrubdis = global.scrubprogress;
+	spikedis = global.spikeprogress;
+	bleedingdis = global.bleedingprogress;
+	castingdis = global.castingprogress;
+	ascendingdis = global.ascendingprogress;
 	
 	scr_State_Stat_Credits();
 	
@@ -58,31 +58,32 @@ function scr_State_Boss_Choose(only_forced_bosses = false) {
 
 	switch(bossn) {
 		case 0:
-			return noone;
+			bosstype = noone 
+        break;
 		case 1:
 			bosstype = BOSS_TYPE.SNAKE_EYES;
-			break;
+		break;
 		case 2:
 			bosstype = BOSS_TYPE.KING_OF_BEASTS
-			break;
+		break;
 		case 3:
 			bosstype = BOSS_TYPE.THE_CONSTRUCT;
-			break;
+		break;
 		case 4:
 			bosstype = BOSS_TYPE.BRAINWASH;
-			break;
+		break;
 		case 6:
 			bosstype = BOSS_TYPE.BED_BUG;
-			break;
+		break;
 		case 7:
 			bosstype = BOSS_TYPE.DUNGEON_MASTER;
-			break;
+		break;
 		case 9:
 			bosstype = BOSS_TYPE.SLEEP_CASTER;
-			break;
+		break;
 		case 10:
 			bosstype = BOSS_TYPE.HEAD_IN_THE_CLOUDS;
-			break;
+		break;
 	}
 
 	return bosstype;

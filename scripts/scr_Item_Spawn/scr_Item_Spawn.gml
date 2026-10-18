@@ -138,15 +138,7 @@ function scr_Item_Spawn() {
 	    }
 	}
 
-	var iTier = "Not Special";
-	/*
-	if wTier = "Special" {
-		itemform = choose(19,20,53,114,206,412,413);	
-	}
-	*/
-
 	for(i = 1; i <= 12; i++) {
-		iTier = scr_Check_Special(item[i]);
 	    if item[i] != 0 and item[i] != "0" {
 		    with instance_create_depth(1024 + 50,576,-2,obj_Item_Parent) {
 				shop = 0;

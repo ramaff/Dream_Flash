@@ -22,7 +22,7 @@ function scr_Change_Room_Map(argument0) {
 	global.soulSpawnXAdd = 0;
 	global.soulSpawnYAdd = 0;
 
-	var nextRoomType = global.floor[nextRoom,0];
+	var nextRoomType = global.floor[nextRoom,FLOOR_VALUES.TYPE];
 
 	if global.currentroom != nextRoom {
     

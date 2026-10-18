@@ -1,12 +1,12 @@
 function scr_Extra_Room_Position() {
-	move = choose(1,2,3,4);
+	var move = choose(1,2,3,4);
 
-	decision = 0;
+	var decision = 0;
 
-	for(z = 8; z < 14; z++) {
+	for(var z = 8; z < 14; z++) {
 		if z != 1 {
-		currRoomX = global.floor[z-1,1];
-		currRoomY = global.floor[z-1,2];
+		currRoomX = global.floor[z-1,FLOOR_VALUES.X_POS];
+		currRoomY = global.floor[z-1,FLOOR_VALUES.Y_POS];
 		} else {
 		currRoomX = 0;
 		currRoomY = 0;
@@ -33,7 +33,7 @@ function scr_Extra_Room_Position() {
 
 		if z >= 8 {
 		    for(j = 0; j < global.maxRooms; j++) {
-		        if (posRoomX = global.floor[j,1]) and (posRoomY = global.floor[j,2]) {
+		        if (posRoomX = global.floor[j,FLOOR_VALUES.X_POS]) and (posRoomY = global.floor[j,FLOOR_VALUES.Y_POS]) {
 		            decision = 0;
 		        }
 		    }

@@ -84,7 +84,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		scr_Jump_Movement_v2(2);	
 		
 		if pattern_count = floor(pattern_count_max) {
-			scr_Boss_Stretch("Vertical", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 			attack_stats.bullet_sprite = "spr_booger_bullet"
 			attack_stats.bullet_count = 1;
 			attack_stats.bullet_type = "obj_booger_bullet"

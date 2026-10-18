@@ -1,7 +1,7 @@
-global.floor[global.currentroom,3] = floor(global.floor[global.currentroom,3] / 128) * 128;
+global.floor[global.currentroom,FLOOR_VALUES.SIZE] = floor(global.floor[global.currentroom,FLOOR_VALUES.SIZE] / 128) * 128;
 
-global.roomSizeX = global.floor[global.currentroom,3];
-global.roomSizeY = global.floor[global.currentroom,3];
+global.roomSizeX = global.floor[global.currentroom,FLOOR_VALUES.SIZE];
+global.roomSizeY = global.floor[global.currentroom,FLOOR_VALUES.SIZE];
 
 global.itemcount = 0;
 

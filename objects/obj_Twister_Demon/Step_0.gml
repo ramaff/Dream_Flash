@@ -177,7 +177,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {        
     
     if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Horizontal", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		
         bullet_speed = bossbulletspeed * 0.5;
         bullet_direction = (-5 + random(10)) / bossaccuracy;
@@ -189,7 +189,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = -5;
     }
     if bossActiveAttack[1] = 6 {
-		scr_Boss_Stretch("Horizontal", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		
         bullet_speed = bossbulletspeed * 0.75;
         bullet_direction = (-15 + random(30)) / bossaccuracy;
@@ -232,7 +232,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Horizontal", 0.25);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.25);
 		
         bullet_speed = bossbulletspeed * 1.4;
 		if champ = 0 {
@@ -261,7 +261,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 3 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 		}
 		
 		bullet_part = 2;
@@ -298,7 +298,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.05);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);	
 		}
 		if bossPatternCount mod 3 = 0 and bossPatternCount > 20 {
 			
@@ -308,7 +308,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
 	if bossActiveAttack[1] = 7 {
-		scr_Boss_Stretch("Horizontal", 0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 		
 		bullet_type = obj_Basic_Bullet;
         bullet_direction = bossPatternDirection;

@@ -36,9 +36,9 @@ function scr_Boss_Stats_Setup(_version=1) {
 	//var _boss_num = global.bossval - champval;
 	var _boss_num = 0;
 	if _version = 1 {
-		var _boss_num = bossValue - frac(bossValue)
+		_boss_num = bossValue - frac(bossValue)
 	} else {
-		var _boss_num = boss_value - frac(boss_value)	
+		_boss_num = boss_value - frac(boss_value)	
 	}
 	champval = champ
 	

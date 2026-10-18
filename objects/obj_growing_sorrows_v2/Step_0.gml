@@ -80,7 +80,7 @@ scr_default_attack_settings_v2();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Horizontal", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		
 		var _centered_soul_point_angle = scr_Angle_Converge(scr_Soul_Point(), 270, angle_difference(scr_Soul_Point(), 270) / 2)
 		
@@ -133,7 +133,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		image_index = 3;
 		
@@ -168,7 +168,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 3 {
-		scr_Boss_Stretch("Horizontal", 0.8);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.8);
 		
 		image_index = 3;	
 		
@@ -206,7 +206,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 4 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		image_index = 3;
 		
 		minion_count = 1;

@@ -187,14 +187,14 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		bullet_speed = bossbulletspeed * (2.25 + random(0.4));
 		bullet_count = 1;
 		
         scr_Soul_Shoot();
     }
     if bossActiveAttack[1] = 8 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
         bullet_direction = (-10 + random(20)) / bossaccuracy;
 		bullet_sprite = spr_Enemy_Shot;
 		bullet_type = obj_Sporadic_Bullet;
@@ -207,7 +207,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 2 {
 		
 		//if (bossPatternCount > bossPatternCountMax - 6) {
-			scr_Boss_Stretch("Vertical", 0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 			minion_count = 1;
 	        minion_type = obj_Sweeping_Locust_Clone;
@@ -217,7 +217,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
     }
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
         bullet_direction = (-20 + random(40)) / bossaccuracy;
 		bullet_sprite = spr_Glowy_Enemy_Shot;
@@ -241,10 +241,10 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Vertical", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.05);
 		}
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Vertical", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 			
 			bullet_lifespan = 400;
 			bullet_count = 24;
@@ -298,7 +298,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 5 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Vertical", 0.25);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.25);
 		}
 		
         bullet_direction = bossPatternDirection + (-2 + random(4)) / bossaccuracy;

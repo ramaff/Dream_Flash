@@ -4,94 +4,38 @@ function scr_Memory_Info_Bank(_item = false) {
 	    recoNum = string_digits(itemVal);
 	    recoGroup = string_letters(itemVal);
     
-	    if recoGroup = "Boss" {
-	        recollectionCount = global.recollectionBoss[recoNum];
-	    }
-    
-	    if recoGroup = "A" {
-	        recollectionCount = global.recollectionA[recoNum];
-	    }
-	    if recoGroup = "B" {
-	        recollectionCount = global.recollectionB[recoNum];
-	    }
-	    if recoGroup = "C" {
-	        recollectionCount = global.recollectionC[recoNum];
-	    }
-	    if recoGroup = "D" {
-	        recollectionCount = global.recollectionD[recoNum];
-	    }
-	    if recoGroup = "E" {
-	        recollectionCount = global.recollectionE[recoNum];
-	    }
-	    if recoGroup = "F" {
-	        recollectionCount = global.recollectionF[recoNum];
-	    }
-	    if recoGroup = "G" {
-	        recollectionCount = global.recollectionG[recoNum];
-	    }
-	    if recoGroup = "H" {
-	        recollectionCount = global.recollectionH[recoNum];
-	    }
-		if recoGroup = "I" {
-	        recollectionCount = global.recollectionI[recoNum];
-	    }
-	    if recoGroup = "J" {
-	        recollectionCount = global.recollectionJ[recoNum];
-	    }
-	    if recoGroup = "K" {
-	        recollectionCount = global.recollectionK[recoNum];
-	    }
-		if recoGroup = "L" {
-	        recollectionCount = global.recollectionL[recoNum];
-	    }
-	    if recoGroup = "M" {
-	        recollectionCount = global.recollectionM[recoNum];
-	    }
-		if recoGroup = "N" {
-	        recollectionCount = global.recollectionN[recoNum];
-	    }
-		if recoGroup = "OA" {
-	        recollectionCount = global.recollectionOA[recoNum];
-	    }
-		if recoGroup = "OB" {
-	        recollectionCount = global.recollectionOB[recoNum];
-	    }
-		if recoGroup = "OC" {
-	        recollectionCount = global.recollectionOC[recoNum];
-	    }
-		if recoGroup = "P" {
-	        recollectionCount = global.recollectionP[recoNum];
-	    }
-	    if recoGroup = "Q" {
-	        recollectionCount = global.recollectionQ[recoNum];
-	    }
-	    if recoGroup = "R" {
-	        recollectionCount = global.recollectionR[recoNum];
-	    }
-		if recoGroup = "S" {
-	        recollectionCount = global.recollectionS[recoNum];
-	    }
-		if recoGroup = "T" {
-	        recollectionCount = global.recollectionT[recoNum];
-	    }
-		if recoGroup = "U" {
-	        recollectionCount = global.recollectionU[recoNum];
-	    }
-		if recoGroup = "W" {
-	        recollectionCount = global.recollectionW[recoNum];
-	    }
-		if recoGroup = "V" {
-	        recollectionCount = global.recollectionV[recoNum];
-	    }
-		if recoGroup = "XA" {
-	        recollectionCount = global.recollectionXA[recoNum];
-	    }
-		if recoGroup = "XB" {
-	        recollectionCount = global.recollectionXB[recoNum];
-	    }
-		if recoGroup = "XC" {
-	        recollectionCount = global.recollectionXC[recoNum];
-	    }
+        switch (recoGroup) {
+        	case "Boss": recollectionCount = global.recollectionBoss[recoNum] break;
+        	case "A": recollectionCount = global.recollectionA[recoNum] break;
+        	case "B": recollectionCount = global.recollectionB[recoNum] break;
+        	case "C": recollectionCount = global.recollectionC[recoNum] break;
+        	case "D": recollectionCount = global.recollectionD[recoNum] break;
+        	case "E": recollectionCount = global.recollectionE[recoNum] break;
+        	case "F": recollectionCount = global.recollectionF[recoNum] break;
+        	case "G": recollectionCount = global.recollectionG[recoNum] break;
+        	case "H": recollectionCount = global.recollectionH[recoNum] break;
+        	case "I": recollectionCount = global.recollectionI[recoNum] break;
+        	case "J": recollectionCount = global.recollectionJ[recoNum] break;
+        	case "K": recollectionCount = global.recollectionK[recoNum] break;
+        	case "L": recollectionCount = global.recollectionL[recoNum] break;
+        	case "M": recollectionCount = global.recollectionM[recoNum] break;
+        	case "N": recollectionCount = global.recollectionN[recoNum] break;
+        	case "OA": recollectionCount = global.recollectionOA[recoNum] break;
+        	case "OB": recollectionCount = global.recollectionOB[recoNum] break;
+        	case "OC": recollectionCount = global.recollectionOC[recoNum] break;
+        	case "P": recollectionCount = global.recollectionP[recoNum] break;
+        	case "Q": recollectionCount = global.recollectionQ[recoNum] break;
+        	case "R": recollectionCount = global.recollectionR[recoNum] break;
+        	case "S": recollectionCount = global.recollectionS[recoNum] break;
+        	case "T": recollectionCount = global.recollectionT[recoNum] break;
+        	case "U": recollectionCount = global.recollectionU[recoNum] break;
+        	case "V": recollectionCount = global.recollectionV[recoNum] break;
+        	case "W": recollectionCount = global.recollectionW[recoNum] break;
+        	case "XA": recollectionCount = global.recollectionXA[recoNum] break;
+        	case "XB": recollectionCount = global.recollectionXB[recoNum] break;
+        	case "XC": recollectionCount = global.recollectionXC[recoNum] break;
+        }
+        
 	} else {
 	    recollectionCount = global.recollectionWeap[itemVal];
 	}
@@ -102,8 +46,6 @@ function scr_Memory_Info_Bank(_item = false) {
 	
 	scr_State_Memory();
 	scr_Information_Memory();
-
-
 
 
 }

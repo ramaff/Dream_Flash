@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"scr_Room_Depth",
+  "%Name":"scr_Floor_Enums",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"scr_Room_Depth",
+  "name":"scr_Floor_Enums",
   "parent":{
-    "name":"Utility Commands",
-    "path":"folders/Scripts/Utility Commands.yy",
+    "name":"Room Commands",
+    "path":"folders/Scripts/Room Commands.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

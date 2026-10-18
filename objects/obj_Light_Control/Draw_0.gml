@@ -11,7 +11,7 @@ if surface_exists(surf) {
 		flash_color = make_color_rgb(205,150,255);	
 	}
 
-    var _room_environment = global.floor[global.currentroom,4];
+    var _room_environment = global.floor[global.currentroom,FLOOR_VALUES.BACKGROUND];
     
     global.roomdarkness = 0.025 //* global.currentchapter;
 	if global.currentchapter {

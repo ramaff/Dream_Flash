@@ -15,5 +15,4 @@ function scr_Recollection_Panel_Assign(_ids, _index) {
 	}
 
 
-
 }

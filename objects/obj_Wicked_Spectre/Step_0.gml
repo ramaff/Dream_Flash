@@ -171,7 +171,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 
 	if bossActiveAttack[1] = 1 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Vertical", 0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		}
 		
         if champ != 2 {
@@ -218,7 +218,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_type = obj_Smart_Spin_Phase_Bullet;
         bullet_count = 12;
@@ -234,7 +234,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
     if bossActiveAttack[1] = 3 {
 		if bossPatternCount mod 5 = 0{
-			scr_Boss_Stretch("Horizontal", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 		}
         bossPhase = 1;
         scr_Boss_Dash_Movement(40,10);
@@ -264,7 +264,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	            bullet_speed = bossbulletspeed * 1.2;
 	        }
 			
-			scr_Boss_Stretch("Vertical", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 			
 			scr_Just_Shoot();
 		}
@@ -273,7 +273,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     
     if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		}
 		
         bullet_count = 4;

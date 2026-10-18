@@ -163,7 +163,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		bullet_speed = bossbulletspeed * (1.2 + random(0.05));
         if champ = 1 {
             bullet_type = obj_Wrath_Explode_Shot;
@@ -180,7 +180,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = -1;
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		bullet_size = 1.25;
 		if champ = 0 {
 	        bullet_count = 8;
@@ -210,7 +210,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = -3;
     }
     if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
         bullet_count = 4;
         bullet_speed = bossbulletspeed * (1.33 + random(0.03));
         bullet_direction = random(360);
@@ -240,7 +240,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
         bullet_speed = bossbulletspeed * (1.25 + random(0.3));
 		bullet_size = 0.6;
@@ -255,7 +255,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 4 {
     
         if bossPatternCount mod 200 = 0 {
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
             minion_count = 2;
             minion_type = obj_Unrest_Spirit;
             if champ = 1 {
@@ -275,7 +275,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 6 {
     
         if bossPatternCount mod 300 = 0 {
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
             minion_count = 2;
             minion_type = obj_Demon_Unrest;
             minion_health = bossmaxhealth / 15;
@@ -285,7 +285,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         if bossPatternCount mod 4 = 0 {
 			
 			if bossPatternCount mod 16 = 0 {
-				scr_Boss_Stretch("Vertical", 0.05);
+				scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.05);
 			}
 			
             scr_Default_Attack_Settings();

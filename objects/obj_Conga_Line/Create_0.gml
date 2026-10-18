@@ -52,7 +52,7 @@ if instance_number(obj_conga_line) <= total_num {
 			
 			champ = other.champ;
 			boost = other.boost;
-			difficulty = global.floor[global.currentroom,24];
+			difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY];
 		}
 	}
 }

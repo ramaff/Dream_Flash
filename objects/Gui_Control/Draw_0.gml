@@ -10,25 +10,26 @@ var _room_y_down = 0;
 var _i;
 
 for(_i = 0; _i <= global.maxRooms; _i++) {
-    if global.floor[global.currentroom,1] = global.floor[_i,1] + 1
-    if global.floor[global.currentroom,2] = global.floor[_i,2] {
-        _room_x_down = 1;
+    var _xc = global.floor[global.currentroom,FLOOR_VALUES.X_POS]
+    var _x = global.floor[_i,FLOOR_VALUES.X_POS]
+    var _yc = global.floor[global.currentroom,FLOOR_VALUES.Y_POS]
+    var _y = global.floor[_i,FLOOR_VALUES.Y_POS]
+    
+    if _xc == _x+1 and _yc == _y{
+        _room_x_down = 1
     }
-    if global.floor[global.currentroom,1] = global.floor[_i,1] - 1
-    if global.floor[global.currentroom,2] = global.floor[_i,2] {
-        _room_x_up = 1;
+    if _xc == _x-1 and _yc == _y{
+        _room_x_up = 1
     }
-    if global.floor[global.currentroom,1] = global.floor[_i,1]
-    if global.floor[global.currentroom,2] = global.floor[_i,2] + 1 {
-        _room_y_up = 1;
+    if _xc == _x and _yc ==  _y+1{
+        _room_y_up = 1
     }
-    if global.floor[global.currentroom,1] = global.floor[_i,1]
-    if global.floor[global.currentroom,2] = global.floor[_i,2] - 1 {
-        _room_y_down = 1;
+    if _xc == _x and _yc == _y-1{
+        _room_y_down = 1
     }
 }
 
-var _size = global.floor[global.currentroom,3];
+var _size = global.floor[global.currentroom,FLOOR_VALUES.SIZE];
 var _x_pos = (room_width / 2) - (_size / 2);
 var _y_pos = (room_height / 2) - (_size / 2);
 

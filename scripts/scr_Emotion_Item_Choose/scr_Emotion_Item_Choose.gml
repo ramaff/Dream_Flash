@@ -19,12 +19,12 @@ function scr_Emotion_Item_Choose(_class, _counter, _room) {
 
 	var dItem = 0;
 
-	var _f = 1;
-	for(_f = 1; _f <= 12; _f++) {
-		if itemtype = string(global.floor[_room,_f+6]) {
-			dItem = 1;	
-		}
-	}
+    var _f = 1;
+    for(_f = 1; _f <= 12; _f++) {
+    	if itemtype = string(global.floor[_room,FLOOR_VALUES.ITEM_X_BOSS + _f - 1]) {
+    		dItem = 1;	
+    	}
+    }
 
 	if _counter >= 10 {
 		dItem = 0;	

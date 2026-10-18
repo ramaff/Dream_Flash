@@ -23,21 +23,16 @@ function scr_XC02_Shot_Mod(){
 		shot_stats.Shot_Homing_Range = max(150, shot_stats.Shot_Homing_Range + 150);
 		shot_stats.Shot_Homing_Speed = max(3, shot_stats.Shot_Homing_Speed + 2);
 		
-		/* shot_stats.Shot_Aura = 1;
-		shot_stats.Shot_Aura_Power = shot_stats.Shot_Power;
-		shot_stats.Shot_Aura_Range = 100; */
-		
 		shot_stats.Shot_Pierce += 5;
 		shot_stats.Shot_Extra_Hits_Frequency = 60;
 		
-		//if shot_stats.Shot_Trail = 0 {
-			shot_stats.Shot_Trail = 3;
-			shot_stats.Shot_Trail_Type = "obj_Black_Hole_Part"
-			shot_stats.Shot_Trail_Sprite = "spr_Soul_Big_Bit";
-			shot_stats.Shot_Trail_Color_1 = make_color_rgb(50, 0, 100)
-			shot_stats.Shot_Trail_Color_2 = make_color_rgb(50, 0, 250)
-			shot_stats.Shot_Trail_Life = 15;
-			shot_stats.Shot_Trail_Area = 150;
-			shot_stats.Shot_Trail_Frequency = 4;
+        shot_stats.Shot_Trail = 3;
+        shot_stats.Shot_Trail_Type = "obj_Black_Hole_Part"
+        shot_stats.Shot_Trail_Sprite = "spr_Soul_Big_Bit";
+        shot_stats.Shot_Trail_Color_1 = make_color_rgb(50, 0, 100)
+        shot_stats.Shot_Trail_Color_2 = make_color_rgb(50, 0, 250)
+        shot_stats.Shot_Trail_Life = 15;
+        shot_stats.Shot_Trail_Area = 150;
+        shot_stats.Shot_Trail_Frequency = 4;
 	}
 }

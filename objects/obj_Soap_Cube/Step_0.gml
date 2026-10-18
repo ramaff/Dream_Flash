@@ -63,7 +63,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.8);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.8);
 			
 			repeat(4) {
 				boss_xoffset = -50 + random(100);

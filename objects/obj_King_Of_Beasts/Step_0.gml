@@ -172,7 +172,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
 		
 		if bossPatternCount = 1 and tier = 0 {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 			bullet_type = obj_Direction_Phase_Bullet;
 			bullet_sprite = spr_Enemy_Bullet_Spike;
@@ -183,7 +183,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			
 			scr_Just_Shoot();
 		} else if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 			bullet_speed = bossbulletspeed;
 		
@@ -219,7 +219,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 		
 		if tier >= 3 and bossPatternCount mod 60 = 0 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 			
 			bullet_speed = bossbulletspeed;
 		
@@ -255,7 +255,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
     if bossActiveAttack[1] = 2 {
 		
-		scr_Boss_Stretch("Vertical", 0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.05);
 		
 		if bossPatternCount = 16 {
 			bossPatternCooldown += 60;	
@@ -337,7 +337,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 			bullet_type = obj_Direction_Phase_Bullet;
 			bullet_sprite = spr_Enemy_Bullet_Spike;
@@ -371,11 +371,11 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.075);
 		}
 		
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Vertical", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 			
 	        bullet_direction = 0;
 	        bullet_count = 1;
@@ -410,7 +410,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 		if tier >= 2 {
 		if bossPatternCount mod fac = 0 and bossPatternCount < 300 and bossPatternCount > 60 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 			
 	        bullet_direction = 0;
 	        bullet_count = 1;

@@ -3,31 +3,31 @@
 function scr_Stat_Field_Spawn() {
 	var itemPick = "";
     
-	var j;
-	for(j = 1; j <= 13; j++) {
-	    global.floor[global.currentroom,6 + j] = "00"; 
-	}
+    var j;
+    for(j = 0; j < 13; j++) {
+    	global.floor[global.currentroom,FLOOR_VALUES.ITEM_X_BOSS + j] = "00"; 
+    }
         
 	var itemNumChoice = scr_Item_Field_Count(2)
 	
-	var itemNumPick = 1;
-	var class = global.floor[global.currentroom,0];
-	for(j = 1; j <= itemNumChoice; j++) {
-		i = global.currentroom;
-		if class = "Emotion Field" {
-			itemPick = scr_Emotion_Item_Choose(class,0, i);
-		} else {
-			itemPick = scr_Class_Item_Choose(class,0);
-		}
-	    global.floor[global.currentroom,6+j] = itemPick;
-	}
-	//global.floor[global.currentroom,19] = scr_Stat_Up_Choose(class);
-	var field = global.floor[global.currentroom,0];
-	var i;
-	var item = []
-	for(i = 1; i <= 13; i++) {
-	    item[i] = global.floor[global.currentroom,6+i];
-	}
+    var itemNumPick = 1;
+    var class = global.floor[global.currentroom,FLOOR_VALUES.TYPE];
+    for(j = 1; j <= itemNumChoice; j++) {
+    	i = global.currentroom;
+    	if class = "Emotion Field" {
+    		itemPick = scr_Emotion_Item_Choose(class,0, i);
+    	} else {
+    		itemPick = scr_Class_Item_Choose(class,0);
+    	}
+        global.floor[global.currentroom,FLOOR_VALUES.ITEM_X_BOSS + j - 1] = itemPick;
+    }
+    
+    var field = global.floor[global.currentroom,FLOOR_VALUES.TYPE];
+    var i;
+    var item = []
+    for(i = 1; i <= 13; i++) {
+        item[i] = global.floor[global.currentroom,FLOOR_VALUES.ITEM_X_BOSS + i - 1];
+    }
             
 	if global.OA[5] > 0 and array_length(global.OA5rooms[global.currentroom]) = 0 {
 		if scr_OA05_Current_Room_Add() {

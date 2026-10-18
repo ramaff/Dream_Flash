@@ -12,6 +12,4 @@ function scr_New_Face_Direction() {
 			image_xscale = abs(image_xscale);
 		}
 	}
-
-
 }

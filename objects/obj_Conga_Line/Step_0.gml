@@ -103,7 +103,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count = 1 {
 		
-			scr_Boss_Stretch("Horizontal", 1.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1.5);
 		
 			bullet_direction = direction
 			bullet_count = 2;
@@ -144,7 +144,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count = 1 {
 		
-			scr_Boss_Stretch("Horizontal", 1.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1.5);
 		
 			bullet_direction = random(360);
 			bullet_count = 8;
@@ -185,7 +185,7 @@ if active_attack = 1 {
 		scr_Boss_Wobble("Horizontal", 2, 0.25, 0)	
 	}
 	if image_index = 5 {
-		scr_Boss_Stretch("Vertical", 0.8);	
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.8);	
 	}
 } else if active_attack = 2 {
 	var holdFrame = 1;
@@ -200,27 +200,6 @@ if active_attack = 1 {
 	}
 } else {
 	sprite_index = spr_Conga_Line;
-	/*
-	switch(conga_type) {
-		case "normal":
-			sprite_index = spr_Conga_Line_v2;
-			break;
-		case "angry":
-			sprite_index = spr_Conga_Line_v2_Angry;
-			break;
-		case "shades":
-			sprite_index = spr_Conga_Line_v2_Cool;
-			break;
-		case "dope":
-			sprite_index = spr_Conga_Line_v2_Dope;
-			break;
-		case "dopey":
-			sprite_index = spr_Conga_Line_v2_Dopey;
-			break;
-		default:
-			sprite_index = spr_Conga_Line_v2;
-			break;
-	} */
 }
 
 // So that the boss hurts soul on collision

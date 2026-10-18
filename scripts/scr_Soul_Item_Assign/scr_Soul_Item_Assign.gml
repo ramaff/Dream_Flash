@@ -1,5 +1,6 @@
 function scr_Soul_Item_Assign() {
-	
+	var i;
+    
 	for(i = 1; i <= 99; i++) {
 		if global.A[i] >= 1 {
 	        numOfButts++

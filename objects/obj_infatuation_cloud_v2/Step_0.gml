@@ -184,7 +184,7 @@ bullet_power = bosspower;
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_type = obj_Lob_Heart_Spawn_Bullet;
 		//bullet_type = obj_Lob_Home_Bullet;
@@ -219,7 +219,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_type = obj_Rebound_Bullet;
 		bullet_lifespan = 240 + (pattern_count * 20) + random(120);
@@ -234,7 +234,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 3 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_size = 1.2;
 		bullet_lifespan = 90 + random(30);
@@ -271,7 +271,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 4 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_type = obj_Lob_Direction_Bullet;
 		
@@ -291,7 +291,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 5 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_part = 2;
 		bullet_part_sprite = spr_Bullet_Tear_Part;
@@ -334,7 +334,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 6 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_type = obj_Lob_Direction_Bullet;
 		
@@ -368,7 +368,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 99 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_type = obj_Lob_Home_Bullet;
 		bullet_sprite = spr_Blood_Tear;
@@ -389,7 +389,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 7 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_count = 3;
 		bullet_spread = 120;
@@ -406,7 +406,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 8 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
 		bullet_type = obj_Zig_Zag_Seeker_Bullet;
 		bullet_sprite = spr_Yellow_Heart_Bullet
@@ -419,7 +419,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 9 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_direction = scr_Boss_Bullet_Direction_Formula(pattern_direction, 45)
 		pattern_direction = direction + 180;

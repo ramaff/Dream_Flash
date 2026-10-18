@@ -202,7 +202,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 1 {
 		
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 		}
 		scr_Default_Attack_Settings();
         bullet_power = bosspower;
@@ -231,7 +231,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 
     if bossActiveAttack[1] = 2 {
 		
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 			
 	    bullet_direction = random(360);
 	    bullet_count = 1;
@@ -246,7 +246,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
         bullet_direction = bossPatternDirection;
 	    bullet_count = 4;
@@ -264,7 +264,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
         bullet_type = obj_Miner_Shoot_Bullet;
 		bullet_sprite = spr_Boss_Pink_Bomb;
@@ -278,7 +278,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
         bullet_direction = bossPatternDirection;
 	    bullet_count = 1;
@@ -300,7 +300,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 6 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
 		bullet_type = obj_Incoming_Tear_Bullet;
 		bullet_sprite = spr_Water_Drop_Bullet;
@@ -310,7 +310,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 7 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
         bullet_direction = bossPatternDirection;
 	    bullet_count = 2;
@@ -333,7 +333,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 8 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
 		bullet_type = obj_Boss_Spike;
 		bullet_sprite = spr_Boss_Ground_Spike;
@@ -354,7 +354,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 9 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
 		bullet_count = 4;
 		bullet_spread = 360 / bullet_count;
@@ -397,7 +397,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 10 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.03);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.03);	
 		}
 		
 		bossPatternX = lerp(bossPatternX,obj_Soul_Parent.perX - x,0.02);
@@ -486,7 +486,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 11 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
         bullet_direction = bossPatternDirection;
 	    bullet_count = 4;
@@ -514,7 +514,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 12 {
 		
 		if bossPatternCountMax - bossPatternCount = 0 {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		}
 		
 		scr_Boss_Dash_Movement(30,30);
@@ -528,7 +528,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if bossPatternCount <= 1 {
 			
-			scr_Boss_Stretch("Horizontal", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1);
 			scr_Screen_Shake(10,5);	
 			
 			state = states.normal;

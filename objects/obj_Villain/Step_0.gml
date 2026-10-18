@@ -197,7 +197,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		bullet_sprite = spr_Glowy_Ruby_Shot;
 		
 		if bossPatternCount mod 2 = 0 {
-			scr_Boss_Stretch("Vertical", 0.2);	
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);	
 		}
     
         bullet_speed = bossbulletspeed * (1.75 + random(0.05));
@@ -249,7 +249,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if champ = 0 {
 			if bossPatternCount = bossPatternCountMax {
-				scr_Boss_Stretch("Horizontal", 0.5);
+				scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 				
 				bullet_sprite = spr_Glowy_Ruby_Shot;
 				bullet_count = 24;
@@ -294,7 +294,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal",0.02)
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.02)
 		
         scr_Boss_Dash_Movement(60,60);
 		
@@ -304,7 +304,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		if bossPatternCount mod 50 < 10 and bossPatternCount < 340 {
 			
 			if bossPatternCount mod 50 = 0 {
-				scr_Boss_Stretch("Horizontal", 0.4);
+				scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			}
 			bullet_type = obj_Boss_Sword;
 			bullet_sprite = spr_Boss_Sword;
@@ -351,7 +351,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if bossPatternCount mod 16 = 0 {
 			
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 			bullet_type = obj_Homing_Trail_Bullet;
 			bullet_sprite = spr_Glowy_Ruby_Shot;

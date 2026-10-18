@@ -22,20 +22,20 @@ room_data_update = function () {
 
     var _spacing = 48
     
-    var _base_x = global.floor[current_room,1]
-    var _base_y = global.floor[current_room,2]
+    var _base_x = global.floor[current_room,FLOOR_VALUES.X_POS]
+    var _base_y = global.floor[current_room,FLOOR_VALUES.Y_POS]
     
     if room_on != -1{
-        _base_x = global.floor[room_on,1]
-        _base_y = global.floor[room_on,2]
+        _base_x = global.floor[room_on,FLOOR_VALUES.X_POS]
+        _base_y = global.floor[room_on,FLOOR_VALUES.Y_POS]
     }
     
 	for (var i = 0; i <= global.maxRooms; i++) {
-        var _cx = global.floor[i,1]
-        var _cy = global.floor[i,2]
+        var _cx = global.floor[i,FLOOR_VALUES.X_POS]
+        var _cy = global.floor[i,FLOOR_VALUES.Y_POS]
 		var _gx = _base_x - _cx
 		var _gy = _base_y - _cy
-		var _type = global.floor[i,0]
+		var _type = global.floor[i,FLOOR_VALUES.TYPE]
         var _visited = global.floor[i,FLOOR_VALUES.VISITED]
         
 		room_x[i] = (_gx * _spacing) - (_gy * _spacing) + _base_x - _base_y

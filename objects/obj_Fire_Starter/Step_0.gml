@@ -158,7 +158,7 @@ if bossActiveAttackDelay[1] <= 0 {
     }
 	*/
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
         bullet_count = 5;
         if champ = 1 {
@@ -180,7 +180,7 @@ if bossActiveAttackDelay[1] <= 0 {
 		bossActiveAttack[1] = -2;
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
         bullet_type = obj_Homing_Block_Bullet;
         bullet_sprite = spr_Extinguishing_Shot;
@@ -208,7 +208,7 @@ if bossActiveAttackDelay[1] <= 0 {
 		bossActiveAttack[1] = -3;
     }
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
         var bossdirection = scr_Soul_Point()
         speed = 4 * bossmovespeed;
@@ -218,7 +218,7 @@ if bossActiveAttackDelay[1] <= 0 {
 		bossActiveAttack[1] = -4;
     }
     if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Horizontal", 0.45);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.45);
 		
         bullet_type = obj_Fire_Spawning_Bullet;
         bullet_sprite = spr_Fire_Shot;
@@ -285,7 +285,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
         bullet_count = 12;
 		

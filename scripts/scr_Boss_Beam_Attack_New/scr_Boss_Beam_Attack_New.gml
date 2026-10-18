@@ -1,4 +1,4 @@
-function scr_Boss_Beam_Attack_New(beamOffest, beamFrame, active = false) {
+function scr_Boss_Beam_Attack_New(beamOffset, beamFrame, active = false) {
 	var beamseg = 1;
 	//var curvedir = other.Shot_Beam_Curve * (-1 + random(2))
 	
@@ -81,8 +81,8 @@ function scr_Boss_Beam_Attack_New(beamOffest, beamFrame, active = false) {
 	        offsety = boss_yoffset;
 	    }
         
-	    bossxx[boss_beam_num] = x + offsetx + lengthdir_x(16+beamOffest,angle);
-	    bossyy[boss_beam_num] = y + offsety + lengthdir_y(16+beamOffest,angle);
+	    bossxx[boss_beam_num] = x + offsetx + lengthdir_x(16+beamOffset,angle);
+	    bossyy[boss_beam_num] = y + offsety + lengthdir_y(16+beamOffset,angle);
         
 	    //scr_Boss_Beam_Draw(angle,length);
 		

@@ -117,11 +117,11 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     if bossActiveAttack[1] = 1 {
 		if bossPatternCount mod 15 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.075);
 		}
 		
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		
 	        bullet_count = 1;
 	        bullet_direction = 0;
@@ -142,11 +142,11 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 2 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.075);
 		}
 		
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 	        bullet_direction = 0;
 	        bullet_count = 1;
@@ -168,7 +168,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		
         minion_count = 2;
         minion_type = obj_Crush_Ghost;
@@ -182,7 +182,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 4 {
 		
 		if bossPatternCountMax - bossPatternCount = 0 {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		}
 		
 		scr_Boss_Dash_Movement(30,30);
@@ -196,7 +196,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if bossPatternCount <= 1 {
 			
-			scr_Boss_Stretch("Horizontal", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1);
 			scr_Screen_Shake(10,5);	
 			
 			state = states.normal	
@@ -224,11 +224,11 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 5 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.075);
 		}
 		
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 	        bullet_direction = 0;
 	        bullet_count = 1;

@@ -179,7 +179,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 1 {
 		
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 			bullet_type = obj_Sleep_Cloud;
 			bullet_sprite = spr_Sleep_Cloud;
@@ -207,7 +207,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			
 			scr_Soul_Shoot();
 		} else {
-			scr_Boss_Stretch("Horizontal", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 			
 			
 			if bossPatternCount = bossPatternCountMax - 1 {
@@ -242,7 +242,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
     if bossActiveAttack[1] = 2 {
 		
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
 		bullet_type = obj_Homing_Bullet_Circle;
 		bullet_sprite = spr_Glowy_Blue_Shot;
@@ -262,7 +262,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
 		minion_count = 1;
         minion_type = obj_Satellite;
@@ -275,7 +275,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         scr_Minion_Spawn();
     }
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
 		bullet_type = obj_Homing_Bullet_Crescent;
 		bullet_sprite = spr_Glowy_Blue_Shot;

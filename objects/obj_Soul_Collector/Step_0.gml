@@ -337,7 +337,7 @@ if currentphase = 1 {
         //coreNum = other.coreCount;
         bossID = other.bossID;
         //currentphase = other.currentphase;
-		difficulty = global.floor[global.currentroom,24];
+		difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY];
     }
     instance_destroy();
 }

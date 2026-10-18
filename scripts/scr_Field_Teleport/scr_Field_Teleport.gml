@@ -2,13 +2,13 @@ function scr_Field_Teleport() {
 	var xv = room_width / 2;
 	var yv = room_height / 2;
 
-	potx = xv - ((global.roomSizeX - 16) / 2) + random(global.roomSizeX - 16);
-	poty = yv - ((global.roomSizeY - 16) / 2) + random(global.roomSizeY - 16);
+	var potx = xv - ((global.roomSizeX - 16) / 2) + random(global.roomSizeX - 16);
+	var poty = yv - ((global.roomSizeY - 16) / 2) + random(global.roomSizeY - 16);
 
 	var xval = potx - xv;
 	var yval = poty - yv;
 	var inside = 0;
-	away = 0;
+	var away = 0;
 	var port = 0;
 
 
@@ -17,10 +17,10 @@ function scr_Field_Teleport() {
 	}
 
 	with obj_Soul_Parent {
-	    if distance_to_point(other.potx, other.poty) > 100 {
-	        other.away = 1;
+	    if distance_to_point(potx, poty) > 100 {
+	        away = 1;
 	    } else {
-	        other.away = 0;
+	        away = 0;
 	    }
 	}
 

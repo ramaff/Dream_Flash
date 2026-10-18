@@ -150,7 +150,7 @@ if champ = 8 {
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_direction = scr_Boss_Bullet_Direction_Formula(pattern_direction, 45)
 		pattern_direction = scr_Angle_Converge(pattern_direction, scr_Soul_Point(), 10);
@@ -178,7 +178,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_count = 4;
 		bullet_spread = 90;
@@ -203,7 +203,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 3 {
 	
-		scr_Boss_Stretch("Vertical", 0.65);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.65);
 		
 		bullet_type = obj_Lob_Direction_Bullet
 		
@@ -223,7 +223,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 4 {
 	
-		scr_Boss_Stretch("Vertical", 0.65);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.65);
 		
 		bullet_type = obj_Lob_Direction_Bullet
 		bullet_count = 3;
@@ -247,7 +247,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 5 {
 	
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_type = obj_Lob_Direction_Bullet;
 		
@@ -278,7 +278,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 6 {
 	
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_speed = bossbulletspeed * (2.5 + random(0.5));
 		bullet_size = 1.4;

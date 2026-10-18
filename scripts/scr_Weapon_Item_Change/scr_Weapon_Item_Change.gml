@@ -31,7 +31,7 @@ function scr_Weapon_Item_Change(_i = 0) {
 	        dreamcost = 0;
 	        nightmarecost = 0;
 	        global.floor[global.currentroom,itemData] = itemVal;
-	        if global.floor[global.currentroom,0] = "Shop" {
+	        if global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Shop" {
 	            global.floor[global.currentroom,itemData] = itemVal + 0.1;
 	            path_start(Shop_Path,0.25,path_action_continue,1);
 	            path_position = other.path_position;

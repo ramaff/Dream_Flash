@@ -41,7 +41,7 @@ if activeAttackDelay <= 0 and patternCooldown <= 0 and patternCount > 0 {
    
     if activeAttack = 1 {
 		if patternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1);
 			
 			bullet_type = obj_Bubble_Bullet;
 			bullet_sprite = spr_Pink_Bubble_Bullet;

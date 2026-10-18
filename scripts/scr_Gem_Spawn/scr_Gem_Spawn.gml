@@ -1,7 +1,7 @@
 function scr_Gem_Spawn() {
-	gcount = 0;
-	totalg = 0;
-	for(i = 0; i < 99; i++) {
+	var gcount = 0;
+	var totalg = 0;
+	for(var i = 0; i < 99; i++) {
 	    totalg += global.G[i];
 	}
 

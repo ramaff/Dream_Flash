@@ -212,7 +212,7 @@ bullet_sprite = spr_Boss_Ninja_Star;
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
 		bullet_direction = pattern_direction
 		bullet_speed = bossbulletspeed * 1.75;
@@ -247,7 +247,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
 		bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 15)
 		bullet_speed = bossbulletspeed * 2;
@@ -328,7 +328,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 			pattern_direction = scr_Soul_Point()	
 		}
 		
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
 		bullet_speed = bossbulletspeed * 2.25;
 	    bullet_direction = pattern_direction;
@@ -364,7 +364,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
         direction = dash_direction;	
 		
 		if pattern_count mod 3 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 			
 			bullet_speed = bossbulletspeed * (1.9 + (pattern_count * 0.05));
 			bullet_direction = dash_direction;
@@ -377,7 +377,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 5 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
 		bullet_direction = pattern_direction
 		bullet_speed = bossbulletspeed * 2.75;
@@ -411,7 +411,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 6 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
 		bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 15)
 		bullet_speed = bossbulletspeed * 2;

@@ -146,7 +146,7 @@ scr_default_attack_settings_v2();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Horizontal", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.15);
 		
 		attack_stats.bullet_direction = 270
 		attack_stats.bullet_sprite = "spr_Holy_Tear_Bullet"
@@ -190,7 +190,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Vertical", 0.5);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.5);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 30)
 		attack_stats.bullet_sprite = "spr_Soaring_Echo"
@@ -242,7 +242,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 3 {
-		scr_Boss_Stretch("Horizontal", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.15);
 		
 		attack_stats.bullet_direction = 270
 		attack_stats.bullet_sprite = "spr_Holy_Tear_Bullet"
@@ -289,7 +289,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 4 {
-		scr_Boss_Stretch("Horizontal", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.15);
 		
 		if pattern_count mod 12 = 1 {
 			attack_stats.bullet_sprite = "spr_Glowy_Orange_Shot"
@@ -362,7 +362,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		}
 		
 		if pattern_count mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal",0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);	
 		}
 		if pattern_count mod 60 = 1 {
 			attack_stats.bullet_sprite = "spr_blue_bullet_v2"
@@ -390,7 +390,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	if active_attack = 6 {
 	
 		if pattern_count = pattern_count_max || pattern_count = floor(pattern_count_max / 2) {
-			scr_Boss_Stretch("Horizontal",0.6);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.6);
 			
 			attack_stats.bullet_type = "obj_mega_halo_ball"
 			attack_stats.bullet_life_span = 480;
@@ -404,7 +404,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 			scr_boss_shoot_v2();
 		}
 		
-		scr_Boss_Stretch("Horizontal",0.1);	
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);	
 		if pattern_count < pattern_count_max {
 			attack_stats.bullet_sprite = "spr_blue_bullet_v2"
 			attack_stats.bullet_type = "obj_basic_bullet_v2"
@@ -457,7 +457,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		}
 		
 		if pattern_count mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal",0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);	
 		}
 		if pattern_count mod 60 = 1 {
 			var _dir = image_angle + 270;
@@ -475,7 +475,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 8 {
-		scr_Boss_Stretch("Horizontal", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.15);
 		
 		if pattern_count = pattern_count_max {
 				
@@ -535,7 +535,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	if active_attack = 9 {
 		
 		if pattern_count = pattern_count_max {
-			scr_Boss_Stretch("Vertical", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 			image_index = 3;
 			
 			minion_count = 1;
@@ -576,7 +576,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 10 {
-		scr_Boss_Stretch("Horizontal", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.15);
 		
 		if pattern_count = pattern_count_max {
 				

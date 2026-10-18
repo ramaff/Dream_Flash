@@ -252,7 +252,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 1 {
 		
 		if bossPatternCountMax - bossPatternCount = 0 {
-			scr_Boss_Stretch("Horizontal", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		}
 		
 		scr_Boss_Dash_Movement(4,2);
@@ -265,7 +265,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		//if (ghit = 1 and state = states.normal) {
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.75);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.75);
 			scr_Screen_Shake(3,5);
 			
 			bullet_speed = bossbulletspeed * (1.75 + random(0.35));
@@ -301,7 +301,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		//}
 		
 		if bossPatternCountMax - bossPatternCount = 0 and bossHopCount = 5 {
-			scr_Boss_Stretch("Horizontal", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		}
 		
 		scr_Boss_Dash_Movement(4,2);
@@ -338,7 +338,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 				speed = 0;
 			}
 			
-			scr_Boss_Stretch("Horizontal", 0.25);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.25);
 			
 			bullet_speed = bossbulletspeed * 1.5;
 	        bullet_type = obj_Basic_Bullet;
@@ -402,7 +402,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 				speed = 0;
 			}
 			
-			scr_Boss_Stretch("Horizontal", 0.25);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.25);
 			
 			bullet_speed = bossbulletspeed * 1.5;
 	        bullet_type = obj_Basic_Bullet;
@@ -434,7 +434,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 4 {
 		
 		if bossPatternCountMax - bossPatternCount = 0 {
-			scr_Boss_Stretch("Horizontal", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		}
 		
 		scr_Boss_Dash_Movement(30,30);
@@ -448,7 +448,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if bossPatternCount <= 1 {
 			
-			scr_Boss_Stretch("Horizontal", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1);
 			scr_Screen_Shake(10,5);	
 			
 			state = states.normal	
@@ -510,7 +510,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 				speed = 0;
 			}
 			
-			scr_Boss_Stretch("Horizontal", 0.25);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.25);
 			
 			bullet_speed = bossbulletspeed * 1.5;
 	        bullet_type = obj_Basic_Bullet;

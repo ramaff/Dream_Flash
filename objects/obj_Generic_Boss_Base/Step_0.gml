@@ -193,7 +193,7 @@ if bossActiveAttackDelay[1] <= 0 {
         
 
     if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.4);
 		
         minion_count = 4;
         minion_type = obj_Spooked_Ghoul;
@@ -216,7 +216,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
     
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical",0.8);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.8);
 		bullet_direction = (-90 + random(180)) / bossaccuracy
 		
 		bullet_part_life = 25;
@@ -238,7 +238,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 2 {
 		//if bossSizeY > 0.75 {
 		if bossPatternCount mod 15 = 0 {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
         scr_Boss_Dash_Movement(15,12);
@@ -256,7 +256,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical",0.5);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.5);
 		
         bullet_type = obj_Wandering_Bullet;
         bullet_count = 1;
@@ -287,7 +287,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Vertical",1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,1);
 		
         bullet_type = obj_Wandering_Bullet;
         bullet_count = 4;
@@ -314,7 +314,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 6 {
 		
 		//if bossSizeY > 0.7 {
-			scr_Boss_Stretch("Horizontal",0.03);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.03);
 		//}
         
 		scr_Boss_Dash_Movement(15,5);

@@ -35,41 +35,6 @@ function scr_Default_Figment_Stats() {
 	
 	Charge_Hold = 0;
 
-	/*
-	sBeamNum = 0;
-	sBeamNumMax = 100;
-	sWeaponUseFrame = 0;
-
-	sBeamAlpha = 0;
-	sBeamFrame = 0;
-	sBeamLife = 0;
-
-	for(i = 0; i < sBeamNumMax; i++) {
-	    bArrBeamAlpha[i] = 0;
-	    bArrBeamFrame[i] = 0;
-	    bArrBeamLife[i] = 0;
-	    bShotCount[i] = 0;
-    
-	    bArrxx[i] = 0;
-	    bArryy[i] = 0;
-	    bArrxs[i] = 0;
-	    bArrys[i] = 0;
-	    bangle[i] = 0;
-	    blength[i] = 0;
-	    for(j = 0; j < 100; j++) {
-	        bArrangle[i,j] = 0;
-	        bArrlength[i,j] = 0;
-	    }
-	}
-	*/
-	
-	/*for(bi = 0; bi < 10; bi++) {
-		Shot_Repetition[bi] = 0;
-		Shot_Repetition_Max[bi] = 0;
-		Shot_Barrage_Speed[bi] = 0;
-		alarm[11] = Shot_Barrage_Speed[bi];
-		Shot_Repetition_Forward_Interval[bi] = 0;
-	}*/
 	for(bi = 0; bi < 10; bi++) {
 		Shot_Repetition[bi] = 0;
 		Shot_Repetition_Type[bi] = "Default";
@@ -78,7 +43,6 @@ function scr_Default_Figment_Stats() {
 		Shot_Repetition_Direction[bi] = 0;
 		alarm[11] = 1;
 		Shot_Repetition_Forward_Interval[bi] = 0;
-		//Shot_Default_Count[bi] = 0;
 	}
 	bi = 0;
 	

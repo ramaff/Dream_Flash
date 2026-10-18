@@ -71,7 +71,7 @@ attack_stats.bullet_part_frequency = 3;
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(pattern_direction, 30)
 		attack_stats.bullet_count = 1;
@@ -80,7 +80,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		pattern_direction = scr_Angle_Converge(pattern_direction, scr_Soul_Point(), 10)
 		
 		if pattern_count = 1 {
-			scr_Boss_Stretch("Vertical", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 			
 			attack_stats.bullet_count = 8;
 			attack_stats.bullet_spread = 20;

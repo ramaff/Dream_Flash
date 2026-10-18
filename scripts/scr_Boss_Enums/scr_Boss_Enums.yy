@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"scr_Gem_Beam_Step",
+  "%Name":"scr_Boss_Enums",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"scr_Gem_Beam_Step",
+  "name":"scr_Boss_Enums",
   "parent":{
-    "name":"Minion Commands",
-    "path":"folders/Scripts/Minion Commands.yy",
+    "name":"Set Up",
+    "path":"folders/Scripts/Boss Commands/Set Up.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

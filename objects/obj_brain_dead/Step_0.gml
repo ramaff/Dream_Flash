@@ -59,7 +59,7 @@ scr_default_attack_settings_v2();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 30)
 		attack_stats.bullet_sprite = "spr_rising_red_bullet"
@@ -92,7 +92,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 				image_index = 7;	
 			}
 			speed = speed * 0.05;
-			scr_Boss_Stretch("Vertical", 1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 			attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 150)
 			attack_stats.bullet_speed = bossbulletspeed * (1.4 + random(0.6));

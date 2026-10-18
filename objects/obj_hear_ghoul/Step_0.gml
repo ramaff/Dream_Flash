@@ -63,7 +63,7 @@ attack_stats.forward_offset = 50;
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 120)
 		attack_stats.bullet_sprite = "spr_red_bullet_v2"
@@ -103,7 +103,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count mod 3 = 0 and pattern_count < 140 {
 			
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 			attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Wave(-75, 75, 1.75, 0), 0.1)
 			attack_stats.bullet_count = 3;
 			attack_stats.bullet_spread = 120;

@@ -137,7 +137,7 @@ scr_default_attack_settings_v2();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
 		attack_stats.bullet_life_span = 80;
         attack_stats.bullet_type = "obj_splash_bullet_reserve_v2";
@@ -160,7 +160,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(pattern_direction, 0.5)
         attack_stats.bullet_type = "obj_spin_bullet_v2";
@@ -213,7 +213,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 3 {
 		
-		scr_Boss_Stretch("Vertical", 0.35);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.35);
 	
 		minion_count = 1;
 		minion_type = obj_dark_storm_minion;
@@ -231,7 +231,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 4 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		attack_stats.bullet_type = "obj_wave_bullet_v2";
         attack_stats.bullet_sprite = "spr_Water_Drop_Bullet";
@@ -287,7 +287,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		}
 			
 		if pattern_count mod 30 = 0 {
-			scr_Boss_Stretch("Vertical", 0.25);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.25);
 			
 			if champ = 1 {
 				attack_stats.bullet_type = "obj_splash_bounce_bullet_v2";
@@ -354,7 +354,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count = 1 {
 			
-			scr_Boss_Stretch("Horizontal", 0.75);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.75);
 			
 			if champ = 1 {
 				attack_stats.bullet_count = 6;
@@ -391,7 +391,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 7 {
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 		attack_stats.bullet_sprite = "spr_Water_Drop_Bullet";
 		attack_stats.bullet_acceleration = bossbulletspeed * 0.005;
@@ -427,7 +427,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 8 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		attack_stats.bullet_type = "obj_wave_bullet_v2";
         attack_stats.bullet_sprite = "spr_Water_Drop_Bullet";

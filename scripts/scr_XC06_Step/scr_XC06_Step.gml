@@ -32,7 +32,6 @@ function scr_XC06_Step(){
 					y = lerp(y, _y_tar, _lerp_amt);
 				} 
 			} else {
-				//speed = lerp(speed, 0, 0.3);
 				instance_destroy();
 			}
 		}

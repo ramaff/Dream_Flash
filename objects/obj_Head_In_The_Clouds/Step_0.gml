@@ -112,7 +112,7 @@ scr_Default_Attack_Settings();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 0.7);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.7);
 		
 		boss_yoffset = 60
 		//bullet_direction = 270 - 120 + random(240);
@@ -135,7 +135,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Vertical", 0.7);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.7);
 		
 		bullet_type = obj_Boss_Sky_Lightning;
 		bullet_sprite = spr_Boss_Sky_Lightning;
@@ -175,7 +175,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 4 {
 		if pattern_count mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.075);
 		}
 		
 		if pattern_count = pattern_count_max {

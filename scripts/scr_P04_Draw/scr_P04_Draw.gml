@@ -16,6 +16,4 @@ function scr_P04_Draw() {
 	    }
 	}
 
-
-
 }

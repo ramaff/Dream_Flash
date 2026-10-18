@@ -1,6 +1,4 @@
 function scr_Boss_Summon(bossform = BOSS_TYPE.WALL_WATCHER,bossChamp,bossBoost,bossDifficulty) {
-	bossform = BOSS_TYPE.WALL_WATCHER;
-
 	global.champ = bossChamp;
 	global.boost = bossBoost;
     
@@ -16,51 +14,51 @@ function scr_Boss_Summon(bossform = BOSS_TYPE.WALL_WATCHER,bossChamp,bossBoost,b
 
     repeat(numBoss) {
         with (instance_create_depth(room_width/2,room_height/2,0,bossform)) {
-                difficulty = bossDifficulty;
-                champ = bossChamp;
-                boost = bossBoost;   
-                bossNum = other.bossOrder;
-                other.bossOrder++;
-                if global.soulSpawnXAdd > 0 and global.soulSpawnYAdd > 0 {
-                    path_position = 0;
-                }
-                if global.soulSpawnXAdd < 0 and global.soulSpawnYAdd > 0 {
-                    path_position = 0.75;
-                }
-                if global.soulSpawnXAdd > 0 and global.soulSpawnYAdd < 0 {
-                    path_position = 0.25;
-                }
-                if global.soulSpawnXAdd < 0 and global.soulSpawnYAdd < 0 {
-                    path_position = 0.5;
-                }
-                if global.boost = 2 {
-                    path_position += 0.25
-                }
-                init_path_position = path_position;
-        } 
-        if global.boost = 2
-        with (instance_create_depth(room_width/2,room_height/2,0,bossform)) {
-                difficulty = bossDifficulty;
-                champ = bossChamp;
-                boost = bossBoost;   
-                global.bosscount += 1;
-                bossNum = other.bossOrder;
-                other.bossOrder++;
-                
+            difficulty = bossDifficulty;
+            champ = bossChamp;
+            boost = bossBoost;   
+            bossNum = other.bossOrder;
+            other.bossOrder++;
+            if global.soulSpawnXAdd > 0 and global.soulSpawnYAdd > 0 {
+                path_position = 0;
+            }
+            if global.soulSpawnXAdd < 0 and global.soulSpawnYAdd > 0 {
                 path_position = 0.75;
-                if global.soulSpawnXAdd > 0 and global.soulSpawnYAdd > 0 {
-                    path_position = 0.75;
-                }
-                if global.soulSpawnXAdd < 0 and global.soulSpawnYAdd > 0 {
-                    path_position = 0.5;
-                }
-                if global.soulSpawnXAdd > 0 and global.soulSpawnYAdd < 0 {
-                    path_position = 0;
-                }
-                if global.soulSpawnXAdd < 0 and global.soulSpawnYAdd < 0 {
-                    path_position = 0.25;
-                }
-                init_path_position = path_position;
+            }
+            if global.soulSpawnXAdd > 0 and global.soulSpawnYAdd < 0 {
+                path_position = 0.25;
+            }
+            if global.soulSpawnXAdd < 0 and global.soulSpawnYAdd < 0 {
+                path_position = 0.5;
+            }
+            if global.boost = 2 {
+                path_position += 0.25
+            }
+            init_path_position = path_position;
+    } 
+    if global.boost = 2
+    with (instance_create_depth(room_width/2,room_height/2,0,bossform)) {
+            difficulty = bossDifficulty;
+            champ = bossChamp;
+            boost = bossBoost;   
+            global.bosscount += 1;
+            bossNum = other.bossOrder;
+            other.bossOrder++;
+            
+            path_position = 0.75;
+            if global.soulSpawnXAdd > 0 and global.soulSpawnYAdd > 0 {
+                path_position = 0.75;
+            }
+            if global.soulSpawnXAdd < 0 and global.soulSpawnYAdd > 0 {
+                path_position = 0.5;
+            }
+            if global.soulSpawnXAdd > 0 and global.soulSpawnYAdd < 0 {
+                path_position = 0;
+            }
+            if global.soulSpawnXAdd < 0 and global.soulSpawnYAdd < 0 {
+                path_position = 0.25;
+            }
+            init_path_position = path_position;
         } 
     }
 

@@ -11,11 +11,7 @@ function scr_Emotion_Field_Spawn_Check(){
 	
 	// Check if leveling up
 	// if the stat field queue is empty spawn an emotion field to fill the queue
-	if global.soul_xp >= global.soul_xp_threshold and global.floor[global.currentroom,0] != "Super Boss" {
-		//global.totalFieldSpawn++;
-		//global.emoteFieldSpawn = (1 + round(global.totalFieldSpawn / 1.5));
-		//global.emoteFieldSpawn += (1 + round(global.totalFieldSpawn / 1.75)) * max(1, (1 + ((global.totalFieldSpawn - 2) / 2)));
-		//global.emoteFieldSpawn = 1;
+	if global.soul_xp >= global.soul_xp_threshold and global.floor[global.currentroom,FLOOR_VALUES.TYPE] != "Super Boss" {
 		global.soul_level++;
 		global.soul_xp -= global.soul_xp_threshold;
 		scr_Soul_Level_Up_Threshold_Set();
@@ -66,17 +62,17 @@ function scr_Emotion_Field_Spawn_Check(){
 		} else {
 			global.soul_xp_threshold_mult = 1;
 			scr_Soul_Level_Up_Threshold_Set()
-			global.floor[global.currentroom,0] = "Emotion Field"
+			global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Emotion Field"
 		}
 	} else {
-		global.floor[global.currentroom,0] = "Normal"
+		global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Normal"
 	}
 	
-	if global.floor[global.currentroom,0] != "Emotion Field" and global.floor[global.currentroom,0] != "Normal" and global.floor[global.currentroom,0] != "Spawn" {
+	if global.floor[global.currentroom,FLOOR_VALUES.TYPE] != "Emotion Field" and global.floor[global.currentroom,FLOOR_VALUES.TYPE] != "Normal" and global.floor[global.currentroom,FLOOR_VALUES.TYPE] != "Spawn" {
 		scr_Stat_Field_Check();
 	}
         
-	if global.floor[global.currentroom,0] != "Normal" and global.floor[global.currentroom,0] != "Spawn" {
+	if global.floor[global.currentroom,FLOOR_VALUES.TYPE] != "Normal" and global.floor[global.currentroom,FLOOR_VALUES.TYPE] != "Spawn" {
 		scr_Stat_Field_Spawn();
 	}
 }

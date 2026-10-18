@@ -1,10 +1,4 @@
-//heart #
 for(var _i = 0; _i < 3; _i++) {
-	/*var _butt = noone;
-	with instance_create_depth(32 + (_i * 64), 64, 20, obj_Heart_Butt) {
-		slot = _i
-		_butt = id;
-	} */
 	heart[_i] = {
 		"heart_id": HEART_TYPE.NORMAL,
 		"health": 20,

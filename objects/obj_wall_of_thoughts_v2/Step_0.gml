@@ -101,7 +101,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
 		if pattern_count mod 2 = 0 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		}
 
 		attack_stats.bullet_count = 4;
@@ -161,7 +161,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
 		attack_stats.bullet_type = "obj_splash_bounce_bullet_v2";
         attack_stats.bullet_sprite = "spr_Big_Glowy_Blue_Shot";
@@ -192,7 +192,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 4 {
 		if pattern_count mod 3 = 0 {
-			scr_Boss_Stretch("Vertical", 0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		}
 		//bullet_speed = bossbulletspeed * (0.5 + (pattern_count / 10) + random(0.5))
 		attack_stats.bullet_speed += bossmovespeed * 0.75;
@@ -218,7 +218,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	    // pattern_direction += 0;	
 	}
 	if active_attack = 5 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
 		attack_stats.bullet_type = "obj_splash_bullet_v2";
         attack_stats.bullet_sprite = "spr_Rain_Ball";

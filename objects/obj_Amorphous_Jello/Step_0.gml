@@ -75,7 +75,7 @@ scr_Default_Attack_Settings();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 0.7);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.7);
 		
 		bullet_direction = scr_Soul_Point();
 		bullet_direction += (-30 + random(60)) / bossaccuracy;
@@ -137,7 +137,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count = 1 {
 			
-			scr_Boss_Stretch("Horizontal", 1.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1.5);
 			
 			boss_yoffset = 20;
 			
@@ -207,7 +207,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 3 {
-		scr_Boss_Stretch("Vertical", 0.7);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.7);
 		
 		boss_xoffset = 0;
 		boss_yoffset = -40;
@@ -242,7 +242,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count = 1 {
 			
-			scr_Boss_Stretch("Horizontal", 1.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 1.5);
 			
 			boss_yoffset = 20;
 			

@@ -85,7 +85,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count = 1 {
 			
-			scr_Boss_Stretch("Horizontal", 0.8);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.8);
 			
 			bullet_sprite = spr_Glowy_Orange_Shot;
 			bullet_part = 1;

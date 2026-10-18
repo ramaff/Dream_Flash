@@ -17,7 +17,7 @@ function scr_Assign_Memory(){
 	recollectionChamp = 0;
 	recollectionPalette = spr_Wall_Watcher_Palette;
 
-	for(v = 0; v < 10; v++) {
+	for(var v = 0; v < 10; v++) {
 		recollectionBSprite[v] = spr_Recollection_Unknown_Boss_Icon;
 		recollectionBString[v] = "You cannot remember";
 		recollectionHealth1[v] = -999;
@@ -34,73 +34,46 @@ function scr_Assign_Memory(){
 	}
 
 	if global.recollectCategory = "Items" {
-	recollectionSprite = spr_Recollection_Unknown_Weapon_Icon;
+	   recollectionSprite = spr_Recollection_Unknown_Weapon_Icon;
 	}
 	if global.recollectCategory = "Bosses" {
-	recollectionSprite = spr_Recollection_Unknown_Boss_Icon;
+	   recollectionSprite = spr_Recollection_Unknown_Boss_Icon;
 	}
 	if global.recollectCategory = "State" {
-	recollectionSprite = spr_Recollection_State_Icon;
+	   recollectionSprite = spr_Recollection_State_Icon;
 	}
 	scr_Memory_Info_Bank();
 	//draw_text(x,y, recollectionString);
 
 	if is_string(itemVal) {
-	    itemNum = string_digits(itemVal);
-	    itemGroup = string_letters(itemVal);
-	    tempNum = 0;
+	    var itemNum = string_digits(itemVal);
+	    var itemGroup = string_letters(itemVal);
+	    var tempNum = 0;
     
-	    if itemGroup = "A" {
-	        tempNum = 1;
-	    }
-	    if itemGroup = "B" {
-	        tempNum = 2;
-	    }
-	    if itemGroup = "C" {
-	        tempNum = 3;
-	    }
-	    if itemGroup = "D" {
-	        tempNum = 4;
-	    }
-	    if itemGroup = "E" {
-	        tempNum = 5;
-	    }
-	    if itemGroup = "F" {
-	        tempNum = 6;
-	    }
-	    if itemGroup = "G" {
-	        tempNum = 7;
-	    }
-	    if itemGroup = "H" {
-	        tempNum = 8;
-	    }
-	    if itemGroup = "J" {
-	        tempNum = 9;
-	    }
-	    if itemGroup = "K" {
-	        tempNum = 10;
-	    }
-	    if itemGroup = "M" {
-	        tempNum = 11;
-	    }
-	    if itemGroup = "R" {
-	        tempNum = 12;
-	    }
+        switch (itemGroup) {
+        	case "A": tempNum = 1 break;
+        	case "B": tempNum = 2 break;
+        	case "C": tempNum = 3 break;
+        	case "D": tempNum = 4 break;
+        	case "E": tempNum = 5 break;
+        	case "F": tempNum = 6 break;
+        	case "G": tempNum = 7 break;
+        	case "H": tempNum = 8 break;
+        	case "J": tempNum = 9 break;
+        	case "K": tempNum = 10 break;
+        	case "M": tempNum = 11 break;
+        	case "R": tempNum = 12 break;
+        }
     
 		image_index = tempNum;
-	} else {
 	}
 
 	if global.recollectCategory = "State" {
-		recoNum = string_digits(itemVal);
+		var recoNum = string_digits(itemVal);
 		recollectionCount = global.recollectionState[recoNum];
 	}
-	
+	/*
 	if global.recollectCategory = "Information" {
-		recoNum = 0;
-		/*recoNum = string_digits(itemVal);
-		if recoNum > 6 {
-			recoNum = recoNum - 6;	
-		} */
 	}
+    */
 }
