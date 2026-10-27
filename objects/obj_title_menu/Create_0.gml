@@ -85,8 +85,9 @@ menu_main.step = function (){
         }
     }
     else {
-        if other.button_hover != -1{
+        if other.button_selected == -1{
             other.button_selected = 0
+            other.button_hover = -1
         }
         
         if InputPressed(INPUT_VERB.DOWN) and other.button_selected < other.buttons.number-1{
@@ -300,6 +301,6 @@ play_menu.draw = function (){
 
 
 using_controller = false
+mouse_moved = 0
 current_menu = TITLE_MENUS.MAIN
 gui_wait = 0
-mouse_moved = 0

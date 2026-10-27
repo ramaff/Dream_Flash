@@ -3,10 +3,10 @@
 percent = clamp(percent, 0, 100)
 
 if type = 1 and category = 3 {
-    global.gameSound = percent;
+    global.gameSound = percent / 100;
 }
 if type = 2 and category = 3 {
-    global.gameMusic = percent;
+    global.gameMusic = percent / 100;
 }
 if type = 4 and category = 1 {
     global.gameScreenShake = percent / 100;

@@ -90,7 +90,7 @@ function scr_Boss_Choose(roomNum, exclude, difficultyAdd = 0) {
     		bossform = _base_pool[irandom(array_length(_base_pool) - 1)]
     	}
     	
-    	var _minion_picked = false
+    	_minion_picked = false
     	
     	if array_length(_mini_boss_pool) > 0 and scr_Chance(_mini_chance) {
     		_minion_picked = true;

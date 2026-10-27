@@ -74,7 +74,6 @@ if abs(type) = 11 and category = 4 {
         size++;
     }
     if type < 0 {
-        //size -= 1;
         size--;
     }
     
@@ -89,7 +88,6 @@ if abs(type) = 11 and category = 4 {
 			scr_Room_Effect_Step()
 		}
 	}
-	
 }
 
 if abs(type) = 12 and category = 4 {

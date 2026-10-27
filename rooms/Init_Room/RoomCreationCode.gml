@@ -1,5 +1,3 @@
-
-
 scr_Settings_Status_Store();
 
 scr_Controls_Setup();

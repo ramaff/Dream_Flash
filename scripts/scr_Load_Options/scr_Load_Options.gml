@@ -15,8 +15,8 @@ function scr_Load_Options(_bindings = true) {
 			global.tutorial_progress = json_parse(global.tutorial_progress);
     
 	        global.gameTutorial = ini_read_real("Options","gameTutorial",0);
-	        global.gameSound = ini_read_real("Options","gameSound",75);
-	        global.gameMusic = ini_read_real("Options","gameMusic",75);
+	        global.gameSound = min(ini_read_real("Options","gameSound",0.75),1)
+	        global.gameMusic = min(ini_read_real("Options","gameMusic",0.75),1)
 	        global.gameFocusPause = ini_read_real("Options","gameFocusPause",1);
 	        global.gameDamageDisplay = ini_read_real("Options","gameDamageDisplay",1);
 	        global.gameResolutionX = ini_read_real("Options","gameResolutionX",1280);
