@@ -30,7 +30,7 @@ var _bg = sprite_get_name(properBG)
 var _large_bgs = {
 	"spr_flash_base_g": spr_flash_base_g_xl,
 	"spr_flash_diagonal_brick_g": spr_flash_diagonal_brick_g_xl,
-	"spr_flash_marble_g": spr_flash_marble_brick_g_xl,
+	"spr_flash_marble_g": spr_flash_marble_g,
 	"spr_feel_base_g": spr_feel_base_g_xl,
 	"spr_feel_marble_g": spr_feel_marble_g_xl,
 	"spr_feel_brick_g": spr_feel_brick_g_xl,

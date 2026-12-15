@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"compatibility_report_170819_161809189",
   "name":"compatibility_report_170819_161809189",
   "parent":{
