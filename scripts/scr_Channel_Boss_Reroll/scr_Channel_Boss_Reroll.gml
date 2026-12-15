@@ -9,10 +9,10 @@ function scr_Channel_Boss_Reroll(){
 	
 	if bosstype != noone {
 		for (i = 0; i <= global.maxRooms + global.extraRooms; i++) {
-			if global.floor[i,0] = "State" {
-				global.floor[i,21] = bosstype; // Boss Type or Item Type
-			    global.floor[i,22] = 0; // Boss Champ or Second Item
-			    global.floor[i,23] = 0; // Boss Boost or Third Item	
+			if global.floor[i,FLOOR_VALUES.TYPE] = "State" {
+				global.floor[i,FLOOR_VALUES.BOSS] = bosstype;
+			    global.floor[i,FLOOR_VALUES.CHAMPION] = 0;
+			    global.floor[i,FLOOR_VALUES.BOSS_BOOST] = 0;
 			}
 		}
 	}

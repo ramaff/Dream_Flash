@@ -174,7 +174,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.4);
 		
         minion_count = 2;
         minion_type = obj_Corruption_Spire;
@@ -185,7 +185,7 @@ if bossActiveAttackDelay[1] <= 0 {
 	}
 	
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Vertical",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.4);
 		
         minion_count = 1;
         minion_type = obj_Corruption_Skull;
@@ -217,11 +217,11 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 1 {
 		bullet_power = bosspower * 10;
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Vertical", 0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.075);
 		}
 		
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Vertical", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 			
 	        bullet_direction = 0;
 	        bullet_count = 1;
@@ -243,7 +243,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 2 {
 		if (bossPatternCount mod 5 = 0) {
-			scr_Boss_Stretch("Vertical",0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.05);
 		}
 		
 		scr_Default_Attack_Settings();
@@ -273,19 +273,14 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		scr_Easy_Boss_Beam_Shoot(bossPatternCountMax, 30);
 			
 	    if bossPatternCount < 280 {
-			
-	        //scr_Boss_Beam_Attack_New("Active",35,scr_Boss_Beam_Frame(beamstart));
-				
 			bossPatternDirection += 0.5 + ((280 - bossPatternCount) / 560);
-	    } else {
-	        //scr_Boss_Beam_Attack_New("Dormant",35,scr_Boss_Beam_Frame(beamstart));
 	    }
 			
 		if bossPatternCount mod (15) = 0 {
 			
 			bullet_power = bosspower;
 			if bossPatternCount mod 45 = 0 {
-				scr_Boss_Stretch("Vertical",0.3);
+				scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.3);
         
 				bullet_type = obj_Basic_Bullet;
 				bullet_sprite = spr_Glowy_Green_Shot;

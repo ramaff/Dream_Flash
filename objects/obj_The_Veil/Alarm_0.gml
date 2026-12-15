@@ -6,7 +6,7 @@ if currentphase = 1 {
 		if coreNum = cNum {
 			veilMorph = 2;
 			alarm[0] = 300;
-			scr_Boss_Stretch("Vertical", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
 			bossdefense = 1;
 		}

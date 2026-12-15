@@ -3,6 +3,7 @@
 function scr_Go_Back_Text(){
 	
 	draw_set_halign(fa_center);
+    draw_set_valign(fa_top)
 
 	var startx = camera_get_view_x(view);
 	var starty = camera_get_view_y(view);

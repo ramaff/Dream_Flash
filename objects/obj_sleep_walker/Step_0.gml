@@ -95,7 +95,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 			scr_setup_dmg_indicator(x,y, 10, c_white);
 			image_index = 4;
 			
-			scr_Boss_Stretch("Horizontal", 0.4)
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4)
 			
 			if champ = 1 {
 				
@@ -145,7 +145,7 @@ if active_attack = 1 {
 			if hound.speed > 1 {
 				sprite_index = spr_walker_not_in_control
 				if image_index = 4 {
-					scr_Boss_Stretch("Horizontal", 0.4);
+					scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 				}
 			} else {
 				image_index = 0;	

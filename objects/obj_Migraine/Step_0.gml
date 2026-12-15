@@ -6,7 +6,7 @@ if currentphase = 2 and !instance_exists(obj_Migraine_After_Image) {
 	var num = 1;
 	var targ = id;
 	repeat(3) {
-		with instance_create(x,y, obj_Migraine_After_Image) {
+		with instance_create_depth(x,y,depth+1, obj_Migraine_After_Image) {
 			target = targ;
 			dist = 40;
 			targ = id;
@@ -212,7 +212,7 @@ if bossActiveAttackDelay[1] <= 0 {
 	
 	///// 8 Way Zig Zag Lightning
 	if bossActiveAttack[1] = 9 {
-		scr_Boss_Stretch("Horizontal",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.3);
 		
         bullet_direction = random(360);
         bullet_count = 8;
@@ -241,7 +241,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     if bossActiveAttack[1] = 1 {
 		if (bossActiveAttackDuration[1] mod 15 = 0) {
-			scr_Boss_Stretch("Vertical",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.15);
 		}
 		bullet_type = obj_Completely_Dormant_Bullet;
 		bullet_sprite = spr_Glowy_Pink_Shot;
@@ -282,7 +282,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.4);
 		
 		minion_count = 1;
 	    minion_type = obj_Pea_Brain;
@@ -297,7 +297,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 		bullet_type = obj_Speed_UpDown_Bullet;
 		bullet_sprite = spr_Glowy_Purple_Shot;
@@ -314,7 +314,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 4 {
 		if bossPatternCount > 1 {
 			if (bossActiveAttackDuration[1] mod 15 = 0) {
-				scr_Boss_Stretch("Vertical",0.15);
+				scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.15);
 			}
 			bullet_type = obj_Completely_Dormant_Bullet;
 			bullet_sprite = spr_Glowy_Pink_Shot;
@@ -345,7 +345,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		        scr_Offset_Normal_Shoot();
 			}
 		} else {
-			scr_Boss_Stretch("Vertical",0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.4);
 			bullet_sprite = spr_Glowy_Pink_Shot;
         
 			if instance_exists(obj_Migraine_After_Image) {
@@ -385,7 +385,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		
 		bullet_sprite = spr_Glowy_Purple_Shot;
 		bullet_direction = bossPatternDirection;
@@ -420,7 +420,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     } 
     if bossActiveAttack[1] = 7 {
 		//if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		//}
 		
 		bullet_part = 2;

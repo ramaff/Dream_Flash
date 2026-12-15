@@ -89,7 +89,7 @@ if champ = 2 {
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 0.1)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1)
 		
 		bullet_direction = scr_Boss_Bullet_Direction_Formula(pattern_direction, 30)
 		scr_Boss_Shoot()
@@ -110,7 +110,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Vertical", 0.1)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1)
 		
 		bullet_direction = scr_Boss_Bullet_Direction_Formula(pattern_direction, 30)
 		bullet_type = obj_Lob_Direction_Bullet

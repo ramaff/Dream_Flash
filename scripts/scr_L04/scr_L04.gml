@@ -6,29 +6,17 @@ function scr_L04() {
 		repeat(global.L[4]) {
 			statup = 1 + irandom(5);
 
-			if statup = 1 {
-				global.soulstrength += 2;
-			}
-			if statup = 2 {
-				global.soulvitality += 2;
-			}
-			if statup = 3 {
-				global.soulessence += 2;
-			}
-			if statup = 4 {
-				global.souldexterity += 2;
-			}
-			if statup = 5 {
-				global.soulperception += 2;
-			}
-			if statup = 6 {
-				global.soulstate += 2;
-			}
+            switch (statup) {
+            	case 1: global.soulstrength += 2 break;
+                case 2: global.soulvitality += 2 break;
+                case 3: global.soulessence += 2 break;
+                case 4: global.souldexterity += 2 break;
+                case 5: global.soulperception += 2 break;
+                case 6: global.soulstate += 2 break;
+            }
 		
 			scr_Stat_Up_Indication(statup)
 		}
 	}
-	
-
 
 }

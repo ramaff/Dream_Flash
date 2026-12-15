@@ -14,22 +14,22 @@ function scr_Load_Room() {
 	}
 	
 	with (obj_Soul_Spiritual) {
-	    if spirit = "Hope" {
+	    if spirit = SPIRIT_TYPE.HOPE {
 	        global.soulhope++;
 	    }
-	    if spirit = "Bliss" {
+	    if spirit = SPIRIT_TYPE.BLISS {
 	        global.soulbliss++;
 	    }
-	    if spirit = "Vanity" {
+	    if spirit = SPIRIT_TYPE.VANITY {
 	        global.soulassurance++;
 	    }
-	    if spirit = "Loathing" {
+	    if spirit = SPIRIT_TYPE.LOATHING {
 	        global.soulloathing++;
 	    }
-	    if spirit = "Paranoia" {
+	    if spirit = SPIRIT_TYPE.PARANOIA {
 	        global.soulparanoia++;
 	    }
-	    if spirit = "Despair" {
+	    if spirit = SPIRIT_TYPE.DESPAIR {
 	        global.souldespair++;
 	    }
 	    instance_destroy();
@@ -49,13 +49,13 @@ function scr_Load_Room() {
 	global.soulSpawnXAdd = 0;
 	global.soulSpawnYAdd = 0;
 
-	nextRoomType = global.floor[nextRoom,0];
+	nextRoomType = global.floor[nextRoom,FLOOR_VALUES.TYPE];
 
 	if global.currentroom = nextRoom {
     
 	    if nextRoomType = "Boss" || nextRoomType = "Super Boss" {
 	        room_goto(Medium_Flash_Boss_Room);
-	        if global.floor[nextRoom,3] = 1216 {
+	        if global.floor[nextRoom,FLOOR_VALUES.SIZE] = 1216 {
 	            room_goto(Large_Flash_Boss_Room);
 	        }
 	        global.currentroom = nextRoom;

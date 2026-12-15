@@ -104,7 +104,7 @@ if active_attack_delay <= 0 and active_attack_cooldown <= 0 and active_attack_du
 			var _yy = y + lengthdir_y(100, _ang)
 			_ang += 120
 			
-	        with instance_create(_xx, _yy, obj_Bullet_Portal) {
+	        with instance_create_depth(_xx, _yy,0, obj_Bullet_Portal) {
 				alarm[0] = 330;
 				
 			}
@@ -126,7 +126,7 @@ scr_Default_Attack_Settings();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 30)
 		
@@ -150,7 +150,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 2 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 30)
 		
@@ -190,7 +190,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 3 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		minion_count = 1;
 	    minion_type = obj_pocket_minion_v2
@@ -215,7 +215,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		//dash_direction = scr_Angle_Converge(dash_direction, scr_Soul_Point(), 0.5)
 		
 		if pattern_count mod 15 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 			
 			bullet_speed = bossbulletspeed * 0.25;
 			bullet_direction = dash_direction + 180;
@@ -251,7 +251,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 5 {
-		scr_Boss_Stretch("Vertical", 0.5);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.5);
 		
 		bullet_direction = 180
 		

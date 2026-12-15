@@ -5,8 +5,8 @@ function scr_Settings_Status_Store() {
 	}
 	
 	global.gameTutorial = 0;
-	global.gameSound = 100;
-	global.gameMusic = 100;
+	global.gameSound = 1;
+	global.gameMusic = 1;
 	global.gameFocusPause = 1;
 	global.gameDamageDisplay = 1;
 	global.gameResolutionX = 1280;

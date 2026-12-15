@@ -166,7 +166,7 @@ if bossActiveAttackDelay[1] <= 0 {
     
     if bossActiveAttack[1] = 3 {
 
-        scr_Boss_Stretch("Horizontal", 0.3);
+        scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
         minion_count = 2;
         minion_type = obj_Dangerous_Apple;
@@ -221,7 +221,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
 		
 		bullet_part = 2;
@@ -258,7 +258,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			bullet_speed = bossbulletspeed * 1.2;
 			bullet_count = 1;
 			scr_Soul_Shoot();
-			scr_Boss_Stretch("Horizontal", 0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		}
     }
     if bossActiveAttack[1] = 2 {
@@ -281,11 +281,11 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			bullet_speed = bossbulletspeed * 1.2;
 			bullet_count = 1;
 			scr_Soul_Shoot();
-			scr_Boss_Stretch("Horizontal", 0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		}
     }
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
 		if champ = 0 {
 			bullet_type = obj_Danger_Bomb;
@@ -306,7 +306,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	if bossActiveAttack[1] = 5 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		}
 		
         bullet_type = obj_Danger_Sweep_Bomb;
@@ -332,30 +332,6 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			scr_Offset_Normal_Shoot();     
 		}
     }
-	/*
-    if bossActiveAttack[1] = 5 {
-        with (obj_Danger_Bullet) {
-			with instance_create(x,y,obj_Orbit_Bullet) {
-	            scr_Bullet_Replicate_Properties();
-	            sprite_index = spr_Despair_Bullet;
-	            bulletspeed = other.bulletspeed * 0.65;
-	            bulletpower = other.bulletpower;
-	            bulletsize = 0.5;
-	            image_xscale = bulletsize;
-	            image_yscale = bulletsize;
-	            originX = other.startX
-	            originY = other.startY
-	            bulletOrbit = distance_to_point(other.startX,other.startY);
-	            bulletAngle = point_direction(x,y,other.startX,other.startY);
-	            bulletCenterX = originX;
-	            bulletCenterY = originY;
-	            speed = bulletspeed;
-	            direction = other.direction;
-	        }
-			instance_destroy();
-        }
-    }
-	*/
     bossPatternCount -= 1;
     bossPatternCooldown += bossPatternCooldownMax;
 }

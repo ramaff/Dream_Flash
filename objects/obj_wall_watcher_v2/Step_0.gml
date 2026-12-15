@@ -115,13 +115,13 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 		scr_Sound_Effect(snd_Boss_Laser);
 		if active_attack = 1 || active_attack = 7 {
-			scr_Boss_Stretch("Horizontal",0.25);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.25);
 		} else if active_attack = 4 {
-			scr_Boss_Stretch("Horizontal",0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);
 		} else if active_attack = 5 {
-			scr_Boss_Stretch("Horizontal",0.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.5);
 		} else {
-			scr_Boss_Stretch("Horizontal",0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 		}
 		
 		var _dir = image_angle + 180 + 90;
@@ -218,7 +218,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		attack_stats.bullet_part_color1 = make_color_rgb(255,0,238);
 		attack_stats.bullet_part_color2 = make_color_rgb(255,0,238);
 		attack_stats.bullet_part_frequency = 4;
-		scr_Boss_Stretch("Horizontal",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 		 
 		if active_attack = 6 {
 			attack_stats.bullet_speed = bossbulletspeed * 1.35;
@@ -256,7 +256,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		}
 	
 		//scr_Sound_Effect(snd_Boss_Laser);
-		scr_Boss_Stretch("Horizontal",0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);
 		
 		scr_boss_shoot_v2();
 	}
@@ -282,7 +282,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		}
 		
 		if pattern_count mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal",0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);	
 		}
 		if pattern_count mod 30 = 0 and currentphase = 2 {
 			var _dir = image_angle + 180 + 90;
@@ -311,7 +311,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		attack_stats.bullet_part_color1 = make_color_rgb(255,0,238);
 		attack_stats.bullet_part_color2 = make_color_rgb(255,0,238);
 		attack_stats.bullet_part_frequency = 4;
-		scr_Boss_Stretch("Horizontal",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 		
 		var _count = 8
 		if currentphase = 2 {

@@ -178,7 +178,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.45);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.45);
 		
 		bullet_speed = bossbulletspeed * 1.2;
         bullet_count = 12;
@@ -196,7 +196,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = 0;
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.45);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.45);
 		
 		bullet_type = obj_Satellite_Bullet;
 		bullet_sprite = spr_Satellite_Bullet;
@@ -229,7 +229,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 2 {
 		if (bossPatternCountMax - bossPatternCount > 15) and frac(bossPatternCount / 15) = 0 { 
 		
-			scr_Boss_Stretch("Horizontal", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
             bullet_type = obj_Shoot_Miner_Bullet;
 			
@@ -262,7 +262,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 5 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.03);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.03);	
 		}
 		
 		scr_Soul_Push_Pull_Offset(0,134,2);
@@ -273,7 +273,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 		
 		if frac(bossPatternCount / 60) = 0 {
-			scr_Boss_Stretch("Horizontal", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 			
 			bullet_speed = bossbulletspeed * 1.5;
             bullet_type = obj_Wave_Bullet;
@@ -309,14 +309,14 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         boss_yoffset = 15;
     
         if bossPatternCount < 340 {
-            scr_Boss_Beam_Attack("Active",24);  
+            scr_Boss_Beam_Attack(24,true);  
         } else {
-            scr_Boss_Beam_Attack("Dormant",24);  
+            scr_Boss_Beam_Attack(24);  
         }
     }
 	
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
 		if bossPatternCount > 1 {
 	        bullet_type = obj_Static_Bullet;
@@ -326,7 +326,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 		
 		if bossPatternCount = 1 and champ != 2 {
-			scr_Boss_Stretch("Horizontal", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 			
 			bullet_speed = bossbulletspeed * 1.7;
 			bullet_type = obj_Basic_Bullet;
@@ -341,7 +341,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			scr_Just_Shoot();
 		}
 		if champ = 2 and bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 			
 			bullet_speed = bossbulletspeed * 1.5;
 			bullet_type = obj_Static_Bullet;

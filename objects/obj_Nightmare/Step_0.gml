@@ -22,7 +22,7 @@ if instance_exists(obj_Soul_Parent) and currentphase = 1 {
     var xx = lengthdir_x(dist * 0.66,ang);
     var yy = lengthdir_y(dist * 0.66,ang);
     
-    with instance_create(x + xx,y + yy,obj_Thought) {
+    with instance_create_depth(x + xx,y + yy,-1,obj_Thought) {
         image_index = 0;
 		depth = other.depth + 50;
     }
@@ -30,7 +30,7 @@ if instance_exists(obj_Soul_Parent) and currentphase = 1 {
     xx = lengthdir_x(dist * 0.33,ang);
     yy = lengthdir_y(dist * 0.33,ang);
     
-    with instance_create(x + xx,y + yy,obj_Thought) {
+    with instance_create_depth(x + xx,y + yy,-1,obj_Thought) {
         image_index = 1;
 		depth = other.depth + 50;
     }
@@ -214,7 +214,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.25);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.25);
 		
         bullet_speed = bossbulletspeed * (1.4 + random(0.2));
 		bullet_count = 1;
@@ -267,20 +267,14 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		scr_Easy_Boss_Beam_Shoot(bossPatternCountMax, 35);
     
         if (bossPatternCount < (bossPatternCountMax - 20)) {
-			
-	        //scr_Boss_Beam_Attack_New("Active",35,scr_Boss_Beam_Frame(beamstart));
-            
 			var aacc = (bossPatternCountMax - bossPatternCount) / 120;
 	        bossPatternDirection += 0.25 + aacc;
-         
-        } else {
-            //scr_Boss_Beam_Attack_New("Dormant",35,scr_Boss_Beam_Frame(beamstart)); 
         }
         
         if ((bossPatternCount mod 20 = 0) and (bossPatternCount > 0) and (bossPatternCount < bossPatternCountMax - 30)) {
             bullet_power = bosspower * 1;
 			
-			scr_Boss_Stretch("Vertical", 0.04);	
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.04);	
 			
 			var length = 0
             while(!collision_point(x + lengthdir_x(length,bullet_direction),y + lengthdir_y(length,bullet_direction),obj_The_Border,true,true)) {
@@ -334,7 +328,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 2 = 1 {
-			scr_Boss_Stretch("Vertical", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.05);
 		}
 		
 		bullet_part = 2;
@@ -374,11 +368,11 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 5 {
 		bullet_power = bosspower * 10;
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.075);
 		}
 		
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			
 	        bullet_direction = 0;
 	        bullet_count = 1;
@@ -409,7 +403,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		scr_Just_Shoot();
 		
 		if bossPatternCount mod 12 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 			bullet_size = 1.1;
 			
 			repeat(3) {
@@ -447,7 +441,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if bossPatternCount mod 15 = 0 {
 			
-			scr_Boss_Stretch("Horizontal", 0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);	
 			
 			//scr_Boss_After_Image(60);
 			
@@ -466,7 +460,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 8 {
 		
-		scr_Boss_Stretch("Vertical",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.15);
 		
 			minion_count = 1;
 	        minion_type = obj_Nightmare_Soul;
@@ -480,7 +474,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 9 {
 		
-		scr_Boss_Stretch("Vertical",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.15);
 		
 		minion_count = 1;
 	    minion_type = obj_Nightmare_Soul_Spin;

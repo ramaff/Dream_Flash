@@ -14,7 +14,7 @@ if instance_exists(obj_Fleeing_Twin_Horror) and currentphase = 1 {
 	    var xx = lengthdir_x(dist * 0.1 * num,ang);
 	    var yy = lengthdir_y(dist * 0.1 * num,ang);
     
-	    with instance_create(x + xx,y + yy,obj_Thought) {
+	    with instance_create_depth(x + xx,y + yy,-1,obj_Thought) {
 			sprite_index = spr_Boss_Chain;
 	        image_index = 0;
 	    }
@@ -110,7 +110,7 @@ if bossActiveAttack[1] = 3 and bossActiveAttackDuration[1] > 0 {
 	    var xx = lengthdir_x(dist * 0.1 * num,ang);
 	    var yy = lengthdir_y(dist * 0.1 * num,ang);
     
-	    with instance_create(x + xx,y + yy,obj_Thought) {
+	    with instance_create_depth(x + xx,y + yy,-1,obj_Thought) {
 			sprite_index = spr_Soul_Chain;
 	        image_index = 0;
 	    }
@@ -140,7 +140,7 @@ if bossActiveAttack[1] = 3 and bossActiveAttackDuration[1] > 0 {
 if bossActiveAttackDelay[1] <= 0 {        
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical",0.5);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.5);
 		
         bullet_count = 13;
         bullet_spread = 180 / bullet_count;
@@ -189,7 +189,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical",0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.1);
 		
 		bullet_lifespan = 240;
 	
@@ -205,7 +205,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical",0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.1);
 		
         bullet_speed = bossbulletspeed * 1.35;
         bullet_direction = bossPatternDirection;
@@ -218,13 +218,13 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 7 {
         scr_Boss_Dash_Movement(33,5);
-		scr_Boss_Stretch("Horizontal",0.02);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.02);
 		
 		speed = bossDashSpeed;
         direction = bossDashDirection;
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Vertical",0.35);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.35);
 			
 			bullet_speed = bossbulletspeed * 2.05;
 	        bullet_direction = random(360);
@@ -247,7 +247,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     
     if bossActiveAttack[1] = 8 {
-		scr_Boss_Stretch("Vertical",0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.05);
 		
         bullet_speed = bossbulletspeed * 3 + random(1);
         bullet_type = obj_Direction_Bullet;
@@ -281,7 +281,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 9 {
-		scr_Boss_Stretch("Vertical",0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.05);
 		
         bullet_speed = bossbulletspeed * 2.1;
         bullet_direction = bossPatternDirection;

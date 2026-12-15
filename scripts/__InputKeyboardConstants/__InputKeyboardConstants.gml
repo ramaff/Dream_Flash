@@ -32,8 +32,8 @@
 #macro vk_lmeta        (INPUT_ON_MACOS                                      ? 0x5C : 0x5B)
 #macro vk_period       (INPUT_ON_SWITCH                                     ? 0x6E : 0xBE)
 
-#macro mb_wheel_up    m_scroll_up
-#macro mb_wheel_down  m_scroll_down
+#macro mb_wheel_up    mouse_wheel_up()
+#macro mb_wheel_down  mouse_wheel_down()
 
 //Valid keycode bounds
 #macro INPUT_KEYCODE_MIN  8

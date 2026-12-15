@@ -103,7 +103,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 			attack_stats.bullet_part_color1 = make_color_rgb(0,255,0);
 			attack_stats.bullet_part_color2 = make_color_rgb(0,255,0);
 			attack_stats.bullet_part_frequency = 4;
-			scr_Boss_Stretch("Horizontal",0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 		
 			var _dir = image_angle + 270;
 		
@@ -148,11 +148,11 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		}
 		
 		if pattern_count mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal",0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);	
 		}
 		if pattern_count mod 25 = 0 {
 		    scr_Sound_Effect(snd_Boss_Laser);
-			scr_Boss_Stretch("Horizontal",0.25);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.25);
 		
 			//attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(_dir, 20) - 30;
 			//attack_stats.bullet_direction += (pattern_count mod 3) * 30
@@ -223,11 +223,11 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		}
 		
 		if pattern_count mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal",0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);	
 		}
 		if pattern_count mod 25 = 0 {
 		    scr_Sound_Effect(snd_Boss_Laser);
-			scr_Boss_Stretch("Horizontal",0.25);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.25);
 		
 			//attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(_dir, 20) - 30;
 			//attack_stats.bullet_direction += (pattern_count mod 3) * 30

@@ -75,7 +75,7 @@ scr_default_attack_settings_v2();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 0.5);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.5);
 		
 		var _offset = -45;
 		if pattern_count mod 2 = 0 {
@@ -126,7 +126,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 			var _im = image_index;
 			
-			scr_Boss_Stretch("Horizontal", 0.8);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.8);
 			attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(scr_Soul_Point(), 30)
 			attack_stats.bullet_sprite = "spr_red_bullet_v2"
 			attack_stats.bullet_count = 8;

@@ -2,1217 +2,705 @@ function scr_Hard_Coded_Item_Stats(itemVal, items_to_add = 1, reload = false) {
 	
 	var recoGroup = string_letters(itemVal);
 
-	if itemVal = "A00" {
-		if !reload {
-		    global.soulstrength += 8;
-		    obj_Soul_Parent.sstrength += 8;
-			global.soul_xp_threshold_mult = 1;
-			scr_Soul_Level_Up_Threshold_Set()
-		    //global.strFields++;
-		}
-	}
-	if itemVal = "A01" {
-	    global.soulpoweradd += 3;
-	    obj_Soul_Parent.spoweradd += 3;
-	}
-	if itemVal = "A02" {
-	    global.soularmourpierce += 30;
-	    obj_Soul_Parent.sarmourpierce += 30;
-	}
-	if itemVal = "A03" {
-	    global.soulpowerfactor += 1.5;
-	    obj_Soul_Parent.spowerfactor += 1.5;
-	}
-	if itemVal = "A04" {
-	    global.soulshotpierce += 1;
-	    obj_Soul_Parent.sshotpierce += 1;
-	    global.soulpoweradd += 1;
-	    obj_Soul_Parent.spoweradd += 1;
-	}
-	if itemVal = "A05" {
-	}
-	if itemVal = "A06" {
-	    global.soulshotknockback += 10;
-	    obj_Soul_Parent.sshotknockback += 10;
-	    global.soulshotspeed += 3;
-	    obj_Soul_Parent.sshotspeed += 3;
-	}
-	if itemVal = "A07" {
-	}
-	if itemVal = "A08" {
-	    global.soulpowerfactor += 2.5;
-	    obj_Soul_Parent.spowerfactor += 2.5;
-	    global.soulshotlifefactor = ((global.soulshotlifefactor + 10) / 1.3) - 10;
-	    obj_Soul_Parent.sshotlifefactor = ((obj_Soul_Parent.sshotlifefactor + 10) / 1.3) - 10;
-	    //global.soulshotspeed += 1;
-	    //obj_Soul_Parent.sshotspeed += 1;
-	    //global.A[8]++;
-	}
-	if itemVal = "A09" {
-	    global.soulshotsizefactor += 0.33;
-	    obj_Soul_Parent.sshotsizefactor += 0.33;
-	    global.soulpowerfactor += 1;
-	    obj_Soul_Parent.spowerfactor += 1;
-	    //global.A[9]++;
-	}
-	if itemVal = "A10" {
-	    global.soulcritadd += 2;
-	    obj_Soul_Parent.scritadd += 2;
-	    global.soulcritaddchance += 7.5;
-	    obj_Soul_Parent.scritaddchance += 7.5;
-		//global.A[10]++;
-	}
-	if itemVal = "A11" {
-	   //global.soulcontactdamageadd += 25;
-	    //obj_Soul_Parent.scontactdamageadd += 25;
-	    //global.A[11]++;
-	}
-	if itemVal = "A12" {
-		global.soulenergyconservationfactor += 0.1;
-	    obj_Soul_Parent.senergyconservationfactor += 0.1;
-		global.soulpowerfactor += 1;
-	    obj_Soul_Parent.spowerfactor += 1;
-	    //global.A[12]++;
-	}
-	if itemVal = "A13" {
-	    global.soulpoweradd += 1;
-	    obj_Soul_Parent.spoweradd += 1;
-	    global.soulpowerfactor += 1;
-	    obj_Soul_Parent.spowerfactor += 1;
-	    //global.A[13]++;
-	}
-	if itemVal = "A14" {
-	    //global.A[14]++;
-	}
+	// Applied every time (including reload)
+	switch (itemVal) {
+		case "A01":
+			global.soulpoweradd += 3;
+			obj_Soul_Parent.spoweradd += 3;
+		break;
+		case "A02":
+			global.soularmourpierce += 30;
+			obj_Soul_Parent.sarmourpierce += 30;
+		break;
+		case "A03":
+			global.soulpowerfactor += 1.5;
+			obj_Soul_Parent.spowerfactor += 1.5;
+		break;
+		case "A04":
+			global.soulshotpierce += 1;
+			obj_Soul_Parent.sshotpierce += 1;
+			global.soulpoweradd += 1;
+			obj_Soul_Parent.spoweradd += 1;
+		break;
+		case "A06":
+			global.soulshotknockback += 10;
+			obj_Soul_Parent.sshotknockback += 10;
+			global.soulshotspeed += 3;
+			obj_Soul_Parent.sshotspeed += 3;
+		break;
+		case "A08":
+			global.soulpowerfactor += 2.5;
+			obj_Soul_Parent.spowerfactor += 2.5;
+			global.soulshotlifefactor = ((global.soulshotlifefactor + 10) / 1.3) - 10;
+			obj_Soul_Parent.sshotlifefactor = ((obj_Soul_Parent.sshotlifefactor + 10) / 1.3) - 10;
+		break;
+		case "A09":
+			global.soulshotsizefactor += 0.33;
+			obj_Soul_Parent.sshotsizefactor += 0.33;
+			global.soulpowerfactor += 1;
+			obj_Soul_Parent.spowerfactor += 1;
+		break;
+		case "A10":
+			global.soulcritadd += 2;
+			obj_Soul_Parent.scritadd += 2;
+			global.soulcritaddchance += 7.5;
+			obj_Soul_Parent.scritaddchance += 7.5;
+		break;
+		case "A12":
+			global.soulenergyconservationfactor += 0.1;
+			obj_Soul_Parent.senergyconservationfactor += 0.1;
+			global.soulpowerfactor += 1;
+			obj_Soul_Parent.spowerfactor += 1;
+		break;
+		case "A13":
+			global.soulpoweradd += 1;
+			obj_Soul_Parent.spoweradd += 1;
+			global.soulpowerfactor += 1;
+			obj_Soul_Parent.spowerfactor += 1;
+		break;
+    
+		case "B01":
+			global.soulhpadd += 6;
+			obj_Soul_Parent.shpadd += 6;
+			if !reload {
+				var _i;
+				var _max = array_length(Soul_Hearts_Control.heart);
 
-	if itemVal = "B00" {
-		if !reload {
-		    global.soulvitality += 8;
-		    obj_Soul_Parent.svitality += 8;
-			global.soul_xp_threshold_mult = 1;
-			scr_Soul_Level_Up_Threshold_Set()
-		}
-	    //global.vitFields++;
-	}
-	if itemVal = "B01" {
-	    global.soulhpadd += 6;
-	    obj_Soul_Parent.shpadd += 6;
-		if !reload {
-			var _i;
-			var _max = array_length(Soul_Hearts_Control.heart);
-
-			for(_i = 0; _i < _max; _i++) {
-				Soul_Hearts_Control.heart[_i].health += 6;
-				Soul_Hearts_Control.heart[_i].max_health += 6;
+				for(_i = 0; _i < _max; _i++) {
+					Soul_Hearts_Control.heart[_i].health += 6;
+					Soul_Hearts_Control.heart[_i].max_health += 6;
+				}
 			}
-		}
-	    //global.B[1]++;
-	}
-	if itemVal = "B02" {
-	    global.souldefenseadd += 2;
-	    obj_Soul_Parent.sdefenseadd += 2;
-	    //global.B[2]++;
-	}
-	if itemVal = "B03" {
-	    //global.B[3]++;
-	}
-	if itemVal = "B04" {
-		global.soulhpadd += 2;
-	    obj_Soul_Parent.shpadd += 2;
-		if !reload {
-			var _i;
-			var _max = array_length(Soul_Hearts_Control.heart);
+		break;
+		case "B02":
+			global.souldefenseadd += 2;
+			obj_Soul_Parent.sdefenseadd += 2;
+		break;
+		case "B04":
+			global.soulhpadd += 2;
+			obj_Soul_Parent.shpadd += 2;
+			if !reload {
+				var _i;
+				var _max = array_length(Soul_Hearts_Control.heart);
 
-			for(_i = 0; _i < _max; _i++) {
-				Soul_Hearts_Control.heart[_i].survival_hits++;
-				Soul_Hearts_Control.heart[_i].max_survival_hits++;
-				
-				Soul_Hearts_Control.heart[_i].health += 2;
-				Soul_Hearts_Control.heart[_i].max_health += 2;
+				for(_i = 0; _i < _max; _i++) {
+					Soul_Hearts_Control.heart[_i].survival_hits++;
+					Soul_Hearts_Control.heart[_i].max_survival_hits++;
+					
+					Soul_Hearts_Control.heart[_i].health += 2;
+					Soul_Hearts_Control.heart[_i].max_health += 2;
+				}
 			}
-		}
-	    //global.B[4]++;
-	}
-	if itemVal = "B05" {
-	    //global.B[5]++;
-	}
-	if itemVal = "B06" {
-	    //global.B[6]++;
-	    global.soulheartboost += 0.4;
-	    obj_Soul_Parent.sheartboost += 0.4;
-		var _heart_stats = Soul_Hearts_Control.current_heart_stats;
-	
-		scr_Modify_Soul_Stats_From_Heart(_heart_stats, 0.4);
-		
-		if !reload {
-			global.B06HeartConversions += 1;
-		}
-	}
-	if itemVal = "B07" {
-	    //global.B[7]++;
-		//global.scrubprogress += 0.5;
-	}
-	if itemVal = "B08" {
-	    //global.B[8]++;
-		global.soulhpadd += 2;
-	    obj_Soul_Parent.shpadd += 2;
-		if !reload {
-			var _i;
-			var _max = array_length(Soul_Hearts_Control.heart);
-
-			for(_i = 0; _i < _max; _i++) {
-				Soul_Hearts_Control.heart[_i].health += 2;
-				Soul_Hearts_Control.heart[_i].max_health += 2;
+		break;
+		case "B06":
+			global.soulheartboost += 0.4;
+			obj_Soul_Parent.sheartboost += 0.4;
+			var _heart_stats = Soul_Hearts_Control.current_heart_stats;
+			
+			scr_Modify_Soul_Stats_From_Heart(_heart_stats, 0.4);
+			
+			if !reload {
+				global.B06HeartConversions += 1;
 			}
-		}
-	}
-	if itemVal = "B09" {
-	    //global.B[9]++;
-		//global.scrubprogress += 0.5;
-	}
-	if itemVal = "B10" {
-	    //global.B[10]++;
-	}
-	if itemVal = "B11" {
-	    //global.B[11]++;
-	}
-	if itemVal = "B12" {
-	    //global.B[12]++;
-	}
-	if itemVal = "B13" {
-	    global.soulhpadd += 4;
-	    obj_Soul_Parent.shpadd += 4;
-	    global.soulhealthregenadd += 5;
-	    obj_Soul_Parent.shealthregenadd += 5;
-		if !reload {
-			var _i;
-			var _max = array_length(Soul_Hearts_Control.heart);
+		break;
+		case "B08":
+			global.soulhpadd += 2;
+			obj_Soul_Parent.shpadd += 2;
+			if !reload {
+				var _i;
+				var _max = array_length(Soul_Hearts_Control.heart);
 
-			for(_i = 0; _i < _max; _i++) {
-				Soul_Hearts_Control.heart[_i].health += 4;
-				Soul_Hearts_Control.heart[_i].max_health += 4;
+				for(_i = 0; _i < _max; _i++) {
+					Soul_Hearts_Control.heart[_i].health += 2;
+					Soul_Hearts_Control.heart[_i].max_health += 2;
+				}
 			}
-		}
-	    //global.B[13]++;
-	}
-	if itemVal = "B14" {
-	    //global.B[14]++;
+		break;
+		case "B13":
+			global.soulhpadd += 4;
+			obj_Soul_Parent.shpadd += 4;
+			global.soulhealthregenadd += 5;
+			obj_Soul_Parent.shealthregenadd += 5;
+			if !reload {
+				var _i;
+				var _max = array_length(Soul_Hearts_Control.heart);
+
+				for(_i = 0; _i < _max; _i++) {
+					Soul_Hearts_Control.heart[_i].health += 4;
+					Soul_Hearts_Control.heart[_i].max_health += 4;
+				}
+			}
+		break;
+		case "C02":
+			global.soulmaxenergy += 100;
+			obj_Soul_Parent.smaxenergy += 100;
+		break;
+		case "C03":
+			global.soulenergyregenfactor += 3;
+			obj_Soul_Parent.senergyregenfactor += 3;
+		break;
+		case "C04":
+			global.soulenergyconservation += 3;
+			obj_Soul_Parent.senergyconservation += 3;
+		break;
+		case "C13":
+			global.soulmaxenergy += 50;
+			obj_Soul_Parent.smaxenergy += 50;
+			global.soulenergyregenfactor += 1.5;
+			obj_Soul_Parent.senergyregenfactor += 1.5;
+		break;
+
+		case "D01":
+			global.soulmovementfactor += 5;
+			obj_Soul_Parent.smovementfactor += 5;
+			global.soulshotspeed += 5;
+			obj_Soul_Parent.sshotspeed += 5;
+		break;
+		case "D02":
+			global.souldelayconservationfactor += 0.25;
+			obj_Soul_Parent.sdelayconservationfactor += 0.25;
+		break;
+		case "D04":
+			global.souldelayconservation += 3;
+			obj_Soul_Parent.sdelayconservation += 3;
+		break;
+		case "D08":
+			global.souldelayconservationfactor += 0.45;
+			obj_Soul_Parent.sdelayconservationfactor += 0.45;
+			global.soulaccuracy = global.soulaccuracy * 0.5;
+			obj_Soul_Parent.saccuracy = obj_Soul_Parent.saccuracy * 0.5;
+		break;
+		case "D09":
+			global.soulshotamountaddchance += 20;
+			obj_Soul_Parent.sshotamountaddchance += 20;
+		break;
+		case "D13":
+			global.soulmovementfactor += 2;
+			obj_Soul_Parent.smovementfactor += 2;
+			global.souldelayconservationfactor += 0.2;
+			obj_Soul_Parent.sdelayconservationfactor += 0.2;
+		break;
+		case "D14":
+			global.soulmovementfactor += 3;
+			obj_Soul_Parent.smovementfactor += 3;
+		break;
+
+		case "E01":
+			global.soulenergyconservationfactor += 0.3;
+			obj_Soul_Parent.senergyconservationfactor += 0.3;
+		break;
+		case "E02":
+			global.teleportenergyconservationfactor += 0.33;
+			obj_Soul_Parent.tenergyconservationfactor += 0.33;
+			global.teleportdelayconservationfactor += 0.33;
+			obj_Soul_Parent.tdelayconservationfactor += 0.33;
+		break;
+		case "E03":
+			global.soulaccuracy += min(global.soulaccuracy, 1);
+			obj_Soul_Parent.saccuracy += min(obj_Soul_Parent.saccuracy, 1);
+			global.soulshotspeed += 2;
+			obj_Soul_Parent.sshotspeed += 2;
+			global.soulenergyconservationfactor += 0.15;
+			obj_Soul_Parent.senergyconservationfactor += 0.15;
+		break;
+		case "E04":
+			global.teleportboost += 0.5;
+		break;
+		case "E05":
+			global.soulshotlifefactor += 10;
+			obj_Soul_Parent.sshotlifefactor += 10;
+		break;
+		case "E12":
+			global.teleportenergyconservationfactor += 0.3;
+			obj_Soul_Parent.tenergyconservationfactor += 0.3;
+			global.soulenergyconservationfactor += 0.2;
+			obj_Soul_Parent.senergyconservationfactor += 0.2;
+		break;
+
+		case "F00":
+			if !reload {
+				global.soulstate += 8;
+				obj_Soul_Parent.sstate += 8;
+				global.soul_xp_threshold_mult = 1;
+				scr_Soul_Level_Up_Threshold_Set();
+			}
+			global.staFields++;
+		break;
+		case "F01":
+			global.soulstategainfactor += 0.4;
+		break;
+		case "F02":
+			global.soulstatedrainslow += 0.4;
+		break;
+		case "F04":
+			global.soulstateformboost += 0.25;
+		break;
+		case "F09":
+			global.soulstateteleportfactor += 0.5;
+			global.teleportboost += 0.25;
+			global.soulstatedrainslow += 0.2;
+		break;
+		case "F10":
+			global.soulstateformboost += 0.6;
+			global.soulstatedrainrate -= 0.2;
+		break;
+
+		case "N01":
+			global.extraitems += 1;
+		break;
+
+		case "OA01":
+			global.extraitems += 1;
+			global.extrarecalls += 1;
+		break;
+
+		case "OB01":
+			global.soulhealthregenadd += 10;
+			obj_Soul_Parent.shealthregenadd += 10;
+			global.soulenergyregenfactor += 2.5;
+		break;
+		case "OB02":
+			global.souldelayconservationfactor += 0.4;
+			obj_Soul_Parent.sdelayconservationfactor += 0.4;
+			global.soulenergyconservation += 5;
+			obj_Soul_Parent.senergyconservation += 5;
+		break;
+
+		case "OC01":
+			global.souldelayconservationfactor += 0.25;
+			obj_Soul_Parent.sdelayconservationfactor += 0.25;
+			global.souldefenseadd += 1;
+			obj_Soul_Parent.sdefenseadd += 1;
+			global.bossfireratefactor += 0.15;
+			global.soulshotlifefactor -= 2.5;
+			obj_Soul_Parent.sshotlifefactor -= 2.5;
+			global.soulshotspeed += 1;
+			obj_Soul_Parent.sshotspeed += 1;
+		break;
+		case "OC04":
+			global.soulpowerfactor += 3;
+			obj_Soul_Parent.spowerfactor += 3;
+			global.soulshotsizefactor += 0.2;
+			obj_Soul_Parent.sshotsizefactor += 0.2;
+			global.soulsize += 0.2;
+			obj_Soul_Parent.ssize += 0.2;
+		break;
+
+		case "P10":
+			global.soulshotlifefactor += 5;
+			obj_Soul_Parent.sshotlifefactor += 5;
+			global.soulshotspeed -= 2;
+			obj_Soul_Parent.sshotspeed -= 2;
+			if !reload {
+				global.soulbliss += 2;
+			}
+		break;
+		case "P11":
+			if !instance_exists(obj_Photographic_Memory) {
+				instance_create_depth(x, y, depth, obj_Photographic_Memory);
+			}
+		break;
+
+		case "Q04":
+			global.soulshotlifefactor += 10;
+			obj_Soul_Parent.sshotlifefactor += 10;
+		break;
+
+		case "S05":
+			if !reload {
+				global.soulparanoia += 2;
+				global.soulassurance += 2;
+			}
+			scr_S05();
+		break;
+
+		case "U06":
+			global.souldelayconservationfactor += 1.5;
+			obj_Soul_Parent.sdelayconservationfactor += 1.5;
+			global.soulaccuracy = global.soulaccuracy * 0.8;
+			obj_Soul_Parent.saccuracy = obj_Soul_Parent.saccuracy * 0.8;
+			global.soulpowerfactor -= 4;
+			obj_Soul_Parent.spowerfactor -= 4;
+			global.soulenergyconservationfactor += 0.4;
+			obj_Soul_Parent.senergyconservationfactor += 0.4;
+			global.soulshotsizefactor -= 0.2;
+			obj_Soul_Parent.sshotsizefactor -= 0.2;
+		break;
+
+		case "XA01":
+			global.soulpowerfactor += 2;
+			obj_Soul_Parent.spowerfactor += 2;
+			global.bossdamagefactor += 0.3;
+			global.soulaccuracy = global.soulaccuracy * 0.6;
+			obj_Soul_Parent.saccuracy = obj_Soul_Parent.saccuracy * 0.6;
+		break;
+
+		case "XB01":
+			global.soulaccuracy = global.soulaccuracy * 0.5;
+			obj_Soul_Parent.saccuracy = obj_Soul_Parent.saccuracy * 0.5;
+			global.souldelayconservationfactor += 0.25;
+			obj_Soul_Parent.sdelayconservationfactor += 0.25;
+			global.bossaccuracyfactor -= 0.5;
+			global.bossfireratefactor += 0.25;
+		break;
+		case "XB04":
+			global.soulmovementfactor += 2;
+			obj_Soul_Parent.smovementfactor += 2;
+			global.souldelayconservationfactor += 0.2;
+			obj_Soul_Parent.sdelayconservationfactor += 0.2;
+			global.soulshotspeed += 3;
+			obj_Soul_Parent.sshotspeed += 3;
+		break;
+
+		case "XC01":
+			global.soulpowerfactor += 2;
+			obj_Soul_Parent.spowerfactor += 2;
+			global.bossdamagefactor += 0.3;
+			global.bossdifficultyadd += 2;
+			global.gamedarknessadd += 0.1;
+			
+			scr_Boss_Setup_Again();
+		break;
 	}
 
-	if itemVal = "C00" {
-		if !reload {
-			global.soulessence += 8;
-			obj_Soul_Parent.sessence += 8;
-			global.soul_xp_threshold_mult = 1;
-			scr_Soul_Level_Up_Threshold_Set()
-		}
-		//global.essFields++;
-	}
-	if itemVal = "C01" {
-	    //global.soulenergyconservationfactor += 0.15;
-	    //obj_Soul_Parent.senergyconservationfactor += 0.15;
-	    //global.C[1]++;
-	}
-	if itemVal = "C02" {
-	    global.soulmaxenergy += 100;
-	    obj_Soul_Parent.smaxenergy += 100;
-	    //global.C[2]++;
-	}
-	if itemVal = "C03" {
-	    global.soulenergyregenfactor += 3;
-	    obj_Soul_Parent.senergyregenfactor += 3;
-	    //global.C[3]++;
-	}
-	if itemVal = "C04" {
-	    global.soulenergyconservation += 3;
-	    obj_Soul_Parent.senergyconservation += 3;
-	    //global.C[4]++;
-	}
-	if itemVal = "C05" {
-	    //global.C[5]++;
-	}
-	if itemVal = "C06" {
-	    //global.C[6]++;
-	}
-	if itemVal = "C07" {
-	    //global.C[7]++;
-	}
-	if itemVal = "C08" {
-	    //global.C[8]++;
-	}
-	if itemVal = "C09" {
-	    //global.C[9]++;
-	}
-	if itemVal = "C10" {
-	    //global.C[10]++;
-	}
-	if itemVal = "C11" {
-	    //global.C[11]++;
-	    //global.soulenergyregenfactor += 1;
-	    //obj_Soul_Parent.senergyregenfactor += 1;
-	}
-	if itemVal = "C12" {
-	    //global.C[12]++;
-	}
-	if itemVal = "C13" {
-	    global.soulmaxenergy += 50;
-	    obj_Soul_Parent.smaxenergy += 50;
-	    global.soulenergyregenfactor += 1.5;
-	    obj_Soul_Parent.senergyregenfactor += 1.5;
-	    //global.C[13]++;
-	}
-	if itemVal = "C14" {
-	    //global.C[14]++;
-	}
 
-	if itemVal = "D00" {
-		if !reload {
-			global.souldexterity += 8;
-			obj_Soul_Parent.sdexterity += 8;
-			global.soul_xp_threshold_mult = 1;
-			scr_Soul_Level_Up_Threshold_Set()
-		}
-		//global.dexFields++;
-	}
-	if itemVal = "D01" {
-	    global.soulmovementfactor += 5;
-	    obj_Soul_Parent.smovementfactor += 5;
-		global.soulshotspeed += 5;
-	    obj_Soul_Parent.sshotspeed += 5;
-	    //global.D[1]++;
-	}
-	if itemVal = "D02" {
-	    global.souldelayconservationfactor += 0.25;
-	    obj_Soul_Parent.sdelayconservationfactor += 0.25;
-	    //global.D[2]++;
-	}
-	if itemVal = "D03" {
-	    //global.soulshotspeed += 4;
-	    //obj_Soul_Parent.sshotspeed += 4;
-		//global.souldelayconservationfactor += 0.1;
-	    //obj_Soul_Parent.sdelayconservationfactor += 0.1;
-	    //global.D[3]++;
-	}
-	if itemVal = "D04" {
-	    global.souldelayconservation += 3;
-	    obj_Soul_Parent.sdelayconservation += 3;
-	    //global.D[4]++;
-	}
-	if itemVal = "D05" {
-	    //global.D[5]++;
-		//global.snakeprogress += 0.5;
-	}
-	if itemVal = "D06" {
-	    //global.D[6]++;
-	}
-	if itemVal = "D07" {
-	    //global.D[7]++;
-	}
-	if itemVal = "D08" {
-	    global.souldelayconservationfactor += 0.45;
-	    obj_Soul_Parent.sdelayconservationfactor += 0.45;
-	    global.soulaccuracy = global.soulaccuracy * 0.5;
-	    obj_Soul_Parent.saccuracy = obj_Soul_Parent.saccuracy * 0.5;
-	    //global.D[8]++;
-	}
-	if itemVal = "D09" {
-	    global.soulshotamountaddchance += 20;
-	    obj_Soul_Parent.sshotamountaddchance += 20;
-	    //global.D[9]++;
-	}
-	if itemVal = "D10" {
-	    //global.soulenergyregenfactor -= 2;
-	    //obj_Soul_Parent.senergyregenfactor -= 2;
-	    //global.D[10]++;
-	}
-	if itemVal = "D11" {
-	    //global.D[11]++;
-	}
-	if itemVal = "D12" {
-	    //global.D[12]++;
-	}
-	if itemVal = "D13" {
-	    global.soulmovementfactor += 2;
-	    obj_Soul_Parent.smovementfactor += 2;
-	    global.souldelayconservationfactor += 0.2;
-	    obj_Soul_Parent.sdelayconservationfactor += 0.2;
-	    //global.D[13]++;
-	}
-	if itemVal = "D14" {
-		global.soulmovementfactor += 3;
-	    obj_Soul_Parent.smovementfactor += 3;
-	    //global.D[14]++;
-	}
-
-	if itemVal = "E00" {
-		if !reload {
-			global.soulperception += 8;
-			obj_Soul_Parent.sperception += 8;
-			global.soul_xp_threshold_mult = 1;
-			scr_Soul_Level_Up_Threshold_Set()
-		}
-		//global.perFields++;
-	}
-	if itemVal = "E01" {
-	    //global.soulsize -= 1;
-	    //obj_Soul_Parent.ssize -= 1;
-		global.soulenergyconservationfactor += 0.3;
-	    obj_Soul_Parent.senergyconservationfactor += 0.3;
-	    //global.E[1]++;
-	}
-	if itemVal = "E02" {
-	    global.teleportenergyconservationfactor += 0.33;
-	    obj_Soul_Parent.tenergyconservationfactor += 0.33;
-		global.teleportdelayconservationfactor += 0.33;
-	    obj_Soul_Parent.tdelayconservationfactor += 0.33;
-	    //global.E[2]++;
-	}
-	if itemVal = "E03" {
-	    global.soulaccuracy += min(global.soulaccuracy, 1);
-	    obj_Soul_Parent.saccuracy += min(obj_Soul_Parent.saccuracy,1);
-		global.soulshotspeed += 2;
-	    obj_Soul_Parent.sshotspeed += 2;
-		global.soulenergyconservationfactor += 0.15;
-	    obj_Soul_Parent.senergyconservationfactor += 0.15;
-	    //global.E[3]++;
-	}
-	if itemVal = "E04" {
-		global.teleportboost += 0.5;
-	    //global.E[4]++;
-	}
-	if itemVal = "E05" {
-	    global.soulshotlifefactor += 10;
-	    obj_Soul_Parent.sshotlifefactor += 10;
-	    //global.E[5]++;
-	}
-	if itemVal = "E06" {
-	    //global.E[6]++;
-		//global.snakeprogress += 0.5;
-	}
-	if itemVal = "E07" {
-	    //global.E[7]++;
-		//global.snakeprogress += 0.5;
-	}
-	if itemVal = "E08" {
-	    //global.E[8]++;
-	}
-	if itemVal = "E09" {
-	    //global.E[9]++;
-	}
-	if itemVal = "E10" {
-	    //global.E[10]++;
-		
-	}
-	if itemVal = "E11" {
-	    //global.E[11]++;
-	}
-	if itemVal = "E12" {
-	    global.teleportenergyconservationfactor += 0.3;
-	    obj_Soul_Parent.tenergyconservationfactor += 0.3;
-		global.soulenergyconservationfactor += 0.2;
-	    obj_Soul_Parent.senergyconservationfactor += 0.2;
-	    //global.E[12]++;
-	}
-	if itemVal = "E13" {
-	    //global.E[13]++;
-		//global.beastprogress += 0.5;
-	}
-	if itemVal = "E14" {
-	    //global.E[14]++;
-		//global.snakeprogress += 0.5;
-	}
-	
-	if itemVal = "F00" {
-		if !reload {
-			global.soulstate += 8;
-			obj_Soul_Parent.sstate += 8;
-			global.soul_xp_threshold_mult = 1;
-			scr_Soul_Level_Up_Threshold_Set()
-		}
-		global.staFields++;
-	}
-	if itemVal = "F01" {
-	    //global.F[1]++;
-		global.soulstategainfactor += 0.4;
-	}
-	if itemVal = "F02" {
-	    //global.F[2]++;
-		global.soulstatedrainslow += 0.4;
-	}
-	if itemVal = "F03" {
-	    //global.F[3]++;
-	}
-	if itemVal = "F04" {
-	    //global.F[4]++;
-		global.soulstateformboost += 0.25;
-	}
-	if itemVal = "F05" {
-	    //global.F[5]++;
-	}
-	if itemVal = "F06" {
-	    //global.F[6]++;
-	}
-	if itemVal = "F07" {
-	    //global.F[7]++;
-	}
-	if itemVal = "F08" {
-	    //global.F[8]++;
-	}
-	if itemVal = "F09" {
-	    //global.F[9]++;
-		global.soulstateteleportfactor += 0.5;
-		global.teleportboost += 0.25;
-		global.soulstatedrainslow += 0.2;
-	}
-	if itemVal = "F10" {
-	    //global.F[10]++;
-		global.soulstateformboost += 0.6;
-		global.soulstatedrainrate -= 0.2;
-	}
-	
-	
-
-	if itemVal = "G01" {
-	    //global.G[1]++;
-	}
-	if itemVal = "G02" {
-	    //global.G[2]++;
-	}
-	if itemVal = "G03" {
-	    //global.G[3]++;
-	}
-	if itemVal = "G04" {
-	    //global.G[4]++;
-	}
-	if itemVal = "G05" {
-	    //global.G[5]++;
-	}
-	if itemVal = "G06" {
-	    //global.G[6]++;
-	}
-	
+	// Only applied when the item is first obtained (not on reload)
 	if !reload {
 
-		if itemVal = "H01" {
-			scr_Add_New_Heart(1, 20)
+		switch (itemVal) {
+			// Stat fields
+			case "A00":
+				global.soulstrength += 8;
+				obj_Soul_Parent.sstrength += 8;
+				global.soul_xp_threshold_mult = 1;
+				scr_Soul_Level_Up_Threshold_Set();
+			break;
+			case "B00":
+				global.soulvitality += 8;
+				obj_Soul_Parent.svitality += 8;
+				global.soul_xp_threshold_mult = 1;
+				scr_Soul_Level_Up_Threshold_Set();
+			break;
+			case "C00":
+				global.soulessence += 8;
+				obj_Soul_Parent.sessence += 8;
+				global.soul_xp_threshold_mult = 1;
+				scr_Soul_Level_Up_Threshold_Set();
+			break;
+			case "D00":
+				global.souldexterity += 8;
+				obj_Soul_Parent.sdexterity += 8;
+				global.soul_xp_threshold_mult = 1;
+				scr_Soul_Level_Up_Threshold_Set();
+			break;
+			case "E00":
+				global.soulperception += 8;
+				obj_Soul_Parent.sperception += 8;
+				global.soul_xp_threshold_mult = 1;
+				scr_Soul_Level_Up_Threshold_Set();
+			break;
+
+			// Hearts
+			case "H01": scr_Add_New_Heart(HEART_TYPE.NORMAL, 20); break;
+			case "H02": scr_Add_New_Heart(HEART_TYPE.MINI, 20); break;
+			case "H03": scr_Add_New_Heart(HEART_TYPE.SURVIVOR, 20, undefined, 2); break;
+			case "H04": scr_Add_New_Heart(HEART_TYPE.JUMBO, 40); break;
+			case "H05": scr_Add_New_Heart(HEART_TYPE.MECHANICAL, 20); break;
+			case "H06": scr_Add_New_Heart(HEART_TYPE.UNDYING, 10); break;
+			case "H07": scr_Add_New_Heart(HEART_TYPE.FART, 20); break;
+			case "H08": scr_Add_New_Heart(HEART_TYPE.SPIKE, 20); break;
+			case "H09": scr_Add_New_Heart(HEART_TYPE.BLEEDING, 20); break;
+			case "H10": scr_Add_New_Heart(HEART_TYPE.MAGICIAN, 20); break;
+			case "H11": scr_Add_New_Heart(HEART_TYPE.ROCKET, 20); break;
+			case "H12": scr_Add_New_Heart(HEART_TYPE.LIGHTNING, 20); break;
+			case "H13": scr_Add_New_Heart(HEART_TYPE.SCALEY, 20); break;
+			case "H14": scr_Add_New_Heart(HEART_TYPE.BEAST, 25); break;
+			case "H15": scr_Add_New_Heart(HEART_TYPE.RUBBER, 20); break;
+			case "H16": scr_Add_New_Heart(HEART_TYPE.JELLO, 20); break;
+			case "H17": scr_Add_New_Heart(HEART_TYPE.SOAPY, 20); break;
+
+			// Heart + stat
+			case "J01":
+				scr_Add_New_Heart(HEART_TYPE.NORMAL, 20);
+				global.soulstrength += 4;
+				obj_Soul_Parent.sstrength += 4;
+			break;
+			case "J02":
+				scr_Add_New_Heart(HEART_TYPE.NORMAL, 20);
+				global.soulvitality += 4;
+				obj_Soul_Parent.svitality += 4;
+			break;
+			case "J03":
+				scr_Add_New_Heart(HEART_TYPE.NORMAL, 20);
+				global.soulessence += 4;
+				obj_Soul_Parent.sessence += 4;
+			break;
+			case "J04":
+				scr_Add_New_Heart(HEART_TYPE.NORMAL, 20);
+				global.souldexterity += 4;
+				obj_Soul_Parent.sdexterity += 4;
+			break;
+			case "J05":
+				scr_Add_New_Heart(HEART_TYPE.NORMAL, 20);
+				global.soulperception += 4;
+				obj_Soul_Parent.sperception += 4;
+			break;
+			case "J06":
+				scr_Add_New_Heart(HEART_TYPE.NORMAL, 20);
+				global.soulstate += 4;
+				obj_Soul_Parent.sstate += 4;
+			break;
+			case "J07":
+			case "J08":
+				scr_Add_New_Heart(HEART_TYPE.NORMAL, 20);
+			break;
+
+			// Chapter-scaled stat ups
+			case "K03":
+				global.soulstrength += 2 * global.currentchapter;
+				obj_Soul_Parent.sstrength += 2 * global.currentchapter;
+				repeat(global.currentchapter) {
+					scr_Stat_Up_Indication(1, false);
+				}
+			break;
+			case "K04":
+				global.soulvitality += 2 * global.currentchapter;
+				obj_Soul_Parent.svitality += 2 * global.currentchapter;
+				repeat(global.currentchapter) {
+					scr_Stat_Up_Indication(2, false);
+				}
+			break;
+			case "K05":
+				global.soulessence += 2 * global.currentchapter;
+				obj_Soul_Parent.sessence += 2 * global.currentchapter;
+				repeat(global.currentchapter) {
+					scr_Stat_Up_Indication(3, false);
+				}
+			break;
+			case "K06":
+				global.souldexterity += 2 * global.currentchapter;
+				obj_Soul_Parent.sdexterity += 2 * global.currentchapter;
+				repeat(global.currentchapter) {
+					scr_Stat_Up_Indication(4, false);
+				}
+			break;
+			case "K07":
+				global.soulperception += 2 * global.currentchapter;
+				obj_Soul_Parent.sperception += 2 * global.currentchapter;
+				repeat(global.currentchapter) {
+					scr_Stat_Up_Indication(5, false);
+				}
+			break;
+			case "K08":
+				global.soulstate += 2 * global.currentchapter;
+				obj_Soul_Parent.sstate += 2 * global.currentchapter;
+				repeat(global.currentchapter) {
+					scr_Stat_Up_Indication(6, false);
+				}
+			break;
+
+			case "L02":
+				global.weaponslots++;
+				scr_N03();
+				if instance_exists(Soul_Weapons_Control) {
+					scr_Weapon_Slot_Info_Update(Soul_Weapons_Control.weapon_slot_info);
+				}
+			break;
+			case "L03":
+				global.Weap[global.currentweapon]++;
+			break;
+
+			// Familiars
+			case "M01": scr_spawn_familar(x, y, obj_Wandering_Soul); break;
+			case "M02": scr_spawn_familar(x, y, obj_Friendly_Figment); break;
+			case "M03": scr_spawn_familar(x, y, obj_Fighter_Soul); break;
+			case "M04": scr_spawn_familar(x, y, obj_Butt_Of_Jokes); break;
+			case "M05": scr_spawn_familar(x, y, obj_Blaze_Soul); break;
+			case "M06": scr_spawn_familar(x, y, obj_Flash_Cannon); break;
+			case "M07": scr_spawn_familar(x, y, obj_Fuse_Soul); break;
+			case "M08": scr_spawn_familar(x, y, obj_Healthy_Thoughts); break;
+			case "M09": scr_spawn_familar(x, y, obj_Spike_Soul); break;
+			case "M10": scr_spawn_familar(x, y, obj_Corporeal_Chum); break;
+			case "M11": scr_spawn_familar(x, y, obj_Hungry_Soul); break;
+			case "M12": scr_spawn_familar(x, y, obj_Troubling_Thingo); break;
+			case "M13": scr_spawn_familar(x, y, obj_Copy_Cat_Soul); break;
+			case "M14": scr_spawn_familar(x, y, obj_Explosive_Manifesto); break;
+			case "M15": scr_spawn_familar(x, y, obj_Poisonous_Soul); break;
+			case "M16": scr_spawn_familar(x, y, obj_Cognition); break;
+			case "M17": scr_spawn_familar(x, y, obj_Bleeding_Soul); break;
+			case "M18": scr_spawn_familar(x, y, obj_Bullet_Eater); break;
+			case "M19": scr_spawn_familar(x, y, obj_Magican_Soul); break;
+			case "M20": scr_spawn_familar(x, y, obj_Positive_Thoughts); break;
+			case "M21": scr_spawn_familar(x, y, obj_Electro_Soul); break;
+			case "M22": scr_spawn_familar(x, y, obj_Glum_Chum); break;
+			case "M23": scr_spawn_familar(x, y, obj_Barrier_Soul); break;
+			case "M24": scr_spawn_familar(x, y, obj_Mello_Jello); break;
+			case "M25": scr_spawn_familar(x, y, obj_Rattlesoul); break;
+
+			case "N04":
+				scr_N04();
+				if instance_exists(Soul_Weapons_Control) {
+					scr_Weapon_Slot_Info_Update(Soul_Weapons_Control.weapon_slot_info);
+				}
+			break;
+
+			case "OA05":
+				scr_OA05_Setup();
+			break;
+
+			case "OC02":
+				scr_Add_New_Heart(HEART_TYPE.SECURE, 20);
+			break;
+
+			case "P02":
+				global.soulstrength += 2;
+				global.soulvitality += 2;
+				global.soulessence += 2;
+				global.souldexterity += 2;
+				global.soulperception += 2;
+				global.soulstate += 2;
+				
+				global.soulhope += 4;
+				global.souldespair += 4;
+			break;
+			case "P03":
+			case "P09":
+				global.soulloathing += 4;
+			break;
+			case "P04":
+				global.soulparanoia += 4;
+			break;
+
+			// Recall spirits
+			case "R01":
+				global.soul_recall += 55;
+				global.soul_xp += 55;
+				global.souldespair += 4;
+				scr_Boss_Setup_Again();
+			break;
+			case "R02":
+				global.soul_recall += 45;
+				global.soul_xp += 45;
+				global.soulparanoia += 4;
+			break;
+			case "R03":
+				global.soul_recall += 35;
+				global.soul_xp += 35;
+				global.soulloathing += 4;
+				scr_Boss_Setup_Again();
+			break;
+			case "R04":
+				global.soul_recall += 20;
+				global.soul_xp += 20;
+				global.soulassurance += 4;
+				scr_Boss_Setup_Again();
+			break;
+			case "R05":
+				global.soul_recall += 15;
+				global.soul_xp += 15;
+				global.soulbliss += 4;
+				scr_Boss_Setup_Again();
+			break;
+			case "R06":
+				global.soul_recall += 10;
+				global.soul_xp += 10;
+				global.soulhope += 4;
+				scr_Boss_Setup_Again();
+				break;
+
+			case "S01":
+				global.soulparanoia += 2;
+			break;
+
+			case "V01":
+				global.soulstrength += 2;
+				global.soulvitality += 2;
+				global.soulessence += 2;
+				global.souldexterity += 2;
+				global.soulperception += 2;
+				global.soulstate += 2;
+			break;
+			case "V02":
+				global.soulhope += 4;
+			break;
+			case "V03":
+				repeat(global.currentchapter) {
+					scr_V03();
+				}
+			break;
+			case "V05":
+				global.soulparanoia += 6;
+				global.soulassurance += 2;
+				scr_Stat_Up_Indication(9, false);
+				scr_Stat_Up_Indication(11, false);
+				scr_Stat_Up_Indication(11, false);
+				scr_Stat_Up_Indication(11, false);
+			break;
+			case "V09":
+				global.soulloathing += 4;
+			break;
 		}
-		if itemVal = "H02" {
-			scr_Add_New_Heart(2, 20);
-		}
-		if itemVal = "H03" {
-			scr_Add_New_Heart(3, 20, undefined, 2);
-		}
-		if itemVal = "H04" {
-			scr_Add_New_Heart(4, 40);
-		}
-		if itemVal = "H05" {
-		    scr_Add_New_Heart(5, 20);
-		}
-		if itemVal = "H06" {
-		    scr_Add_New_Heart(6, 10);
-		}
-		if itemVal = "H07" {
-			scr_Add_New_Heart(7, 20);
-		}
-		if itemVal = "H08" {
-		    scr_Add_New_Heart(8, 20);
-		}
-		if itemVal = "H09" {
-		    scr_Add_New_Heart(9, 20);
-		}
-		if itemVal = "H10" {
-		    scr_Add_New_Heart(10, 20);
-		}
-		if itemVal = "H11" {
-		    scr_Add_New_Heart(11, 20);
-		}
-		if itemVal = "H12" {
-		    scr_Add_New_Heart(12, 20);
-		}
-		if itemVal = "H13" {
-		    scr_Add_New_Heart(13, 20);
-		}
-		if itemVal = "H14" {
-		    scr_Add_New_Heart(14, 25);
-		}
-		if itemVal = "H15" {
-		    scr_Add_New_Heart(15, 20);
-		}
-		if itemVal = "H16" {
-		    scr_Add_New_Heart(16, 20);
-		}
-		if itemVal = "H17" {
-		    scr_Add_New_Heart(17, 20);
-		}
-	
-		if recoGroup = "I" and !reload {
+
+		// Emotion fields ("I" items)
+		if recoGroup = "I" {
 		
-			var emNum = string_digits(itemVal)
+			var emNum = string_digits(itemVal);
 			var spirNum = 1 + ((emNum - 1) mod 6);
 			global.soul_xp_threshold_mult = 1.6;
 			
-			var _repeat_amt = 1
-		
-			if spirNum = 2 {
-				upAmt = 3
-				global.soul_xp_threshold_mult = 1.3;
-			}
-			if spirNum = 3 {
-				upAmt = 4;
-				global.soul_xp_threshold_mult = 1.1;
-			}
-			if spirNum = 4 {
-				upAmt = 7;
-				_repeat_amt = 2
-				global.soul_xp_threshold_mult = 0.9;
-			}
-			if spirNum = 5 {
-				upAmt = 9;	
-				_repeat_amt = 2
-				global.soul_xp_threshold_mult = 0.75;
-			}
-			if spirNum = 6 {
-				upAmt = 11;	
-				_repeat_amt = 2
-				global.soul_xp_threshold_mult = 0.55;
-			}
-			scr_Soul_Level_Up_Threshold_Set()
+			var _repeat_amt = 1;
+            
+            switch (spirNum) {
+                case 2: global.soul_xp_threshold_mult = 1.3 break;
+                case 3: global.soul_xp_threshold_mult = 1.1 break;
+                case 4: _repeat_amt = 2 global.soul_xp_threshold_mult = 0.9 break;
+                case 5: _repeat_amt = 2 global.soul_xp_threshold_mult = 0.75 break;
+                case 6: _repeat_amt = 2 global.soul_xp_threshold_mult = 0.55 break;
+            }
+			scr_Soul_Level_Up_Threshold_Set();
 		
 			if emNum > 0 and emNum <= 6 {
-				//global.soulstrength += upAmt;
-				//obj_Soul_Parent.sstrength += upAmt;
 				repeat(_repeat_amt) {
-					global.soul_field_queue[array_length(global.soul_field_queue)] = "Strength"
+					global.soul_field_queue[array_length(global.soul_field_queue)] = "Strength";
 				}
 			}
 			if emNum > 6 and emNum <= 12 {
-				//global.soulvitality += upAmt;
-				//obj_Soul_Parent.svitality += upAmt;
 				repeat(_repeat_amt) {
-					global.soul_field_queue[array_length(global.soul_field_queue)] = "Vitality"
+					global.soul_field_queue[array_length(global.soul_field_queue)] = "Vitality";
 				}
 			}
 			if emNum > 12 and emNum <= 18 {
-				//global.soulessence += upAmt;
-				//obj_Soul_Parent.sessence += upAmt;
 				repeat(_repeat_amt) {
-					global.soul_field_queue[array_length(global.soul_field_queue)] = "Essence"
+					global.soul_field_queue[array_length(global.soul_field_queue)] = "Essence";
 				}
 			}
 			if emNum > 18 and emNum <= 24 {
-				//global.souldexterity += upAmt;
-				//obj_Soul_Parent.sdexterity += upAmt;
 				repeat(_repeat_amt) {
-					global.soul_field_queue[array_length(global.soul_field_queue)] = "Dexterity"
+					global.soul_field_queue[array_length(global.soul_field_queue)] = "Dexterity";
 				}
 			}
 			if emNum > 24 and emNum <= 30 {
-				//global.soulperception += upAmt;
-				//obj_Soul_Parent.sperception += upAmt;
 				repeat(_repeat_amt) {
-					global.soul_field_queue[array_length(global.soul_field_queue)] = "Perception"
+					global.soul_field_queue[array_length(global.soul_field_queue)] = "Perception";
 				}
 			}
 			if emNum > 30 and emNum <= 36 {
-				//global.soulstate += upAmt;
-				//obj_Soul_Parent.sstate += upAmt;
 				repeat(_repeat_amt) {
-					global.soul_field_queue[array_length(global.soul_field_queue)] = "State"
+					global.soul_field_queue[array_length(global.soul_field_queue)] = "State";
 				}
 			}
 		
-			if spirNum = 1 {
-				global.soulhope += 8;
-			}
-			if spirNum = 2 {
-				global.soulbliss += 8;
-			}
-			if spirNum = 3 {
-				global.soulassurance += 8;
-			}
-			if spirNum = 4 {
-				global.soulloathing += 8;
-				scr_Spirit_Add_Commands();
-			}
-			if spirNum = 5 {
-				global.soulparanoia += 8;
-			}
-			if spirNum = 6 {
-				global.souldespair += 8;
-				scr_Spirit_Add_Commands();
-			}
+
+           switch (spirNum) {
+               case 1: global.soulhope += 8 break;
+               case 2: global.soulbliss += 8 break;
+               case 3: global.soulassurance += 8 break;
+               case 4: global.soulloathing += 8 scr_Boss_Setup_Again() break;
+               case 5: global.soulparanoia += 8 break;
+               case 6: global.souldespair += 8 scr_Boss_Setup_Again() break;
+           }
 		
 		}
-	
-	
-
-		if itemVal = "J01" {
-			scr_Add_New_Heart(1, 20);
-		    global.soulstrength += 4;
-		    obj_Soul_Parent.sstrength += 4;
-		    //global.J[1]++;
-		}
-		if itemVal = "J02" {
-		    scr_Add_New_Heart(1, 20);
-		    global.soulvitality += 4;
-		    obj_Soul_Parent.svitality += 4;
-		    //global.J[2]++;
-		}
-		if itemVal = "J03" {
-		    scr_Add_New_Heart(1, 20);
-		    global.soulessence += 4;
-		    obj_Soul_Parent.sessence += 4;
-		    //global.J[3]++;
-		}
-		if itemVal = "J04" {
-		    scr_Add_New_Heart(1, 20);
-		    global.souldexterity += 4;
-		    obj_Soul_Parent.sdexterity += 4;
-		    //global.J[4]++;
-		}
-		if itemVal = "J05" {
-		    scr_Add_New_Heart(1, 20);
-		    global.soulperception += 4;
-		    obj_Soul_Parent.sperception += 4;
-		    //global.J[5]++;
-		}
-		if itemVal = "J06" {
-		    scr_Add_New_Heart(1, 20);
-		    global.soulstate += 4;
-		    obj_Soul_Parent.sstate += 4;
-		    //global.J[6]++;
-		}
-		if itemVal = "J07" {
-		    scr_Add_New_Heart(1, 20);
-		    //global.J[7]++;
-		}
-		if itemVal = "J08" {
-		    scr_Add_New_Heart(1, 20);
-		    //global.J[8]++;
-		}
-
-		if itemVal = "K03" {
-		    global.soulstrength += 2 * global.currentchapter;
-		    obj_Soul_Parent.sstrength += 2 * global.currentchapter;
-			repeat(global.currentchapter) {
-				scr_Stat_Up_Indication(1, false)	
-			}
-		    //global.K[3]++;
-		}
-		if itemVal = "K04" {
-		    global.soulvitality += 2 * global.currentchapter;
-		    obj_Soul_Parent.svitality += 2 * global.currentchapter;
-			repeat(global.currentchapter) {
-				scr_Stat_Up_Indication(2, false)	
-			}
-		    //global.K[4]++;
-		}
-		if itemVal = "K05" {
-		    global.soulessence += 2 * global.currentchapter;
-		    obj_Soul_Parent.sessence += 2 * global.currentchapter;
-			repeat(global.currentchapter) {
-				scr_Stat_Up_Indication(3, false)	
-			}
-		    //global.K[5]++;
-		}
-		if itemVal = "K06" {
-		    global.souldexterity += 2 * global.currentchapter;
-		    obj_Soul_Parent.sdexterity += 2 * global.currentchapter;
-			repeat(global.currentchapter) {
-				scr_Stat_Up_Indication(4, false)	
-			}
-		    //global.K[6]++;
-		}
-		if itemVal = "K07" {
-		    global.soulperception += 2 * global.currentchapter;
-		    obj_Soul_Parent.sperception += 2 * global.currentchapter;
-			repeat(global.currentchapter) {
-				scr_Stat_Up_Indication(5, false)	
-			}
-		    //global.K[7]++;
-		}
-		if itemVal = "K08" {
-		    global.soulstate += 2 * global.currentchapter;
-		    obj_Soul_Parent.sstate += 2 * global.currentchapter;
-			repeat(global.currentchapter) {
-				scr_Stat_Up_Indication(6, false)	
-			}
-		    //global.K[8]++;
-		}
-	
-	}
-
-
-	if itemVal = "L01" {
-		/*
-		global.soulpoweradd += 1;
-	    obj_Soul_Parent.spoweradd += 1;
-		global.soulenergyconservation += 1;
-	    obj_Soul_Parent.senergyconservation += 1;
-		global.soulmaxenergy += 20;
-	    obj_Soul_Parent.smaxenergy += 20;
-		*/
-	    //global.L[1]++;
-	}
-
-	if itemVal = "L02" {
-		if !reload  {
-			global.weaponslots++;
-			scr_N03();
-			if instance_exists(Soul_Weapons_Control) {
-				scr_Weapon_Slot_Info_Update(Soul_Weapons_Control.weapon_slot_info)
-			}
-		}
-	    //global.L[2]++;
-	}
-
-	if itemVal = "L03" {
-		if !reload {
-			global.Weap[global.currentweapon]++;
-		}
-	}
-
-	if itemVal = "L04" {
-	    //global.L[4]++;
-	}
-	
-	if itemVal = "L05" {
-	    //global.L[5]++;
-		
-		/*if !reload {
-			global.snakeprogress += 0.5;
-			global.beastprogress += 0.5;
-			global.spikeprogress += 0.5;
-			global.scrubprogress += 0.5;
-			global.castingprogress += 0.5;
-			global.mechprogress += 0.5;
-			global.bleedingprogress += 0.5;
-		} */
-		
-	}
-	if !reload {
-		if itemVal = "M01" {
-			scr_spawn_familar(x, y, obj_Wandering_Soul)	
-		}
-		if itemVal = "M02" {
-			scr_spawn_familar(x, y, obj_Friendly_Figment)	
-		}
-		if itemVal = "M03" {
-			scr_spawn_familar(x, y, obj_Fighter_Soul)	
-		}
-		if itemVal = "M04" {
-			scr_spawn_familar(x, y, obj_Butt_Of_Jokes)	
-		}
-		if itemVal = "M05" {
-			scr_spawn_familar(x, y, obj_Blaze_Soul)	
-		}
-		if itemVal = "M06" {
-			scr_spawn_familar(x, y, obj_Flash_Cannon)	
-		}
-		if itemVal = "M07" {
-			scr_spawn_familar(x, y, obj_Fuse_Soul)	
-		}
-		if itemVal = "M08" {
-			scr_spawn_familar(x, y, obj_Healthy_Thoughts)	
-		}
-		if itemVal = "M09" {
-			scr_spawn_familar(x, y, obj_Spike_Soul)	
-		}
-		if itemVal = "M10" {
-			scr_spawn_familar(x, y, obj_Corporeal_Chum)	
-		}
-		if itemVal = "M11" {
-			scr_spawn_familar(x, y, obj_Hungry_Soul)	
-		}
-		if itemVal = "M12" {
-			scr_spawn_familar(x, y, obj_Troubling_Thingo)	
-		}
-		if itemVal = "M13" {
-			scr_spawn_familar(x, y, obj_Copy_Cat_Soul)	
-		}
-		if itemVal = "M14" {
-			scr_spawn_familar(x, y, obj_Explosive_Manifesto)	
-		}
-		if itemVal = "M15" {
-			scr_spawn_familar(x, y, obj_Poisonous_Soul)	
-		}
-		if itemVal = "M16" {
-			scr_spawn_familar(x, y, obj_Cognition)	
-		}
-		if itemVal = "M17" {
-			scr_spawn_familar(x, y, obj_Bleeding_Soul)	
-		}
-		if itemVal = "M18" {
-			scr_spawn_familar(x, y, obj_Bullet_Eater)	
-		}
-		if itemVal = "M19" {
-			scr_spawn_familar(x, y, obj_Magican_Soul)	
-		}
-		if itemVal = "M20" {
-			scr_spawn_familar(x, y, obj_Positive_Thoughts)	
-		}
-		if itemVal = "M21" {
-			scr_spawn_familar(x, y, obj_Electro_Soul)	
-		}
-		if itemVal = "M22" {
-			scr_spawn_familar(x, y, obj_Glum_Chum)	
-		}
-		if itemVal = "M23" {
-			scr_spawn_familar(x, y, obj_Barrier_Soul)	
-		}
-		if itemVal = "M24" {
-			scr_spawn_familar(x, y, obj_Mello_Jello)	
-		}
-		if itemVal = "M25" {
-			scr_spawn_familar(x, y, obj_Rattlesoul)	
-		}
-	}
-	
-	if itemVal = "N01" {
-		global.extraitems += 1;
-	}
-	if itemVal = "N04" {
-	    if !reload {
-			scr_N04();
-			if instance_exists(Soul_Weapons_Control) {
-				scr_Weapon_Slot_Info_Update(Soul_Weapons_Control.weapon_slot_info)
-			}
-		}
-	}
-
-	
-	if itemVal = "OA01" {
-		global.extraitems += 1;
-		global.extrarecalls += 1;
-	}
-	if itemVal = "OA05" {
-		if !reload {
-			scr_OA05_Setup();
-		}
-	}
-	
-	if itemVal = "OB01" {
-		//global.OB[1]++;
-		global.soulhealthregenadd += 10;
-	    obj_Soul_Parent.shealthregenadd += 10;
-		global.soulenergyregenfactor += 2.5;
-	}
-	if itemVal = "OB02" {
-	    //global.OB[2]++;
-		global.souldelayconservationfactor += 0.4;
-	    obj_Soul_Parent.sdelayconservationfactor += 0.4;
-		global.soulenergyconservation += 5;
-	    obj_Soul_Parent.senergyconservation += 5;
-	}
-	if itemVal = "OB03" {
-	    //global.OB[3]++;
-	}
-	if itemVal = "OB04" {
-	    //global.OB[4]++;
-	}
-	if itemVal = "OC01" {
-	    //global.OC[1]++;
-		global.souldelayconservationfactor += 0.25;
-	    obj_Soul_Parent.sdelayconservationfactor += 0.25;
-		global.souldefenseadd += 1;
-	    obj_Soul_Parent.sdefenseadd += 1;
-		global.bossfireratefactor += 0.15;
-		global.soulshotlifefactor -= 2.5;
-	    obj_Soul_Parent.sshotlifefactor -= 2.5;
-	    global.soulshotspeed += 1;
-	    obj_Soul_Parent.sshotspeed += 1;
-	}
-	if itemVal = "OC02" {
-	    //global.OC[2]++;
-		if !reload {
-			scr_Add_New_Heart(52, 20);
-		}
-	}
-	if itemVal = "OC03" {
-	}
-	if itemVal = "OC04" {
-		global.soulpowerfactor += 3;
-	    obj_Soul_Parent.spowerfactor += 3;
-		global.soulshotsizefactor += 0.2;
-	    obj_Soul_Parent.sshotsizefactor += 0.2;
-		global.soulsize += 0.2;
-		obj_Soul_Parent.ssize += 0.2;
-	}
-
-	if itemVal = "P01" {
-	}
-
-	if itemVal = "P02" {
-		if !reload {
-			global.soulstrength += 2;
-			global.soulvitality += 2;
-			global.soulessence += 2;
-			global.souldexterity += 2;
-			global.soulperception += 2;
-			global.soulstate += 2;
-			
-			global.soulhope += 4;
-			global.souldespair += 4;
-		}
-	}
-
-	if itemVal = "P03" {	
-		if !reload {
-			global.soulloathing += 4;
-		}
-	}
-
-	if itemVal = "P04" {
-		if !reload {
-			global.soulparanoia += 4;
-		}
-	}
-	if itemVal = "P09" {
-		if !reload {
-			global.soulloathing += 4;
-		}
-	}
-	if itemVal = "P10" {
-		global.soulshotlifefactor += 5;
-	    obj_Soul_Parent.sshotlifefactor += 5;
-		global.soulshotspeed -= 2;
-	    obj_Soul_Parent.sshotspeed -= 2;
-		if !reload {
-			global.soulbliss += 2;	
-		}
-	}
-	if itemVal = "P11" {
-		if !instance_exists(obj_Photographic_Memory) {
-			instance_create_depth(x,y, depth, obj_Photographic_Memory)	
-		}
-	}
-	
-	if itemVal = "Q04" {
-		global.soulshotlifefactor += 10;
-	    obj_Soul_Parent.sshotlifefactor += 10;
-	}
-
-	if !reload {
-		if itemVal = "R01" {
-		    global.soul_recall += 55;
-		    global.soul_xp += 55;
-		    global.souldespair += 4;
-		    scr_Spirit_Add_Commands();
-		    //global.R[1]++;
-		}
-		if itemVal = "R02" {
-		    global.soul_recall += 45;
-		    global.soul_xp += 45;
-		    global.soulparanoia += 4;
-		    //global.R[2]++;
-		}
-		if itemVal = "R03" {
-		    global.soul_recall += 35;
-		    global.soul_xp += 35;
-		    global.soulloathing += 4;
-		    scr_Spirit_Add_Commands();
-		    //global.R[3]++;
-		}
-		if itemVal = "R04" {
-		    global.soul_recall += 20;
-		    global.soul_xp += 20;
-		    global.soulassurance += 4;
-			scr_Spirit_Add_Commands();
-		    //global.R[4]++;
-		}
-		if itemVal = "R05" {
-		    global.soul_recall += 15;
-		    global.soul_xp += 15;
-		    global.soulbliss += 4;
-			scr_Spirit_Add_Commands();
-		    //global.R[5]++;
-		}
-		if itemVal = "R06" {
-		    global.soul_recall += 10;
-		    global.soul_xp += 10;
-		    global.soulhope += 4;
-			scr_Spirit_Add_Commands();
-		    //global.R[6]++;
-		}
-	}
-
-	if itemVal = "S01" {
-	    //global.S[1]++;
-		if !reload {
-			global.soulparanoia += 2;
-		}
-		//global.spikeprogress++;
-	}
-	if itemVal = "S05" {
-		if !reload {
-			global.soulparanoia += 2;
-			global.soulassurance += 2;
-		}
-		scr_S05()
-	}
-	
-
-	if itemVal = "U06" {
-	    //global.U[6]++;
-		global.souldelayconservationfactor += 1.5;
-	    obj_Soul_Parent.sdelayconservationfactor += 1.5;
-	    global.soulaccuracy = global.soulaccuracy * 0.8;
-	    obj_Soul_Parent.saccuracy = obj_Soul_Parent.saccuracy * 0.8;
-		global.soulpowerfactor -= 4;
-	    obj_Soul_Parent.spowerfactor -= 4;
-		global.soulenergyconservationfactor += 0.4;
-	    obj_Soul_Parent.senergyconservationfactor += 0.4;
-		global.soulshotsizefactor -= 0.2;
-	    obj_Soul_Parent.sshotsizefactor -= 0.2;
-	}
-	if itemVal = "U07" {
-		//global.U[7]++;	
-		//global.beastprogress++;
-	}
-	if itemVal = "U08" {
-		//global.U[8]++;	
-	}
-	if itemVal = "U09" {
-		//global.U[9]++;	
-	}
-	if itemVal = "U10" {
-		//global.U[10]++;	
-	}
-
-
-
-	if itemVal = "V01" {
-		if !reload {
-			global.soulstrength += 2;
-			global.soulvitality += 2;
-			global.soulessence += 2;
-			global.souldexterity += 2;
-			global.soulperception += 2;
-			global.soulstate += 2;
-		}
-	    //global.V[1]++;
-	}
-	if itemVal = "V02" {
-		if !reload {
-			global.soulhope += 4;
-		}
-		//global.V[2]++;
-	}
-	if itemVal = "V03" {
-		if !reload {
-			repeat(global.currentchapter) {
-				scr_V03();
-			}
-		}
-		//global.V[3]++;
-	}
-	if itemVal = "V04" {
-	    //global.V[4]++;
-	}
-	if itemVal = "V05" {
-		if !reload {
-			global.soulparanoia += 6;
-			global.soulassurance += 2;
-			scr_Stat_Up_Indication(9, false)
-			scr_Stat_Up_Indication(11, false)
-			scr_Stat_Up_Indication(11, false)
-			scr_Stat_Up_Indication(11, false)
-		}
-	}
-	if itemVal = "V06" {
-	    //global.V[6]++;
-	}
-	if itemVal = "V07" {
-	    //global.V[7]++;
-	}
-	if itemVal = "V08" {
-	    //global.V[8]++;
-	}
-	if itemVal = "V09" {
-		if !reload {
-		    global.soulloathing += 4;
-		}
-	}
-
-
-	if itemVal = "W01" {
-	    //global.W[1]++;
-	}
-	if itemVal = "W02" {
-	    //global.W[2]++;
-	}
-	if itemVal = "W03" {
-	    //global.W[3]++;
-	}
-	if itemVal = "W04" {
-	    //global.W[4]++;
-	}
-	if itemVal = "W05" {
-	    //global.W[5]++;
-	}
-	
-	if itemVal = "XA01" {
-	    //global.XA[1]++;
-		global.soulpowerfactor += 2;
-	    obj_Soul_Parent.spowerfactor += 2;
-		global.bossdamagefactor += 0.3;
-		global.soulaccuracy = global.soulaccuracy * 0.6;
-	    obj_Soul_Parent.saccuracy = obj_Soul_Parent.saccuracy * 0.6;
-	}
-	if itemVal = "XA02" {
-	    //global.XA[2]++;
-	}
-	if itemVal = "XA03" {
-	    //global.XA[3]++;
-	}
-	if itemVal = "XA04" {
-	    //global.XA[4]++;
-	}
-	
-	if itemVal = "XB01" {
-		//global.XB[1]++;
-		global.soulaccuracy = global.soulaccuracy * 0.5;
-	    obj_Soul_Parent.saccuracy = obj_Soul_Parent.saccuracy * 0.5;
-		global.souldelayconservationfactor += 0.25;
-	    obj_Soul_Parent.sdelayconservationfactor += 0.25;
-		global.bossaccuracyfactor -= 0.5;
-		global.bossfireratefactor += 0.25;
-	}
-	if itemVal = "XB02" {
-	    //global.XB[2]++;
-	}
-	if itemVal = "XB03" {
-	    //global.XB[3]++;
-	}
-	if itemVal = "XB04" {
-	    //global.XB[4]++;
-		global.soulmovementfactor += 2;
-	    obj_Soul_Parent.smovementfactor += 2;
-		global.souldelayconservationfactor += 0.2;
-	    obj_Soul_Parent.sdelayconservationfactor += 0.2;
-		global.soulshotspeed += 3;
-	    obj_Soul_Parent.sshotspeed += 3;
-	}
-
-	if itemVal = "XC01" {
-	    //global.XC[1]++;
-		
-		global.soulpowerfactor += 2;
-	    obj_Soul_Parent.spowerfactor += 2;
-		global.bossdamagefactor += 0.3;
-		global.bossdifficultyadd += 2;
-		global.gamedarknessadd += 0.1;
-		
-		scr_Spirit_Add_Commands();
-	}
-	if itemVal = "XC02" {
-	    //global.XC[2]++;
-	}
-	if itemVal = "XC03" {
-	    //global.XC[3]++;
-	}
-	if itemVal = "XC04" {
-	    //global.XC[4]++;
 	}
 
 }

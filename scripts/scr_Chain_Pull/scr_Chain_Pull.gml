@@ -7,8 +7,6 @@ function scr_Chain_Pull(_target = noone, _chain_length = 30, _weight = 10, _targ
 		var _dir = point_direction(x,y,_target.x,_target.y)
 		while(_dist > _chain_length + 1) {
 			_dist -= _chain_length;
-			//_dist = _dist / 2;
-			//_dist = _dist / max(1, (20 / _chain_strength));
 			var _pulled = _dist / (1 + (_weight / _target_weight));
 			var _pull = (_dist) - _pulled
 			_target.x -= lengthdir_x(_pull, _dir);

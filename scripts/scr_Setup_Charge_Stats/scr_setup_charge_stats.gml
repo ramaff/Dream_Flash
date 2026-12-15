@@ -23,8 +23,4 @@ function scr_Setup_Charge_Stats(_current_weapon_stats){
 	if variable_struct_exists(_current_weapon_stats, "Charge_Time") {
 		Charge_Total_Time = _current_weapon_stats.Charge_Time;
 	}
-		
-	/*if variable_struct_exists(_current_weapon_stats, "Shot") {
-		Shot = _current_weapon_stats.Shot
-	}*/
 }

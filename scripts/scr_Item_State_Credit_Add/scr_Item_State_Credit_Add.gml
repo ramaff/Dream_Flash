@@ -28,25 +28,5 @@ function scr_Item_State_Credit_Add(itemVal){
 	if variable_struct_exists(current_item_stats, "Ascending_Credit") {
 		global.ascendingprogress += current_item_stats.Ascending_Credit
 	}
-	
-	//var credAdd = 0;
-	//var stateToAdd = "None"
-
-	/*
-	if variable_struct_exists(current_item_stats, "State_Extra_Stats") {
-		var State_Credit_String = current_item_stats.State_Extra_Stats
-	} else {
-		exit;	
-	}
-	
-	if State_Credit_String {
-		credAdd = 1;	
-	}
-	
-	// If state credit string contains 1/2
-		{
-			credAdd = 0.5	
-		}
-		*/
 
 }

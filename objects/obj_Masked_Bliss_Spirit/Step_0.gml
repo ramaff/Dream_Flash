@@ -63,7 +63,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
     }
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
         bossActiveAttackCooldown[1] = (150 + random(30));
         bossPatternCount = 3
@@ -82,13 +82,13 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
         bossActiveAttackDuration[1] = 90 + bossPatternCooldownMax * bossPatternCount;
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
         bossActiveAttackCooldown[1] = (105 + random(30));
         bossActiveAttackDuration[1] = 15;
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
         bossActiveAttackCooldown[1] = (150 + random(30));
         bossPatternCount = 6;
@@ -106,13 +106,13 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
         bossActiveAttackDuration[1] = 15 + bossPatternCooldown * bossPatternCount;
     }
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
         bossActiveAttackCooldown[1] = (250 + random(30));
         bossActiveAttackDuration[1] = 15;
     }
     if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
         bossActiveAttackCooldown[1] = (180 + random(30));
         bossPatternCount = 15;
@@ -145,7 +145,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {        
     
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_type = obj_Bounce_Bliss_Shot;
         bullet_sprite = spr_Bounce_Bliss;
@@ -160,7 +160,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = 0;   
     }
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_count = 2;
         bullet_spread = 180;
@@ -195,7 +195,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
     
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
 		if bossPatternCount mod 2 = 1 {
 			bullet_type = obj_Dimensional_Bliss_Shot;
@@ -215,7 +215,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
         bullet_speed = bossbulletspeed * (0.9 + random(0.2));
         bullet_direction = bossPatternDirection;
@@ -241,7 +241,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
     if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		
 		bullet_lifespan = 480;
         bullet_type = obj_Rising_Bliss_Shot;
@@ -251,15 +251,15 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         bullet_direction = 90 + (-5 + random(10)) / bossaccuracy;
         bullet_count = 1;
         
-    	scr_Spirit_Boss_BullFX_Pre();
+    	scr_XB05(bullet_count);
         dir = -(bullet_spread * (bullet_count - 1) / 2);
         repeat(bullet_count) {
             dir = -(bullet_spread / 2) + random(bullet_spread);
-            with instance_create((room_width / 2) - (global.roomSizeX / 2) + random(global.roomSizeX),3 * room_height / 4,bullet_type) {
+            with instance_create_depth((room_width / 2) - (global.roomSizeX / 2) + random(global.roomSizeX),3 * room_height / 4,0,bullet_type) {
                 scr_Bullet_Shoot_Properties();
                 //direction = other.bullet_direction + (other.dir) * ((40 + random(global.soulparanoia)) / 40);
                 direction = other.bullet_direction + other.dir;
-                scr_Spiritual_Stats_Boss_Bullet_Effects();
+                
             }
         }
         

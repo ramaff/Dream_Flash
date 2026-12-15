@@ -161,7 +161,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 	
         bullet_count = 20;
         bullet_spread = 50;
@@ -200,7 +200,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     
     if bossActiveAttack[1] = 6 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
     
         bullet_count = 7;
         bullet_spread = 12;
@@ -237,7 +237,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
 		
 		if frac(bossPatternCount / 5) = 0 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 	        bullet_direction = direction + (-15 + random(30)) / bossaccuracy;
 	        bullet_count = 2;
 	        bullet_spread = 180;
@@ -252,7 +252,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
 		
 		if frac(bossPatternCount / 40) = 0 {
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 			//bullet_type = obj_Spin_Quick_Phase_Bullet;
 			bullet_type = obj_Spin_Phase_Bullet;
 			
@@ -274,7 +274,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
 		
 		if frac(bossPatternCount / 4) = 0 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 			
 	        bullet_direction = direction + (-20 + random(40)) / bossaccuracy;
 	        bullet_count = 2;
@@ -290,7 +290,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if frac(bossPatternCount / 6) = 0 {
 			if bossPatternCount mod 18 = 0 {
-				scr_Boss_Stretch("Vertical", 0.1);
+				scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 			}
 			
 	        bullet_count = 5;
@@ -319,7 +319,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 7 {
 		
 		if bossPatternCount mod 4 = 0 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		}
 		
         bullet_count = 1;

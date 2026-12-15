@@ -95,7 +95,7 @@ scr_Default_Attack_Settings();
 if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
    
     if active_attack = 1 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		minion_count = 1;
 		minion_type = obj_mini_mischief;
@@ -135,7 +135,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 2 {
 		
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
 		if champ = 8 {
 		
@@ -226,7 +226,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		} else if pattern_count > (pattern_count_max / 2) {
 			
 		} else if pattern_count mod 10 = 0 {
-			scr_Boss_Stretch("Vertical", 0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 			
 			if champ = 8 {
 				bullet_direction = pattern_direction
@@ -285,7 +285,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 6 {
 		
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
 		bullet_direction = pattern_direction
 		bullet_sprite = spr_Glowy_Pink_Shot;
@@ -301,7 +301,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 7 {
 		if pattern_count mod 3 = 0 {
-			scr_Boss_Stretch("Vertical", 0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.2);
 		}
 		
 		bullet_direction = pattern_direction
@@ -318,7 +318,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 8 {
 		image_index = 5;
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		var _new_pos = scr_Boss_Teleport_v2_Return(-128, -1, 300)
 		x = _new_pos[0]
@@ -376,7 +376,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	// This should be the last active attack
 	if active_attack = 3 {
-		scr_Boss_Stretch("Vertical", 1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 1);
 		
 		var _new_pos = scr_Boss_Teleport_v2_Return(-128, -1, 300)
 		x = _new_pos[0]

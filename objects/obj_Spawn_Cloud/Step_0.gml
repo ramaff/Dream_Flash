@@ -51,7 +51,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 1 {
 		
 		if (bossPatternCount mod 2 = 0) {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
         bullet_direction = bossPatternDirection + (-15 + random(30)) / bossaccuracy;

@@ -129,7 +129,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {        
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
 		bullet_speed = bossbulletspeed * (1.35 + random(0.15));
 		bullet_direction = random(360);
@@ -166,7 +166,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
 	if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
 		bullet_speed = bossbulletspeed * (0.95 + random(0.125));
 		bullet_sprite = spr_Green_Shot;
@@ -177,7 +177,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
 		bullet_speed = bossbulletspeed * (0.55 + random(0.125));
 		bullet_sprite = spr_Pink_Shot;
@@ -189,7 +189,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
 		bullet_speed = bossbulletspeed * (0.55 + random(0.15));
 		bullet_sprite = spr_Blue_Shot;
@@ -201,7 +201,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		
 		bullet_speed = bossbulletspeed * (0.8 + random(0.125));
 		bullet_sprite = spr_Purple_Shot;
@@ -236,7 +236,7 @@ if bossActiveAttack[1] != 0 {
 
 if currentphase = finalphase and split = 0 {
     split = 1;
-    with instance_create(x,y, obj_Wandering_Wisper) {
+    with instance_create_depth(x,y,0, obj_Wandering_Wisper) {
 		difficulty = other.difficulty / 2;
         champ = other.champ + 0.1;
         boost = other.boost;
@@ -244,7 +244,7 @@ if currentphase = finalphase and split = 0 {
 		scr_Boss_Stats_Setup();
 		difficulty = Floor_Layout_Control.Flash[global.currentroom,24] / 2;
     }
-	with instance_create(x,y, obj_Relentless_Wisper) {
+	with instance_create_depth(x,y,0, obj_Relentless_Wisper) {
 		difficulty = other.difficulty / 2;
         champ = other.champ + 0.2;
         boost = other.boost;

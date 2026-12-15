@@ -44,7 +44,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 	bossActiveAttackDelay[1] = 30;
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (150 + random(15));
         bossPatternCount = 3;
         bossPatternCooldown = 30;
@@ -57,7 +57,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
         bossActiveAttackDuration[1] = -40 + bossPatternCooldownMax * bossPatternCount;
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (165 + random(30));
         if tier >= 1 {
             bossActiveAttackCooldown[1] -= 45;
@@ -65,7 +65,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
         bossActiveAttackDuration[1] = 15 + bossPatternCooldown * bossPatternCount;
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (240 + random(15));
         bossPatternCount = 12;
         bossPatternCooldown = 30;
@@ -75,7 +75,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
         bossActiveAttackDuration[1] = 550 + bossPatternCooldownMax * bossPatternCount;
     }
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (340 + random(30));
         if tier >= 1 {
             bossActiveAttackCooldown[1] -= 45;
@@ -83,7 +83,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
         bossActiveAttackDuration[1] = 15 + bossPatternCooldown * bossPatternCount;
     }
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (90 + random(15));
         bossPatternCount = 3;
         bossPatternCooldown = 30;
@@ -93,7 +93,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
         bossActiveAttackDuration[1] = -40 + bossPatternCooldownMax * bossPatternCount;
     }
 	if bossActiveAttack[1] = 6 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (660 + random(30));
         bossActiveAttackDuration[1] = 15 + bossPatternCooldown * bossPatternCount;
     }
@@ -118,7 +118,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {        
     
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_count = 4;
         if tier >= 2 {
@@ -149,7 +149,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = -2;   
     }
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
         
         bullet_count = 1;
         bullet_direction = (-5 + random(10)) / bossaccuracy;
@@ -173,7 +173,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = -4;   
     }
 	if bossActiveAttack[1] = 6 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
         
         bullet_count = 1;
         bullet_direction = (-5 + random(10)) / bossaccuracy;
@@ -216,7 +216,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_count = 1;
         if tier >= 2 and bossPatternCount mod 2 = 0 {
@@ -234,7 +234,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_count = 10;
         bullet_direction = random(360);
@@ -261,7 +261,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
         
         bullet_count = 1;
         bullet_direction = (-5 + random(10)) / bossaccuracy;

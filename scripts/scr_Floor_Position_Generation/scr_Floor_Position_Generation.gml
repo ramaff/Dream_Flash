@@ -12,8 +12,8 @@ function scr_Floor_Position_Generation() {
 		/*} else {
 			scr_Extra_Room_Position();
 		}*/
-	    global.floor[i,1] = nextRoomX;
-	    global.floor[i,2] = nextRoomY;
+	    global.floor[i,FLOOR_VALUES.X_POS] = nextRoomX;
+	    global.floor[i,FLOOR_VALUES.Y_POS] = nextRoomY;
 	    if startOver = 1 {
 	        break;
 	    }
@@ -28,8 +28,8 @@ function scr_Floor_Position_Generation() {
 			//show_debug_message("extra room attempt")
 		    roomAttempt = 0;
 		    scr_Extra_Room_Position();
-		    global.floor[i,1] = nextRoomX;
-		    global.floor[i,2] = nextRoomY;
+		    global.floor[i,FLOOR_VALUES.X_POS] = nextRoomX;
+		    global.floor[i,FLOOR_VALUES.Y_POS] = nextRoomY;
 			//break;
 		    if startOver = 1 {
 		        break;
@@ -38,15 +38,8 @@ function scr_Floor_Position_Generation() {
 	}
 	
 	if startOver = 1 {
-		//show_debug_message("start Over O.O")
 	    alarm[0] = 1;
 	} else {
-		/*show_debug_message("done O.O")
-		for(i = 0; i <= global.maxRooms; i++) {
-			show_debug_message(global.floor[i,0])
-			show_debug_message(global.floor[i,1])
-			show_debug_message(global.floor[i,2])
-		} */
 	    loading = 0;
 		scr_Floor_Generation();
 		alarm[1] = 1;

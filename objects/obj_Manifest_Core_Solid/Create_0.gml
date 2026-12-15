@@ -15,4 +15,4 @@ image_index = 0;
 
 scr_Boss_Size_Setup(0.5);
 
-difficulty = global.floor[global.currentroom,24];
+difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY];

@@ -190,7 +190,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
         bullet_direction = (-10 + random(20)) / bossaccuracy;
 		bullet_sprite = spr_Pest_Bullet;
 		bullet_type = obj_Pest_Bullet;
@@ -200,7 +200,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         scr_Soul_Shoot();
     }
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
         bullet_direction = (-10 + random(20)) / bossaccuracy;
 		bullet_sprite = spr_Fly_Bullet
 		bullet_type = obj_Homing_Fly_Circle
@@ -211,7 +211,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         scr_Soul_Shoot();
     }
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
         bullet_direction = 0;
 		bullet_sprite = spr_Fly_Bullet;
 		bullet_type = obj_Wave_Bullet;
@@ -251,7 +251,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Horizontal", 0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
         bullet_direction = 0;
 		bullet_sprite = spr_Fly_Bullet;
 		bullet_type = obj_Bullet_Circle;
@@ -304,9 +304,9 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		//if (bossPatternCount > bossPatternCountMax - 6) {
 			if bossPatternCount mod 2 = 0 {
-				scr_Boss_Stretch("Vertical", 0.4);
+				scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 			} else {
-				scr_Boss_Stretch("Horizontal", 0.4);
+				scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			}
 			
 			if bossPatternCount = bossPatternCountMax {

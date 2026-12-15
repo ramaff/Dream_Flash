@@ -40,7 +40,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 	
     
     if bossActiveAttack[1] = 1 {
-		jumpDirection = "Up";
+		jumpDirection = JUMP_SIDE.UP;
 		jumpHeight = 0;
 		
 		bossActiveAttackDelay[1] = 0;
@@ -181,7 +181,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		scr_Jump_Movement(5);
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 			scr_Screen_Shake(7,10);	
 			
 			bullet_type = obj_Boss_Sword;
@@ -247,7 +247,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 		
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
         bullet_speed = bossbulletspeed * 2;
 		bullet_direction = bossPatternDirection;
@@ -313,7 +313,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			}
 		}
 		if bossPatternCount = 1 and bossPatternHop = 2 {
-			scr_Boss_Stretch("Horizontal", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 			bossPatternHop = 1;
 			bossPatternCount = 10;
 			bossPatternCountMax = 10;
@@ -332,7 +332,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
     }
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 		
         bullet_speed = bossbulletspeed * 2;
 		bullet_direction = bossPatternDirection;

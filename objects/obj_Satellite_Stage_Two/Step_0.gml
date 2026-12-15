@@ -64,7 +64,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 
 	
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.4);
 		
 	    bullet_count = 1;
 		

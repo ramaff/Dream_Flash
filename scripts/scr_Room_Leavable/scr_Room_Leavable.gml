@@ -6,7 +6,7 @@ function scr_Room_Leavable(_tick_down = false){
 		return false
 	}
 	
-	if global.floor[global.currentroom,0] == "Normal" || global.floor[global.currentroom,0] == "Shop" {
+	if global.floor[global.currentroom,FLOOR_VALUES.TYPE] == "Normal" || global.floor[global.currentroom,FLOOR_VALUES.TYPE] == "Shop" {
 		return true	
 	}
 	

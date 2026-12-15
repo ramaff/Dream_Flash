@@ -13,7 +13,7 @@ if bosshealth < bossmaxhealth {
 			scr_setup_dmg_indicator(x,y, diff, c_white);
 		}
 		if diff >= 1 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		}
 		scr_Heal_Soul(diff / 20);
 	}

@@ -125,7 +125,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 		
 		if bossPatternCount mod 20 = 0 {
-			scr_Boss_Stretch("Horizontal",0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.2);
 		}
 	
 		if (bossPatternCountMax - bossPatternCount > 60) {
@@ -217,7 +217,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         scr_Soul_Turn_To_Linear();
         //image_angle = direction;
         if bossPatternCount mod 20 = 0 {
-			scr_Boss_Stretch("Vertical",0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.2);
 	        bullet_count = 1;
 	        bullet_type = obj_Dimensional_Bullet;
 	        bullet_sprite = spr_Dimensional_Puck;
@@ -243,7 +243,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	if bossActiveAttack[1] = 5 {
 		if (bossPatternCount mod 5 = 0) {
-			scr_Boss_Stretch("Horizontal",0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.2);
 		}
 		
         bullet_count = 1;

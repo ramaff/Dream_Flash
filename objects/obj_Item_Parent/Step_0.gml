@@ -1,9 +1,5 @@
 path_speed = global.itemFieldSpeed[itemOrbit];
 
-//baseDepth = -1;
-
-//scr_Room_Depth(0);
-
 if instance_exists(obj_tutorial_note) {
 	exit;	
 }

@@ -6,7 +6,7 @@ function scr_Sound_Effect(_snd, _gain = 1) {
 	}
 	
 
-	audio_sound_gain(_snd,global.gameSound / 100,0);
+	audio_sound_gain(_snd,global.gameSound,0);
 	audio_play_sound(_snd, 10, false, _gain, 0, 0.8 + random(0.4));
 
 

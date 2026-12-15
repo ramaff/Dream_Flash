@@ -11,7 +11,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
     if bossActiveAttack[1] = 1 {
 		image_index = 0;
 		
-		jumpDirection = "Up";
+		jumpDirection = JUMP_SIDE.UP;
 		jumpHeight = 0;
 		
 		bossActiveAttackDelay[1] = 0;
@@ -61,7 +61,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 			
 			bullet_direction = 90;
 			bullet_count = 2;

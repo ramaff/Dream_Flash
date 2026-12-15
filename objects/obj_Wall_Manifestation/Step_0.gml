@@ -16,14 +16,14 @@ if instance_exists(obj_Sleeper) {
     xx = lengthdir_x(dist * 0.66,ang);
     yy = lengthdir_y(dist * 0.66,ang);
     
-    with instance_create(x + xx,y + yy,obj_Thought) {
+    with instance_create_depth(x + xx,y + yy,-1,obj_Thought) {
         image_index = 0;
     }
     
     xx = lengthdir_x(dist * 0.33,ang);
     yy = lengthdir_y(dist * 0.33,ang);
     
-    with instance_create(x + xx,y + yy,obj_Thought) {
+    with instance_create_depth(x + xx,y + yy,-1,obj_Thought) {
         image_index = 1;
     }
 } else if currentphase = 1 {
@@ -117,7 +117,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bullet_type = obj_Nightmare_Bullet;
         bullet_size = 1;
         bullet_speed = bossbulletspeed * (1.55 + random(0.2));

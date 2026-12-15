@@ -145,7 +145,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {        
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.4);
 		
         bullet_speed = bossbulletspeed * 1.5;
 		bullet_power = bosspower * 2;
@@ -197,9 +197,9 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     if bossActiveAttack[1] = 2 {
 		if tier < 3 {
-			scr_Boss_Stretch("Horizontal", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		} else {
-			scr_Boss_Stretch("Horizontal", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 		}
 		
         bullet_speed = bossbulletspeed;
@@ -249,7 +249,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
         bullet_speed = bossbulletspeed * 1.5;
 		bullet_power = bosspower * 1.5;
@@ -274,9 +274,9 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	if bossActiveAttack[1] = 4 {
 		if tier < 3 {
-			scr_Boss_Stretch("Horizontal", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		} else {
-			scr_Boss_Stretch("Horizontal", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 		}
 		
 		bullet_speed = bossbulletspeed * 1.75;

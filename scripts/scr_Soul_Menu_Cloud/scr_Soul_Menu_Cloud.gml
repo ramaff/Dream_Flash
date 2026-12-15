@@ -11,7 +11,7 @@ function scr_Soul_Menu_Cloud() {
 
 	recollectionExtraStats = "";
 
-	for(v = 0; v < 10; v++) {
+	for(var v = 0; v < 10; v++) {
 		recollectionBSprite[v] = spr_Recollection_Unknown_Boss_Icon;
 		recollectionBString[v] = "You cannot remember";
 		recollectionHealth1[v] = -999;
@@ -53,11 +53,7 @@ function scr_Soul_Menu_Cloud() {
 	
 	recollectionMirror = 3;	
 	
-	//recollectionExtraStats += "\n (click for more info)"
-	
-	//show_debug_message(string(recollectionMirror))
-
-	with instance_create(x,y,obj_In_Game_Recollection_Cloud) {
+	with instance_create_depth(x,y,0,obj_In_Game_Recollection_Cloud) {
 		depth -= 100;
 		target = other.id;
 		xx_offset = -200;

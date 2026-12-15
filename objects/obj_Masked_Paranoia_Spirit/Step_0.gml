@@ -100,7 +100,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 	
     if bossActiveAttack[1] = 1 {
 		scr_Boss_Teleport_Near(min_teleport_dist, min_teleport_dist + 50);
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (180 + random(30));
         bossPatternCount = 18;
         bossPatternCooldown = 38;
@@ -120,7 +120,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
     }
     if bossActiveAttack[1] = 2 {
 		scr_Boss_Teleport_Near(min_teleport_dist, min_teleport_dist + 50);
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (180 + random(30));
         bossPatternCount = 4;
         bossPatternCooldown = 60;
@@ -140,7 +140,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
     }
     if bossActiveAttack[1] = 3 {
 		scr_Boss_Teleport_Near(min_teleport_dist, min_teleport_dist + 50);
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (150 + random(30));
         bossPatternCount = 9;
         bossPatternCooldown = 31;
@@ -152,7 +152,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
     }
     if bossActiveAttack[1] = 4 {
 		scr_Boss_Teleport_Near(min_teleport_dist, min_teleport_dist + 50);
-		scr_Boss_Stretch("Horizontal", 0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
         bossActiveAttackCooldown[1] = (160 + random(30));
         bossPatternCount = 3;
         bossPatternCooldown = 35;
@@ -204,7 +204,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
         bullet_type = obj_Paranoia_Bullet;
         bullet_sprite = spr_Glowy_Purple_Shot;
@@ -242,7 +242,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
         bullet_speed = bossbulletspeed * (0.9 + random(0.1));
         if tier >= 2 {
@@ -312,7 +312,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		*/
     }
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
         bullet_type = obj_Paranoia_Mine_Bullet;
         bullet_sprite = spr_Paranoia_Bullet;
@@ -327,7 +327,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
     
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
         bullet_type = obj_Paranoia_Shotgun_Bullet;
         bullet_sprite = spr_Paranoia_Bullet;

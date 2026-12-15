@@ -1,7 +1,7 @@
 var _changed = false
 
 if instance_exists(Floor_Layout_Control) {
-    var _room = global.floor[global.currentroom,0]
+    var _room = global.floor[global.currentroom,FLOOR_VALUES.TYPE]
     if myroom != _room{
         myroom = _room
         _changed = true

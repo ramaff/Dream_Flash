@@ -10,14 +10,14 @@ if instance_exists(obj_Sandman) {
     xx = lengthdir_x(dist * 0.66,ang);
     yy = lengthdir_y(dist * 0.66,ang);
     
-    with instance_create(x + xx,y + yy,obj_Thought) {
+    with instance_create_depth(x + xx,y + yy,-1,obj_Thought) {
         image_index = 0;
     }
     
     xx = lengthdir_x(dist * 0.33,ang);
     yy = lengthdir_y(dist * 0.33,ang);
     
-    with instance_create(x + xx,y + yy,obj_Thought) {
+    with instance_create_depth(x + xx,y + yy,-1,obj_Thought) {
         image_index = 1;
     }
 } else {
@@ -124,7 +124,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
         bullet_speed = bossbulletspeed * (1.4 + random(0.1));
         //bullet_direction = bossPatternDirection;

@@ -1,5 +1,7 @@
 function scr_State_Boss_Choose(only_forced_bosses = false) {
 
+    var bossn = 0
+    
 	if !only_forced_bosses {
 		bossn = choose(1,2,3,4,6,7,9,10);
 	} else {
@@ -56,33 +58,32 @@ function scr_State_Boss_Choose(only_forced_bosses = false) {
 
 	switch(bossn) {
 		case 0:
-			return noone;
+			bosstype = noone 
+        break;
 		case 1:
-			bosstype = obj_Snake_Eyes;
-			break;
+			bosstype = BOSS_TYPE.SNAKE_EYES;
+		break;
 		case 2:
-			bosstype = obj_King_Of_Beasts
-			break;
+			bosstype = BOSS_TYPE.KING_OF_BEASTS
+		break;
 		case 3:
-			bosstype = obj_The_Construct;
-			break;
+			bosstype = BOSS_TYPE.THE_CONSTRUCT;
+		break;
 		case 4:
-			bosstype = obj_Brainwash;
-			break;
+			bosstype = BOSS_TYPE.BRAINWASH;
+		break;
 		case 6:
-			bosstype = obj_Bed_Bug;
-			break;
+			bosstype = BOSS_TYPE.BED_BUG;
+		break;
 		case 7:
-			bosstype = obj_Dungeon_Master;
-			break;
+			bosstype = BOSS_TYPE.DUNGEON_MASTER;
+		break;
 		case 9:
-			bosstype = obj_Sleep_Caster;
-			break;
+			bosstype = BOSS_TYPE.SLEEP_CASTER;
+		break;
 		case 10:
-			bosstype = obj_Head_In_The_Clouds;
-			break;
-		
-		
+			bosstype = BOSS_TYPE.HEAD_IN_THE_CLOUDS;
+		break;
 	}
 
 	return bosstype;

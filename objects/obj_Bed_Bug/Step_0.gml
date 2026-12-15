@@ -72,7 +72,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 			bossHopCount = 8;	
 		}
 		
-		jumpDirection = "Up";
+		jumpDirection = JUMP_SIDE.UP;
 		jumpHeight = 0;
 		
 		//bossActiveAttackDelay[champ] = 10;
@@ -112,7 +112,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
     }
     if bossActiveAttack[1] = 3 {
 		
-        jumpDirection = "Up";
+        jumpDirection = JUMP_SIDE.UP;
 		jumpHeight = 0;
 		
 		bossActiveAttackDelay[1] = 0;
@@ -199,7 +199,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			bossHopCount--;
 			bossPatternCountMax = 30;
 			bossPatternCount = bossPatternCountMax;
-			jumpDirection = "Up";
+			jumpDirection = JUMP_SIDE.UP;
 			jumpHeight = 0;
 			
 			scr_Boss_Dash_Setup();
@@ -212,7 +212,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			state = states.jumping;
 			
 			
-			scr_Boss_Stretch("Horizontal", 0.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 			
 			
 			bullet_count = 12;
@@ -236,7 +236,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 			scr_Screen_Shake(3,5);	
 			
 			bullet_count = 12;
@@ -263,7 +263,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 2 {
 		
 		if bossPatternCount mod 2 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 		}
 		
 		minion_count = 1;
@@ -288,7 +288,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         direction = bossDashDirection;
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Horizontal", 0.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 			scr_Screen_Shake(15,7);	
 			
 			bullet_count = 6;
@@ -353,11 +353,11 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.075);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.075);
 		}
 		
 		if bossPatternCount = bossPatternCountMax {
-			scr_Boss_Stretch("Vertical", 0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 			
 	        bullet_direction = 0;
 	        bullet_count = 1;
@@ -392,7 +392,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 		if tier >= 2 {
 		if bossPatternCount mod fac = 0 and bossPatternCount < 300 and bossPatternCount > 60 {
-			scr_Boss_Stretch("Vertical", 0.1);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 			
 	        bullet_direction = 0;
 	        bullet_count = 1;

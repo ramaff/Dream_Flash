@@ -36,7 +36,7 @@ if bossActiveAttackDelay[champ] <= 0 and bossActiveAttackCooldown[champ] <= 0 an
     if bossActiveAttack[champ] = 3 {
 		//bossActiveAttackDelay[champ] = 15;
 		
-        jumpDirection = "Up";
+        jumpDirection = JUMP_SIDE.UP;
 		jumpHeight = 0;
 		
         scr_Boss_Dash_Setup();
@@ -90,7 +90,7 @@ if bossActiveAttackDelay[champ] <= 0 and bossActiveAttackCooldown[champ] <= 0 an
 if bossActiveAttackDelay[champ] <= 0 {
         
     if bossActiveAttack[champ] = 2 {
-		scr_Boss_Stretch("Vertical",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.3);
 		
 		bullet_direction = random(360);
 		if champ = 0 {
@@ -125,7 +125,7 @@ if bossActiveAttackDelay[champ] <= 0 {
 		bossActiveAttack[champ] = 0;
 	}
     if bossActiveAttack[champ] = 4 {
-		scr_Boss_Stretch("Vertical",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.3);
 		
         minion_count = 3;
         minion_type = obj_Jumpy_Slime;
@@ -192,7 +192,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	        bullet_sprite = spr_Big_Cross_Split_Shot;
 	        bullet_lifespan = 150 + random(75);
 		}
-		scr_Boss_Stretch("Vertical",0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.3);
 		
         scr_Soul_Shoot();
         direction = scr_Soul_Point();
@@ -253,11 +253,11 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         bossPatternCooldown += bossPatternCooldownMax;
 		
 		if bossHopCount > 1 and bossPatternCount < 1 {
-			scr_Boss_Stretch("Horizontal",0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 			
 			bossHopCount--;
 			bossPatternCount = bossPatternCountMax + 15;
-			jumpDirection = "Up";
+			jumpDirection = JUMP_SIDE.UP;
 			jumpHeight = 0;
 			image_index = 0;
 			
@@ -271,7 +271,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			state = states.jumping;
 		}
 		if bossPatternCount < 1 and bossHopCount <= 1 {
-			scr_Boss_Stretch("Horizontal",0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 			
 			speed = 0;
 		}
@@ -285,11 +285,10 @@ if jumpHeight < 10 {
 }
 
 /// Active Attack Post
-   
 if bossActiveAttackDuration[champ] <= 0 { 
 	
 	state = states.normal;
-	jumpDirection = "None"
+	jumpDirection = JUMP_SIDE.NONE
 	jumpHeight = 0;
 	
 	sprite_index = spr_Agony_Amorphous;	
@@ -313,7 +312,7 @@ if state = states.jumping {
 	
 		sprite_index = spr_Agony_Amorphous_Hop;
 	/*} else*/ if jumpHeight <= 10 {
-		if jumpDirection = "Down" {
+		if jumpDirection = JUMP_SIDE.DOWN {
 			state = states.normal;
 		}
 		if bossActiveAttackDuration[champ] <= 0 {

@@ -6,13 +6,13 @@ function scr_Stat_Field_Chain_Check(){
 		exit;
 	}
 	
-	if global.floor[global.currentroom,0] != "Super Boss" || (global.currentchapter = 4 and global.floor[global.currentroom,0] == "Super Boss") {
+	if global.floor[global.currentroom,FLOOR_VALUES.TYPE] != "Super Boss" || (global.currentchapter = 4 and global.floor[global.currentroom,FLOOR_VALUES.TYPE] == "Super Boss") {
 		scr_Stat_Field_Check();
-		if global.floor[global.currentroom,0] != "Normal" and instance_number(obj_Item_Parent) = 0 {
+		if global.floor[global.currentroom,FLOOR_VALUES.TYPE] != "Normal" and instance_number(obj_Item_Parent) = 0 {
 			scr_Stat_Field_Spawn();
 		}
 		if instance_number(obj_Item_Parent) = 0 and instance_number(obj_Potential_For_Anything) = 0 {
-		    global.floor[global.currentroom,0] = "Normal"
+		    global.floor[global.currentroom,FLOOR_VALUES.TYPE] = "Normal"
 		}
 	}
 }

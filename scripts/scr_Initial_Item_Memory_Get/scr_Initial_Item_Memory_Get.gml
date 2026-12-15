@@ -43,109 +43,46 @@ function scr_Initial_Item_Memory_Get(_stacks = 1){
 	if !(is_string(itemVal)) {
 		//if global.recollectionWeap[itemVal] >= 1 {
 			recollectionUpgrade = global.Weap[itemVal] + 1;
-		//}
+
 	}
-	
-	//show_debug_message("upgrade: " + string(recollectionUpgrade))
-	
-	//scr_Stat_Item_Extra_Stats(_stacks);
 	
 	
 	itemGroup = string_letters(itemVal);
-	itemNum = string_digits(itemVal);
+	var itemNum = string_digits(itemVal);
 
 	if is_string(itemVal) {
     
-	    if itemGroup = "A" {
-	        tempNum = 1;
-			spriteSize = 0.5;
-	    }
-	    if itemGroup = "B" {
-	        tempNum = 2;
-			spriteSize = 0.5;
-	    }
-	    if itemGroup = "C" {
-	        tempNum = 3;
-			spriteSize = 0.5;
-	    }
-	    if itemGroup = "D" {
-	        tempNum = 4;
-			spriteSize = 0.5;
-	    }
-	    if itemGroup = "E" {
-	        tempNum = 5;
-			spriteSize = 0.5;
-	    }
-	    if itemGroup = "F" {
-	        tempNum = 6;
-	    }
-	    if itemGroup = "G" {
-	        tempNum = 7;
-	    }
-	    if itemGroup = "H" {
-	        tempNum = 8;
-	    }
-		if itemGroup = "I" {
-	        tempNum = 9;
-	    }
-	    if itemGroup = "J" {
-	        tempNum = 10;
-	    }
-	    if itemGroup = "K" {
-	        tempNum = 11;
-	    }
-		if itemGroup = "L" {
-	        tempNum = 12;
-	    }
-	    if itemGroup = "M" {
-	        tempNum = 13;
-			spriteSize = 0.5;
-	    }
-		if itemGroup = "N" {
-	        tempNum = 14;
-	    }
-		if itemGroup = "OA" {
-	        tempNum = 15;
-	    }
-		if itemGroup = "OB" {
-	        tempNum = 16;
-	    }
-		if itemGroup = "OC" {
-	        tempNum = 17;
-	    }
-		if itemGroup = "P" {
-	        tempNum = 18;
-	    }
-		if itemGroup = "Q" {
-	        tempNum = 19;
-	    }
-	    if itemGroup = "R" {
-	        tempNum = 20;
-	    }
-		if itemGroup = "S" {
-	        tempNum = 21;
-	    }
-		if itemGroup = "T" {
-	        tempNum = 22;
-	    }
-		if itemGroup = "U" {
-	        tempNum = 23;
-	    }
-		if itemGroup = "V" {
-	        tempNum = 24;
-	    }
-		if itemGroup = "W" {
-	        tempNum = 25;
-	    }
-		if itemGroup = "XA" {
-	        tempNum = 26;
-	    }
-		if itemGroup = "XB" {
-	        tempNum = 27;
-	    }
-		if itemGroup = "XC" {
-	        tempNum = 28;
-	    }
+        switch (itemGroup) {
+        	case "A": tempNum = 1 break;
+        	case "B": tempNum = 2 break;
+        	case "C": tempNum = 3 break;
+        	case "D": tempNum = 4 break;
+        	case "E": tempNum = 5 break;
+        	case "F": tempNum = 6 break;
+        	case "G": tempNum = 7 break;
+        	case "H": tempNum = 8 break;
+        	case "I": tempNum = 9 break;
+        	case "J": tempNum = 10 break;
+        	case "K": tempNum = 11 break;
+        	case "L": tempNum = 12 break;
+        	case "M": tempNum = 13 break;
+        	case "N": tempNum = 14 break;
+        	case "OA": tempNum = 15 break;
+        	case "OB": tempNum = 16 break;
+        	case "OC": tempNum = 17 break;
+        	case "P": tempNum = 18 break;
+        	case "Q": tempNum = 19 break;
+        	case "R": tempNum = 20 break;
+        	case "S": tempNum = 21 break;
+        	case "T": tempNum = 22 break;
+        	case "U": tempNum = 23 break;
+        	case "V": tempNum = 24 break;
+        	case "W": tempNum = 25 break;
+        	case "XA": tempNum = 26 break;
+        	case "XB": tempNum = 27 break;
+        	case "XC": tempNum = 28 break;
+        }
+        
 		spriteSize = 0.5;
 	}
 

@@ -82,7 +82,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 			bullet_bounce_speed = 10;
 			bullet_bounce_direction = -1;
 			
-			scr_Boss_Stretch("Vertical",0.2);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.2);
 			
 		    bullet_speed = bossbulletspeed * (2 + random(0.3));
 			bullet_count = 1;

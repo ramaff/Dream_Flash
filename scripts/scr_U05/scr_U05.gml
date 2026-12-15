@@ -2,7 +2,6 @@ function scr_U05() {
 	// Location: Shot Creation Script
 
 	if global.U[5] >= 1 {
-	    //if obj_Soul_Parent.senergy >= 50 {
 		if shot_stats.Shot_Chain_Type = 0 {
 	        shot_stats.Shot_Chain_Type = 1;
 		}
@@ -27,7 +26,6 @@ function scr_U05() {
 	    } else {
 	        shot_stats.Shot_Chain_Range += 100 * global.U[5];
 	    }
-	//}
 	}
 
 

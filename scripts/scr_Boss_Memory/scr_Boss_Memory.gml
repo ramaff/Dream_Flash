@@ -35,16 +35,6 @@ function scr_Boss_Memory() {
 		}
 		var i = 0;
 		for(i = 0; i < 10; i++) {
-			/*
-			if variable_struct_exists(current_boss_stats, "Name") {
-				recollectionBString[i] = current_boss_stats.Name
-			}
-			if variable_struct_exists(current_boss_stats, "Recollection_Sprite") {
-				recollectionBSprite[i] = asset_get_index(current_boss_stats.Recollection_Sprite)
-				if recollectionBSprite[i] = -1 {
-					recollectionBSprite[i] = spr_Soul_Shot_Art;	
-				}
-			} */
 			if variable_struct_exists(current_boss_stats, "Boss_Danger") {
 				recollectionDanger[i] = current_boss_stats.Boss_Danger
 			}

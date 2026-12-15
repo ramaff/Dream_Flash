@@ -42,41 +42,40 @@ function scr_Load_Run() {
     
 
 	    for(i = 0; i <= 39; i++) {
-
-	        global.floor[i,0] = ini_read_string("Run", "floor" + string(i) + "-" + string(0),0);
-	        global.floor[i,1] = ini_read_real("Run", "floor" + string(i) + "-" + string(1),0);
-	        global.floor[i,2] = ini_read_real("Run", "floor" + string(i) + "-" + string(2),0);
-	        global.floor[i,3] = ini_read_real("Run", "floor" + string(i) + "-" + string(3),0);
-	        global.floor[i,4] = asset_get_index(ini_read_string("Run", "floor" + string(i) + "-" + string(4),0));
-	        global.floor[i,5] = ini_read_real("Run", "floor" + string(i) + "-" + string(5),0);
-	        global.floor[i,6] = ini_read_real("Run", "floor" + string(i) + "-" + string(6),0);
-	        global.floor[i,7] = ini_read_string("Run", "floor" + string(i) + "-" + string(7),0);
-	        global.floor[i,8] = ini_read_string("Run", "floor" + string(i) + "-" + string(8),0);
-	        global.floor[i,9] = ini_read_string("Run", "floor" + string(i) + "-" + string(9),0);
-	        global.floor[i,10] = ini_read_string("Run", "floor" + string(i) + "-" + string(10),0);
-	        global.floor[i,11] = ini_read_string("Run", "floor" + string(i) + "-" + string(11),0);
-	        global.floor[i,12] = ini_read_string("Run", "floor" + string(i) + "-" + string(12),0);
-	        global.floor[i,13] = ini_read_string("Run", "floor" + string(i) + "-" + string(13),0);
-	        global.floor[i,14] = ini_read_string("Run", "floor" + string(i) + "-" + string(14),0);
-	        global.floor[i,15] = ini_read_string("Run", "floor" + string(i) + "-" + string(15),0);
-	        global.floor[i,16] = ini_read_string("Run", "floor" + string(i) + "-" + string(16),0);
-	        global.floor[i,17] = ini_read_string("Run", "floor" + string(i) + "-" + string(17),0);
-	        global.floor[i,18] = ini_read_string("Run", "floor" + string(i) + "-" + string(18),0);
-	        global.floor[i,19] = ini_read_string("Run", "floor" + string(i) + "-" + string(19),0);
-	        global.floor[i,20] = ini_read_string("Run", "floor" + string(i) + "-" + string(20),0);
-	        global.floor[i,21] = asset_get_index(ini_read_string("Run", "floor" + string(i) + "-" + string(21),0));
-	        global.floor[i,22] = ini_read_real("Run", "floor" + string(i) + "-" + string(22),0);
-	        global.floor[i,23] = ini_read_real("Run", "floor" + string(i) + "-" + string(23),0);
-	        global.floor[i,24] = ini_read_real("Run", "floor" + string(i) + "-" + string(24),0);
-	        global.floor[i,25] = asset_get_index(ini_read_string("Run", "floor" + string(i) + "-" + string(25),0));
-	        global.floor[i,26] = asset_get_index(ini_read_string("Run", "floor" + string(i) + "-" + string(26),0));
-			global.floor[i,27] = ini_read_real("Run", "floor" + string(i) + "-" + string(27),0);
-			global.floor[i,28] = asset_get_index(ini_read_string("Run", "floor" + string(i) + "-" + string(28),0));
-			global.floor[i,29] = ini_read_real("Run", "floor" + string(i) + "-" + string(29),0);
-	        global.floor[i,30] = ini_read_real("Run", "floor" + string(i) + "-" + string(30),0);
-			global.floor[i,31] = asset_get_index(ini_read_string("Run", "floor" + string(i) + "-" + string(31),0));
-			global.floor[i,32] = ini_read_real("Run", "floor" + string(i) + "-" + string(32),0);
-	        global.floor[i,33] = ini_read_real("Run", "floor" + string(i) + "-" + string(33),0);
+            global.floor[i,FLOOR_VALUES.TYPE] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.TYPE),0);
+            global.floor[i,FLOOR_VALUES.X_POS] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.X_POS),0);
+            global.floor[i,FLOOR_VALUES.Y_POS] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.Y_POS),0);
+            global.floor[i,FLOOR_VALUES.SIZE] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.SIZE),0);
+            global.floor[i,FLOOR_VALUES.BACKGROUND] = asset_get_index(ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.BACKGROUND),0));
+            global.floor[i,FLOOR_VALUES.X_OFFSET] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.X_OFFSET),0);
+            global.floor[i,FLOOR_VALUES.Y_OFFSET] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.Y_OFFSET),0);
+            global.floor[i,FLOOR_VALUES.ITEM_X_BOSS] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.ITEM_X_BOSS),0);
+            global.floor[i,FLOOR_VALUES.ITEM_SECOND_X_CHAMP] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.ITEM_SECOND_X_CHAMP),0);
+            global.floor[i,FLOOR_VALUES.ITEM_THIRD_X_BBOOST] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.ITEM_THIRD_X_BBOOST),0);
+            global.floor[i,FLOOR_VALUES.ITEM_REWARD_X_WEAPON] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.ITEM_REWARD_X_WEAPON),0);
+            global.floor[i,FLOOR_VALUES.ITEM_MISC] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.ITEM_MISC),0);
+            global.floor[i,FLOOR_VALUES.ITEM_MISC_2] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.ITEM_MISC_2),0);
+            global.floor[i,FLOOR_VALUES.ITEM_MISC_3] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.ITEM_MISC_3),0);
+            global.floor[i,FLOOR_VALUES.IREM_SHOP] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.IREM_SHOP),0);
+            global.floor[i,FLOOR_VALUES.ITEM_SHOP_2] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.ITEM_SHOP_2),0);
+            global.floor[i,FLOOR_VALUES.ITEM_SHOP_3] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.ITEM_SHOP_3),0);
+            //global.floor[i,17] = ini_read_string("Run", "floor" + string(i) + "-" + string(17),0);
+            //global.floor[i,18] = ini_read_string("Run", "floor" + string(i) + "-" + string(18),0);
+            global.floor[i,FLOOR_VALUES.STAT_UP] = ini_read_string("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.STAT_UP),0);
+            //global.floor[i,20] = ini_read_string("Run", "floor" + string(i) + "-" + string(20),0);
+            global.floor[i,FLOOR_VALUES.BOSS] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.BOSS),0);
+            global.floor[i,FLOOR_VALUES.CHAMPION] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.CHAMPION),0);
+            global.floor[i,FLOOR_VALUES.BOSS_BOOST] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.BOSS_BOOST),0);
+            global.floor[i,FLOOR_VALUES.DIFFICULTY] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.DIFFICULTY),0);
+            global.floor[i,FLOOR_VALUES.GOOD_SPIRIT] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.GOOD_SPIRIT),0);
+            global.floor[i,FLOOR_VALUES.BAD_SPIRIT] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.BAD_SPIRIT),0);
+            //global.floor[i,27] = ini_read_real("Run", "floor" + string(i) + "-" + string(27),0);
+            global.floor[i,FLOOR_VALUES.BOSS_2] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.BOSS_2),0);
+            global.floor[i,FLOOR_VALUES.CHAMPION_2] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.CHAMPION_2),0);
+            global.floor[i,FLOOR_VALUES.BOSS_BOOST_2] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.BOSS_BOOST_2),0);
+            global.floor[i,FLOOR_VALUES.BOSS_3] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.BOSS_3),0);
+            global.floor[i,FLOOR_VALUES.CHAMPION_3] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.CHAMPION_3),0);
+            global.floor[i,FLOOR_VALUES.BOSS_BOOST_3] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.BOSS_BOOST_3),0);
             global.floor[i,FLOOR_VALUES.VISITED] = ini_read_real("Run", "floor" + string(i) + "-" + string(FLOOR_VALUES.VISITED),0);
 	    }
     

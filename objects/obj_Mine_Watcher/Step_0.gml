@@ -70,7 +70,7 @@ if bossPassiveAttackDelay[1] <= 0 and bossPassiveAttackCooldown[1] <= 0 {
     boss_radius = 50;
 
 if bossPassiveAttack[1] = 1 {
-	scr_Boss_Stretch("Horizontal", 0.05);
+	scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 	
 	bullet_part = 1;
 	bullet_part_sprite = spr_Bullet_Part;
@@ -100,7 +100,7 @@ if bossPassiveAttack[1] = 1 {
 }
     
 if bossPassiveAttack[1] = 2 {
-	scr_Boss_Stretch("Horizontal", 0.05);
+	scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 	
     bullet_type = obj_Miner_Bullet;
     bullet_sprite = spr_Boss_Bomb;
@@ -226,7 +226,7 @@ if bossActiveAttackDelay[1] <= 0 {
 	*/
     
     if bossActiveAttack[1] = 3 {  
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
 		bullet_part = 2;
 		bullet_part_sprite = spr_Bullet_Missile_Part;
@@ -245,7 +245,7 @@ if bossActiveAttackDelay[1] <= 0 {
     }
     
     if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 		
 		bullet_part = 1;
 		bullet_part_sprite = spr_Bullet_Part;
@@ -265,7 +265,7 @@ if bossActiveAttackDelay[1] <= 0 {
     }
     
     if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Horizontal" ,0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL ,0.3);
 		
 		bullet_part = 1;
 		bullet_part_sprite = spr_Bullet_Part;
@@ -309,7 +309,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
     
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Horizontal" ,0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL ,0.2);
 		
 		bullet_part = 1;
 		bullet_part_sprite = spr_Bullet_Part;
@@ -326,7 +326,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 2 {  
-		scr_Boss_Stretch("Horizontal" ,0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL ,0.2);
 		
         bullet_type = obj_Direction_Bullet;
         bullet_sprite = spr_Enemy_Laser;

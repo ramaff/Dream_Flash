@@ -8,9 +8,7 @@
 
     x = lengthdir_x(Orbit, Angle) + CenterX;
     y = lengthdir_y(Orbit, Angle) + CenterY;
-    
-    scr_Gem_Beam_Step();
-    
+
     exit;
 
 scr_Invincibility_Frames();

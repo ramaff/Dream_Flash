@@ -25,6 +25,4 @@ function scr_Soul_Stat_Refresh() {
 	}
 	
 	alarm[6] = 15;
-
-
 }

@@ -105,7 +105,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
     
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical",0.8);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.8);
 		
 		if tier < 2 {
 	        bullet_speed = bossbulletspeed * (2);
@@ -182,7 +182,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     if bossActiveAttack[1] = 2 {
 		//if bossSizeY > 0.75 {
 		if bossPatternCount mod 15 = 0 {
-			scr_Boss_Stretch("Horizontal",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		}
 		
         scr_Boss_Dash_Movement(60,45);
@@ -216,7 +216,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical",0.5);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.5);
 		
         minion_count = 1;
         minion_type = obj_Soap_Cube;
@@ -233,7 +233,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 4 {
-		scr_Boss_Stretch("Vertical",0.8);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.8);
 		if tier < 2 {
 	        bullet_speed = bossbulletspeed * (2);
 			bullet_count = 15;

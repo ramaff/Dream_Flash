@@ -18,6 +18,5 @@ function scr_Minion_Follow_Adjust(){
 				followtar = id	
 			}
 		}
-		//followtarget = followtar
 	}
 }

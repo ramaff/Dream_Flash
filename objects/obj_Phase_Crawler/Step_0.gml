@@ -61,7 +61,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
     }
     if bossActiveAttack[1] = 4 {
 		bossActiveAttackDelay[1] = 0;
-		jumpDirection = "Up";
+		jumpDirection = JUMP_SIDE.UP;
 		jumpHeight = 0;
 		
         scr_Boss_Dash_Setup();
@@ -131,7 +131,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
         bullet_speed = bossbulletspeed * 1.5;
 		bullet_direction = bossPatternDirection;
@@ -179,7 +179,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.25);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.25);
 		
         bullet_speed = bossbulletspeed * 1;
 		
@@ -199,7 +199,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
         //bullet_speed = 0;
 		
@@ -222,7 +222,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 4 {
 		
 		if bossPatternCountMax - bossPatternCount = 0 {
-			scr_Boss_Stretch("Vertical", 0.3);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.3);
 		}
 		
 		scr_Boss_Dash_Movement(30,30);
@@ -236,7 +236,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if bossPatternCount <= 1 {
 			
-			scr_Boss_Stretch("Horizontal", 0.5);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.5);
 			scr_Screen_Shake(10,5);	
 			
 			state = states.normal;
@@ -298,7 +298,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical", 0.25);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.25);
 		
         bullet_speed = bossbulletspeed * 1;
 		

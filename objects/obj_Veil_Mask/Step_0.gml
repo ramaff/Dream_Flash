@@ -138,7 +138,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
     if currentphase = 2 {
         //bossActiveAttack[1] = choose(2);
     }
-	scr_Boss_Stretch("Horizontal", 0.2);
+	scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.2);
 	
     if bossActiveAttack[1] = 1 {
         bossActiveAttackDelay[1] = 15;
@@ -233,7 +233,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
 	if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		bullet_speed = bossbulletspeed * (1.6 + random(0.2));
 		bullet_type = obj_Basic_Bullet;
 		bullet_count = 8;
@@ -243,7 +243,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         scr_Just_Shoot();
     }
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.15);
 		bullet_speed = bossbulletspeed * (2.2 + random(0.2));
 		bullet_count = 3;
 		bullet_spread = 30;
@@ -252,7 +252,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         scr_Soul_Shoot();
     }
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
 		bullet_type = obj_Dimensional_Accel_Shot;
 		bullet_sprite = spr_Glowy_Purple_Shot;
@@ -268,7 +268,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.1);
 		
         bullet_direction = (-20 + random(40)) / bossaccuracy;
 		bullet_sprite = spr_Pestilence_Shot;
@@ -283,7 +283,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal", 0.05);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.05);
 		}
 		if bossPatternCount mod 20 = 0 {
 			bullet_lifespan = 180;

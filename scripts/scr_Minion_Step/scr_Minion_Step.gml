@@ -10,8 +10,4 @@ function scr_Minion_Step() {
 	if sminknockbacktime <= 0 {
 	    sminknockback = 0;
 	}
-
-	//scr_Soul_Outside_Check();
-
-
 }

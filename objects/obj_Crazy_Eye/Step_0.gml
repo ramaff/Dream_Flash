@@ -203,7 +203,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {        
     
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
 		bullet_sprite = spr_Glowy_Orange_Shot;
 		bullet_direction = random(360);
@@ -226,7 +226,7 @@ if bossActiveAttackDelay[1] <= 0 {
         bossActiveAttack[1] = -1;
     }
 	if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical", 0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.4);
 		
 		bullet_sprite = spr_Glowy_Purple_Shot;
 		bullet_direction = random(360);
@@ -267,7 +267,7 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
    
     if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal", 0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.1);
 		
 		boss_xoffset = 0;
 		boss_yoffset = -60;
@@ -289,7 +289,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
 	if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Vertical",0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.1);	
 		}
 		
         scr_Default_Attack_Settings();
@@ -316,13 +316,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		boss_xoffset = 5;
     
 		scr_Easy_Boss_Beam_Shoot(bossPatternCountMax, 25);
-        /*var beamFr = min(5,floor((bossPatternCountMax - bossPatternCount) / 5));
-        if bossPatternCount < (bossPatternCountMax - 30) {
-            scr_Boss_Beam_Attack_New("Active",25,beamFr);  
-        } else {
-            scr_Boss_Beam_Attack_New("Dormant",25,beamFr);    
-        } */
-		
+
 		var beamMoveSpeed = (bossPatternCountMax - bossPatternCount) / 40;
 		y -= beamMoveSpeed;
 		x = scr_Converge(x, obj_Soul_Parent.perX, beamMoveSpeed);
@@ -332,7 +326,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	if bossActiveAttack[1] = 5 {
 		
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Vertical",0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.1);	
 		}
 		if bossPatternCount mod 15 = 0 and bossPatternCount > 12 {
 			bullet_sprite = spr_Glowy_Dark_Blue_Shot;
@@ -395,14 +389,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		boss_yoffset = -60;
 		
 		scr_Easy_Boss_Beam_Shoot(bossPatternCountMax, 25);
-		/*
-		var beamFr = min(5,floor((bossPatternCountMax - bossPatternCount) / 5));
-        if bossPatternCount < (bossPatternCountMax - 30) {
-            scr_Boss_Beam_Attack_New("Active",25,beamFr);  
-        } else {
-            scr_Boss_Beam_Attack_New("Dormant",25,beamFr);    
-        } */
-		
+
 		var beamMoveSpeed = (bossPatternCountMax - bossPatternCount) / 1500;
 		bossPatternDirection = scr_Converge(bossPatternDirection, scr_Soul_Point(), beamMoveSpeed);
 		

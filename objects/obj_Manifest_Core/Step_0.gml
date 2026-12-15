@@ -3,14 +3,14 @@
 scr_Boss_Step();
 
 if currentphase = 2 {
-    instance_create(x,y, obj_Manifest_Core_Solid) {
+    instance_create_depth(x,y,0, obj_Manifest_Core_Solid) {
         champ = other.champ;
         boost = other.boost;
         coreNum = other.coreCount;
         bossID = other.bossID;
         currentphase = other.currentphase;
         bossdefense = other.bossdefense - 25;
-		difficulty = global.floor[global.currentroom,24];
+		difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY];
     }
     instance_destroy();
 }
@@ -69,7 +69,7 @@ if bossPassiveAttackDelay[1] <= 0 and bossPassiveAttackCooldown[1] <= 0 {
     }
     
 if bossPassiveAttack[1] = 1 {
-	scr_Boss_Stretch("Horizontal", 0.3);
+	scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
 	
     bullet_count = 16;
     bullet_spread = 360 / bullet_count;
@@ -141,7 +141,7 @@ if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 1 {
 		
-		scr_Boss_Stretch("Horizontal", 0.3);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.3);
         
         bullet_count = 5;
         bullet_spread = 15 + irandom(5);

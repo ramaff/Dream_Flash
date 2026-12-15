@@ -156,7 +156,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 2 {
 	
-		scr_Boss_Stretch("Vertical", 0.5)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.5)
 	
 		minion_count = 1;
 		minion_type = obj_Chasing_Circle_Spirit;
@@ -167,7 +167,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 3 {
-		scr_Boss_Stretch("Vertical", 0.5)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.5)
 		
 		minion_count = 1;
 		minion_type = obj_Guardian_Circle_Spirit;
@@ -178,7 +178,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 4 {
-		scr_Boss_Stretch("Vertical", 0.25)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.25)
 	
 		minion_count = 1;
 		minion_type = obj_Mael_Maw_Spirit;
@@ -200,7 +200,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	
 	if active_attack = 5 {
 	
-		scr_Boss_Stretch("Vertical", 0.5)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.5)
 	
 		minion_count = 1;
 		minion_type = obj_Wave_Dashing_Spirit;
@@ -211,7 +211,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 	}
 	
 	if active_attack = 6 {
-		scr_Boss_Stretch("Vertical", 0.5)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL, 0.5)
 		
 		minion_count = 1;
 		minion_type = obj_Warping_Spirit;

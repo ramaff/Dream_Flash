@@ -123,7 +123,7 @@ if bossActiveAttackDelay[1] <= 0 and bossActiveAttackCooldown[1] <= 0 and bossAc
 if bossActiveAttackDelay[1] <= 0 {
         
     if bossActiveAttack[1] = 2 {
-		scr_Boss_Stretch("Vertical",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.4);
 		
         bullet_count = 1;
         if champ = 1 {
@@ -136,7 +136,7 @@ if bossActiveAttackDelay[1] <= 0 {
     }
 	
 	if bossActiveAttack[1] = 5 {
-		scr_Boss_Stretch("Vertical",0.4)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.4)
 		
 		bullet_type = obj_Speed_Up_Direction_Bullet;
 		bullet_size = 0.75;
@@ -213,14 +213,14 @@ if bossActiveAttackDelay[1] <= 0 {
 if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCount > 0 {
         
     if bossActiveAttack[1] = 1 {
-		scr_Boss_Stretch("Vertical",0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.05);
 		
 		bullet_size = 0.75;
         bullet_direction = (-10 + random(20)) / bossaccuracy;
         scr_Soul_Shoot();
 		
 		if bossPatternCount = 1 {
-			scr_Boss_Stretch("Vertical",0.15);
+			scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.15);
 			
 			bullet_count = 8;
 			bullet_direction = (-5 + random(10)) / bossaccuracy;
@@ -231,7 +231,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
     }
 	if bossActiveAttack[1] = 3 {
-		scr_Boss_Stretch("Horizontal",0.02)
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.02)
 		
         scr_Boss_Dash_Movement(27,60);
 		
@@ -240,7 +240,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	}
     if bossActiveAttack[1] = 4 {
 		if bossPatternCount mod 5 = 0 {
-		scr_Boss_Stretch("Vertical",0.05)
+		scr_Boss_Stretch(STRETCH_SIDE.VERTICAL,0.05)
 		}
     
         if bossPatternCount = bossPatternCountMax - 1 {
@@ -282,7 +282,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		var beamstart = 120 - bossPatternCount
     
         if bossPatternCount < 100 {
-            scr_Boss_Beam_Attack_New("Active",24,scr_Boss_Beam_Frame(beamstart));  
+            scr_Boss_Beam_Attack_New(24,min(beamstart,2),true);  
 			souldir = scr_Soul_Point();
 			var adif = angle_difference(bossPatternDirection, souldir);
             if adif < 0 {
@@ -292,7 +292,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
                 bossPatternDirection -= 0.3;
             }
         } else {
-            scr_Boss_Beam_Attack_New("Dormant",24,scr_Boss_Beam_Frame(beamstart));   
+            scr_Boss_Beam_Attack_New(24,min(beamstart,2));   
         }
     
     }

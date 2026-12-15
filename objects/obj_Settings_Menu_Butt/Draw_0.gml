@@ -9,3 +9,4 @@ if (obj_Indicator_Parent.x > x - 10 and obj_Indicator_Parent.x < x + 395 and obj
 }
 
 draw_sprite_ext(sprite_index,1,x,y,1,1,0,c_white,image_alpha);
+

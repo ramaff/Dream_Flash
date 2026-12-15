@@ -250,7 +250,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     
 	 if bossActiveAttack[1] = 1 {
 		 
-		scr_Boss_Stretch("Horizontal",0.4);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 		 
 	    scr_Soul_Shoot();
 		scr_Sound_Effect(snd_Deep_Laser);
@@ -271,7 +271,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 	
 		//scr_Sound_Effect(snd_Boss_Laser);
-		scr_Boss_Stretch("Horizontal",0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);
 		
 		scr_Soul_Shoot();
 		 
@@ -297,7 +297,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		bullet_sprite = spr_Glowy_Red_Laser;
 	
 		scr_Sound_Effect(snd_Boss_Laser);
-		scr_Boss_Stretch("Horizontal",0.2);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.2);
 		
 		if currentphase = 2 {
 			bullet_type = obj_Basic_Red_Bullet;
@@ -321,7 +321,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		
 		if bossPatternCount mod 2 = 0 {
 			
-			scr_Boss_Stretch("Horizontal",0.4);
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.4);
 		
 			bullet_speed = bossbulletspeed * 1.35;
 	        bullet_power = bosspower * 2;
@@ -345,7 +345,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	    bullet_lifespan = 450;
 	
 		scr_Sound_Effect(snd_Boss_Laser);
-		scr_Boss_Stretch("Horizontal",0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);
 	
 	    boss_radius = 0;
 	    bullet_direction = image_angle + 180 + 90 + (-15 + random(30)) / bossaccuracy;
@@ -369,7 +369,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	    bullet_lifespan = 450;
 	
 		scr_Sound_Effect(snd_Boss_Laser);
-		scr_Boss_Stretch("Horizontal",0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);
 	
 	    boss_radius = 0;
 	    bullet_direction = image_angle + 180 + 90 + (-15 + random(30)) / bossaccuracy;
@@ -389,7 +389,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		bullet_power = bosspower;
 		
 		scr_Sound_Effect(snd_Boss_Laser);
-		scr_Boss_Stretch("Horizontal",0.1);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);
 		
 		bullet_type = obj_Rebound_Bullet;
 		bullet_sprite = spr_Kylie_Shot;
@@ -414,7 +414,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 	
     if bossActiveAttack[1] = 6 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal",0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);	
 		}
 		
         scr_Default_Attack_Settings();
@@ -433,47 +433,13 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
         beamSize = 0.6;
         bossbeamattackactive = 1;
 		
-		var beamstart = 135 - bossPatternCount;
-		
 		scr_Easy_Boss_Beam_Shoot(bossPatternCountMax, 18);
-    
-        /*if bossPatternCount < 105 {
-            scr_Boss_Beam_Attack_New("Active",18,scr_Boss_Beam_Frame(beamstart));  
-        } else {
-            scr_Boss_Beam_Attack_New("Dormant",18,scr_Boss_Beam_Frame(beamstart));    
-        } */
     }  
 	
 	if bossActiveAttack[1] = 7 {
 		if bossPatternCount mod 10 = 0 {
-			scr_Boss_Stretch("Horizontal",0.1);	
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.1);	
 		}
-		
-		/*
-        scr_Default_Attack_Settings();
-        bullet_type = obj_Laser_Beam_Charge;
-        bullet_sprite = spr_Laser_Beam_Charge;
-        bullet_speed = path_speed * 1;
-        bullet_power = bosspower;
-        bullet_direction = image_angle - 90 + (-0.1 + random(0.2)) / bossaccuracy;
-        bullet_lifespan = 7;
-        bullet_size = 1;
-        bullet_count = 1;
-        bullet_spread = 0;
-        boss_radius = 0;
-        bullet_sprite = spr_Solid_Red_Beam;
-        beam_sprite = spr_Solid_Red_Beam;
-        beamSize = 0.6;
-        bossbeamattackactive = 1;
-    
-        var beamstart = 225 - bossPatternCount;
-    
-        if bossPatternCount < 225 {
-            scr_Boss_Beam_Attack_New("Active",18,scr_Boss_Beam_Frame(beamstart));
-        } else {
-            scr_Boss_Beam_Attack_New("Dormant",18,scr_Boss_Beam_Frame(beamstart));    
-        }
-		*/
 		
 		bullet_part = 0;
 		
@@ -492,7 +458,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
 		}
 	
 		scr_Sound_Effect(snd_Boss_Laser);
-		scr_Boss_Stretch("Horizontal",0.05);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.05);
 	
 		if currentphase = 1 {
 			boss_radius = 0;
@@ -519,7 +485,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }  
 	
 	if bossActiveAttack[1] = 8 {
-		scr_Boss_Stretch("Horizontal",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		
 		bullet_count = 1;
 		bullet_spread = 45;
@@ -542,7 +508,7 @@ if bossActiveAttackDelay[1] <= 0 and bossPatternCooldown <= 0 and bossPatternCou
     }
 	
 	if bossActiveAttack[1] = 9 {
-		scr_Boss_Stretch("Horizontal",0.15);
+		scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL,0.15);
 		
 	        bullet_count = 3;
 	        bullet_spread = 20;

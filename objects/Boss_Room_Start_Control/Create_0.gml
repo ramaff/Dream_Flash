@@ -1,9 +1,9 @@
-global.floor[global.currentroom,3] = floor(global.floor[global.currentroom,3] / 128) * 128;
+global.floor[global.currentroom,FLOOR_VALUES.SIZE] = floor(global.floor[global.currentroom,FLOOR_VALUES.SIZE] / 128) * 128;
 
-global.roomSizeX = global.floor[global.currentroom,3];
-global.roomSizeY = global.floor[global.currentroom,3];
+global.roomSizeX = global.floor[global.currentroom,FLOOR_VALUES.SIZE];
+global.roomSizeY = global.floor[global.currentroom,FLOOR_VALUES.SIZE];
 
-instance_create((room_width / 2) + global.soulSpawnXAdd,(room_height / 2) + global.soulSpawnYAdd, obj_Basic_Soul);
+instance_create_depth((room_width / 2) + global.soulSpawnXAdd,(room_height / 2) + global.soulSpawnYAdd,-1, obj_Basic_Soul);
 
 scr_Wall_Form();
 
@@ -15,26 +15,18 @@ global.orbit[2] = 0;
 global.orbit[3] = 0;
 global.orbit[999] = -1000;
 
-//scr_Room_Effect_Setup()
-
-//instance_create(0,0, obj_Medium_Room_Wall);
-
 global.bosscount = 0;
 global.bossval = 0;
 
-difficulty = global.floor[global.currentroom,24];
-boss = global.floor[global.currentroom,21];
-champ = global.floor[global.currentroom,22];
-boost = global.floor[global.currentroom,23];
+difficulty = global.floor[global.currentroom,FLOOR_VALUES.DIFFICULTY];
+boss = global.floor[global.currentroom,FLOOR_VALUES.BOSS];
+champ = global.floor[global.currentroom,FLOOR_VALUES.CHAMPION];
+boost = global.floor[global.currentroom,FLOOR_VALUES.BOSS_BOOST];
 
-scr_Boss_Summon(boss,champ,boost,difficulty,0);
+scr_Boss_Summon(boss,champ,boost,difficulty);
 
-properSize = global.floor[global.currentroom,3];
-properBG = global.floor[global.currentroom,4];
-
-instance_create(x,y,obj_Environment_Emitter)
-
-scr_Hazard_Form();
+properSize = global.floor[global.currentroom,FLOOR_VALUES.SIZE];
+properBG = global.floor[global.currentroom,FLOOR_VALUES.BACKGROUND];
 
 badSpiritSend = 0;
 

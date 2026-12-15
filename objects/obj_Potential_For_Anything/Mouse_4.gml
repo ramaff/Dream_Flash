@@ -11,8 +11,7 @@ with (obj_Item_Parent) {
 itemNumChoice = 0
 
 for(i = 1; i <= 13; i++) {
-	//show_debug_message(global.floor[global.currentroom,6+i])
-	var iItem = global.floor[global.currentroom,6+i];
+	var iItem = global.floor[global.currentroom,FLOOR_VALUES.ITEM_X_BOSS + i - 1];
     if iItem != "0" and iItem != "00" {
 		itemNumChoice++;	
 	}
@@ -26,9 +25,7 @@ for(j = 1; j <= itemNumChoice; j++) {
 		hopeDiamond = 1;	
 	}
 				
-	global.floor[global.currentroom,j+6] = scr_Pool_Pick(scr_Get_Item_Pool_From_Letter(pool))
-	//show_debug_message(string(j+6))
-	//show_debug_message(global.floor[global.currentroom,j+6])
+	global.floor[global.currentroom,FLOOR_VALUES.ITEM_X_BOSS + j - 1] = scr_Pool_Pick(scr_Get_Item_Pool_From_Letter(pool))
 }
 
 var fieldPicked = "Misc Field"
@@ -73,18 +70,15 @@ if pool = "I" {
 	fieldPicked = "Emotion Field";
 }
 
-global.floor[global.currentroom,0] = fieldPicked
+global.floor[global.currentroom,FLOOR_VALUES.TYPE] = fieldPicked
 
 global.OA5rooms[global.currentroom] = [];
 
 //scr_Save_Run()
 
-field = global.floor[global.currentroom,0];
+field = global.floor[global.currentroom,FLOOR_VALUES.TYPE];
 for(i = 1; i <= 13; i++) {
-	//show_debug_message(global.floor[global.currentroom,6+i])
-    item[i] = global.floor[global.currentroom,6+i];
-	//show_debug_message(string(i+6))
-	//show_debug_message(item[i])
+    item[i] = global.floor[global.currentroom,FLOOR_VALUES.ITEM_X_BOSS + i - 1];
 }
 
 scr_Item_Spawn(field, item[1], item[2], item[3], item[4], item[5], item[6], item[7], item[8], item[9], item[10], item[11], item[12], item[13]);
@@ -100,4 +94,3 @@ with obj_Anything_Field {
 }
 
 instance_destroy();
-	

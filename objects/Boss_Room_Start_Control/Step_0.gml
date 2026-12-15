@@ -1,15 +1,9 @@
-//scr_Room_Effect_Step();
-
-//if ((global.bosscount <= 0) and (global.spiritRoom != global.currentroom) and (global.evilSpiritRoom != global.currentroom)) and instance_number(obj_Boss_Parent) = 0 {
-
 if scr_Room_Leavable() {  
 	scr_Room_End();
-	var roomType = global.floor[global.currentroom,0];
+	var roomType = global.floor[global.currentroom,FLOOR_VALUES.TYPE];
 	
 	if fieldSpawn = 0 {
-		
 		scr_Boss_Beat();
-		
 		scr_Boss_Item_Field(roomType);
 		
 		//////////////////// For save files
@@ -47,12 +41,12 @@ if (chealth < MThealth / 4) {
 
 if instance_number(obj_Boss_Parent) = 0 and global.bosscount <= 0 {
 	if global.spiritRoom = global.currentroom {
-	    boss = global.floor[global.currentroom,25];
+	    boss = global.floor[global.currentroom,FLOOR_VALUES.GOOD_SPIRIT];
 	    scr_Spirit_Summon(boss);
 	    global.spiritRoom = 0;
 	}
 	if global.evilSpiritRoom = global.currentroom {
-	    boss = global.floor[global.currentroom,26];
+	    boss = global.floor[global.currentroom,FLOOR_VALUES.BAD_SPIRIT];
 	    scr_Spirit_Summon(boss);
 	    global.evilSpiritRoom = 0;
 	}

@@ -45,7 +45,7 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		
 		if pattern_count = 1 {
 			image_index = 3;
-			scr_Boss_Stretch("Horizontal", 0.6)
+			scr_Boss_Stretch(STRETCH_SIDE.HORIZONTAL, 0.6)
 			
 			attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(90, 30)
 			attack_stats.bullet_count = 2;
