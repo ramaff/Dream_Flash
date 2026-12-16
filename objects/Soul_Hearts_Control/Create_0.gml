@@ -15,9 +15,6 @@ for(var _i = 0; _i < 3; _i++) {
 	}
 }
 
-global.currentheart = 2;
-global.currenthearttype = 1;
-
 heart_slot_info = []
 heart_script = noone;
 

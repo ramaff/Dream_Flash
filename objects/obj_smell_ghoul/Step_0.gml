@@ -53,7 +53,7 @@ if active_attack_delay <= 0 and active_attack_cooldown <= 0 and active_attack_du
 if global.roomtime mod 6 = 1 {
 	scr_default_attack_settings_v2();	
 	attack_stats.bullet_type = "obj_damage_pool_v2"
-	attack_stats.bullet_sprite = "spr_Damage_Pool"
+	attack_stats.bullet_sprite = "spr_damage_pool"
 	attack_stats.bullet_blend = make_colour_rgb(0, 255, 168);
 	attack_stats.boss_xoffset = -40 + random(80);
 	attack_stats.boss_yoffset = -40 + random(80) + 40 + boss_height;

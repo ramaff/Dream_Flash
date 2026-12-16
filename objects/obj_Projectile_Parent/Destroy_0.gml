@@ -1,9 +1,7 @@
 /// @description Insert description here
 // You can write your code in this editor
 
-if shot_stats.Shot_Follow_The_Leader {
-	scr_Shot_Follow_The_Leader_Expire()	
-}
+scr_Execute_List_Of_Scripts(shot_stats.Shot_Expire_Scripts)
 
 
 

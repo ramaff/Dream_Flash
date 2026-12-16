@@ -10,3 +10,6 @@
 // In game constants
 #macro ITEM_HOVER_RANGE 60
 #macro TELEPORT_BASE_COST 40
+
+#macro CURRENT_HEART array_length(Soul_Hearts_Control.heart) - 1
+#macro CURRENT_HEART_TYPE Soul_Hearts_Control.heart[CURRENT_HEART].heart_id

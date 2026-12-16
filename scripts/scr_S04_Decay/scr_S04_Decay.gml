@@ -4,7 +4,7 @@
 // Soul Damage Calculation Script
 
 function scr_S04_Decay(damage){
-	var i = global.currentheart;
+	var i = CURRENT_HEART;
 	with (Soul_Hearts_Control) {
 		if heart[i].heart_id = 51 {
 			heart[i].health_decay += damage * 0.25;

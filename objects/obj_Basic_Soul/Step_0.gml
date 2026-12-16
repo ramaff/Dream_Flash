@@ -114,7 +114,7 @@ if tdelay < 0 {
 }
 
 if soulDeathFadeSpeed = 0 {
-    if global.currentheart < 0 {
+    if CURRENT_HEART < 0 {
 		scr_Delete_Run();
         soulDeathFadeSpeed = 0.02;
         alarm[9] = 72;

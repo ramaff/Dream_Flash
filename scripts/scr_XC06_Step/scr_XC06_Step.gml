@@ -7,6 +7,10 @@ function scr_XC06_Step(){
 		var setdist = 30 / global.XC[6]; 
 		
 		with (obj_Projectile_Parent) {
+			
+			if shot_stats.Shot_Movement == 0 {
+				continue	
+			}
 		
 			if !instance_exists(shot_stats.Shot_Fear_Target) || shot_stats.Shot_Fear_Target = noone {
 				var followtar = obj_Soul_Parent.id

@@ -1,12 +1,12 @@
 alarm[4] = 5;
 
-if global.currentheart < 0 {
-	global.currentheart = 0;	
+if CURRENT_HEART < 0 {
+	exit;
 }
 
 scr_H14();
 
-var cHeart = global.currenthearttype
+var cHeart = CURRENT_HEART_TYPE
 if cHeart = 17 {
 	scr_H17_Pool();	
 }

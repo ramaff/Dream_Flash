@@ -1,8 +1,8 @@
 // Script assets have changed for v2.3.0 see
 // https://help.yoyogames.com/hc/en-us/articles/360005277377 for more information
-function scr_Update_Soul_Health(_health, _slot = global.currentheart) {
+function scr_Update_Soul_Health(_health, _slot = CURRENT_HEART) {
 	
-	if _slot > global.currentheart {
+	if _slot > CURRENT_HEART {
 		exit;
 	}
 	var _hearts = Soul_Hearts_Control.heart
@@ -25,12 +25,11 @@ function scr_Update_Soul_Health(_health, _slot = global.currentheart) {
 		} else {
 		
 			array_delete(_hearts, _slot, 1)
-			global.currentheart = array_length(_hearts) - 1;
 			scr_Heart_Loss_Handle_All(_heart);
-			if global.currentheart < 0 {
+			if CURRENT_HEART < 0 {
 				exit;	
 			}
-			_heart = _hearts[global.currentheart]
+			_heart = _hearts[CURRENT_HEART]
 			scr_Swap_Heart(_heart.heart_id);
 		}
 	}
@@ -39,6 +38,8 @@ function scr_Update_Soul_Health(_health, _slot = global.currentheart) {
 		_heart.health = _real_cap
 	}
 	
-	shealth = _heart.health
+	if _slot = CURRENT_HEART {
+		shealth = _heart.health
+	}
 	
 }

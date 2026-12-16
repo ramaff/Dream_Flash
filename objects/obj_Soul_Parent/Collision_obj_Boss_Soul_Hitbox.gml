@@ -41,10 +41,10 @@ if instance_exists(other.bossid) and soul_underground <= 0 {
 	    scr_Soul_Damage_Calculation(damageamount, defenseamount);
 		soulinvincibility += 5;
     
-	    if global.currentheart < 0 {
-	    if shealth <= 0 {
-	        instance_destroy();
-	    }
+	    if CURRENT_HEART < 0 {
+		    if shealth <= 0 {
+		        instance_destroy();
+		    }
 	    }
 		
 		if scr_State_Active_Check("Bleeding") and speed > 2 and soulinvincibility > 0 {

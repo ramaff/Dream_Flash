@@ -12,10 +12,8 @@ if other.bossknockbackforce > sknockbackdefense {
 shealth -= other.bosscontactdamage;
 soulinvincibility = 6
 
-if global.currentheart < 0 {
 if shealth <= 0 {
-    instance_destroy();
-}
+	instance_destroy();
 }
 
     if instance_exists(obj_Troubling_Thingo) {

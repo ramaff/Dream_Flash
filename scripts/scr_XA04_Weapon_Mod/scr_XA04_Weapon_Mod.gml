@@ -4,9 +4,13 @@
 // loc: shot creation
 
 function scr_XA04_Weapon_Mod(){
+	
+	if CURRENT_HEART < 0 {
+		return;	
+	}
 
 	var accuracyOffset = 0;
-	if global.XA[4] > 0 and global.currenthearttype = 53 {
+	if global.XA[4] > 0 and CURRENT_HEART_TYPE = 53 {
 		if sWeaponTicker mod 10 < 5 {
 			accuracyOffset = -60 + ((sWeaponTicker mod 5) * 24);
 		} else {

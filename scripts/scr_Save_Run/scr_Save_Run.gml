@@ -1,7 +1,7 @@
 function scr_Save_Run() {
 
 	
-	if global.currentheart < 0 {
+	if CURRENT_HEART < 0 {
 		exit;	
 	}
 	

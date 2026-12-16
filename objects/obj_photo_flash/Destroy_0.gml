@@ -24,6 +24,7 @@ for(_i = 0; _i < _bullets; _i++) {
 		image_angle = _bullet.image_angle;
 		image_xscale = _bullet.image_xscale;
 		image_yscale = _bullet.image_yscale;
+		image_blend = _bullet.image_blend
 		image_speed = 0;
 		try {
 			bullet_stats.bullet_power = _bullet.bullet_stats.bullet_power

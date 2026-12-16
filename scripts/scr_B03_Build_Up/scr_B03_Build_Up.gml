@@ -27,7 +27,11 @@ function scr_Spawn_Airbag(){
 
 function scr_B03_Status_Build_Up() {
 	
-	if global.currenthearttype = 103 {
+	if CURRENT_HEART < 0 {
+		return;	
+	}
+	
+	if CURRENT_HEART_TYPE = 103 {
 		var _near_bulls = 0
 		var _soul = id;
 		with(obj_soul_hurt_v2) {

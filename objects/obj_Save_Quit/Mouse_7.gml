@@ -3,7 +3,7 @@ scr_Sound_Effect([snd_Button_Click, snd_Button_Click_2, snd_Button_Click_3])
 scr_Pause_Main_Leave();
 global.layerdeep = 1;
 
-if global.currentheart < 0 {
+if CURRENT_HEART < 0 {
 	scr_Game_Reset()
 }
 

@@ -4,7 +4,7 @@
 // In soul damage calc? 1/4 of damage taken is permanently degraded from heart
 
 function scr_B03(damage){
-	var i = global.currentheart;
+	var i = CURRENT_HEART;
 	with (Soul_Hearts_Control) {
 		if heart[i].heart_id = 103 {
 			heart[i].health_decay += damage * 0.25;

@@ -7,7 +7,6 @@ function scr_Item_Variable_Setup() {
 	global.items = []
 	
 	global.instanceidincrementer = 1;
-	global.currentheartsurvival = 0;
 	
 	global.snakeprogress = 0;
 	global.beastprogress = 0;

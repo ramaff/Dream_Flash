@@ -35,3 +35,8 @@ red_cloud.active_attack_cooldown += 60 + random(120);
 blue_cloud.active_attack_cooldown += 60 + random(120);
 green_cloud.active_attack_cooldown += 60 + random(120);
 yellow_cloud.active_attack_cooldown += 60 + random(120);
+
+var _sdir = scr_Soul_Point()
+
+x += lengthdir_x(-100, _sdir)
+y += lengthdir_y(-100, _sdir)

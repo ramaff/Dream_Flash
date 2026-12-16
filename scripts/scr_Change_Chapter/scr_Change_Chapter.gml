@@ -1,5 +1,5 @@
 function scr_Change_Chapter() {
-	if global.currentheart > 0 {
+	if CURRENT_HEART >= 0 {
 		instance_create(0,0,Chapter_Change_Control);
 		instance_create(0,0,obj_Fade);
 	}

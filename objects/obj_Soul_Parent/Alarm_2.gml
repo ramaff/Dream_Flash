@@ -3,11 +3,11 @@
 
 var heartReload = 15;
 
-if global.currentheart < 0 {
-	global.currentheart = 0;	
+if CURRENT_HEART < 0 {
+	exit;
 }
 
-var cHeart = global.currenthearttype
+var cHeart = CURRENT_HEART_TYPE
 
 if cHeart = 51 {
 	heartReload = 45;

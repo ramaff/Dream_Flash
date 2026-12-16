@@ -54,7 +54,20 @@ function scr_bullet_shoot_properties_v2(_bullet_stats = bullet_stats) {
 	if global.XA[2] > 0 {
 		scr_XA02_bullet_v2(_bullet_stats);
 	}
+	
+	scr_bullet_spawn_event(_bullet_stats);
 
+}
 
-
+function scr_bullet_spawn_event(_bullet_stats) {
+	switch object_index {
+		case obj_damage_pool_v2:
+			image_xscale = _bullet_stats.bullet_size * 0.1;
+			image_yscale = image_xscale
+			alarm[1] = 1;
+			image_index = irandom(4)
+			break
+		default:
+			break
+	}	
 }

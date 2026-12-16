@@ -3,8 +3,10 @@
 
 
 function scr_H11_Status_Build_Up(_current_weapon_stats) {
-	
-	if global.currenthearttype != 11 {
+	if CURRENT_HEART < 0 {
+		return;	
+	}
+	if CURRENT_HEART_TYPE != 11 {
 		exit;	
 	}
 	

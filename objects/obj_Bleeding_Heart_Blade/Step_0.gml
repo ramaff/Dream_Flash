@@ -1,7 +1,10 @@
 /// @description Insert description here
 // You can write your code in this editor
 
-if global.currenthearttype != 9 {
+if CURRENT_HEART < 0 {
+	exit;
+}
+if CURRENT_HEART_TYPE != 9 {
 	instance_destroy()	
 }
 

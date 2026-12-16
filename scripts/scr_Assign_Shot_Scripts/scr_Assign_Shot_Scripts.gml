@@ -4,6 +4,7 @@ function scr_Assign_Shot_Scripts(){
 	
 	var _shot_step_scripts = []
 	var _shot_draw_scripts = []
+	var _shot_expire_scripts = []
 	
 	if global.A[14] > 0 and shot_stats.Shot_Origin = obj_Soul_Parent and object_index != obj_Defense_Soul_Shot { 
 		array_push(_shot_step_scripts, scr_A14)
@@ -123,15 +124,15 @@ function scr_Assign_Shot_Scripts(){
 
 	if instance_exists(followtarget) {
 		array_push(_shot_step_scripts, scr_Shot_Follow_Target_Keep_Distance)
-	} 
-	
-	if shot_stats.Shot_Follow_The_Leader {
+	} else if shot_stats.Shot_Follow_The_Leader {
 		scr_Shot_Follow_The_Leader_Setup()
+		array_push(_shot_expire_scripts, scr_Shot_Follow_The_Leader_Expire)
 		array_push(_shot_step_scripts, scr_Shot_Follow_The_Leader)
 	}
 
 	if global.OB[2] > 0 {
 		array_push(_shot_step_scripts, scr_OB02)
+		array_push(_shot_step_scripts, scr_Shot_Angular_Velocity)
 	}
 
 	if shot_stats.Shot_Looping > 0 and shot_stats.Shot_Air_Target = 0 and shot_stats.Shot_Melee = 0 {
@@ -156,5 +157,6 @@ function scr_Assign_Shot_Scripts(){
 	
 	shot_stats.Shot_Step_Scripts = array_concat(shot_stats.Shot_Step_Scripts, _shot_step_scripts)
 	shot_stats.Shot_Draw_Scripts = array_concat(shot_stats.Shot_Draw_Scripts, _shot_draw_scripts)
+	shot_stats.Shot_Expire_Scripts = array_concat(shot_stats.Shot_Expire_Scripts, _shot_expire_scripts)
 
 }

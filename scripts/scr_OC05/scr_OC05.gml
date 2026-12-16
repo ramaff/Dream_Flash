@@ -19,7 +19,7 @@ function scr_OC05(){
 	var convergeLerpSpeed = convergeSpeed * 0.0125
 		
 	with (obj_Projectile_Parent) {
-		if shot_stats.Shot_Melee == 0 {
+		if shot_stats.Shot_Melee == 0 and shot_stats.Shot_Movement != 0 {
 			var dist = min(2000, abs(shot_stats.Shot_Speed * (shot_stats.Shot_Exist_Time)));
 			var tarPositionX = xx + lengthdir_x(dist, tangle)
 			var tarPositionY = yy + lengthdir_y(dist, tangle)

@@ -47,7 +47,6 @@ global.soul_field_queue = [];
 global.soulweaponcap = 3;
 
 global.soulhearts = 3;
-global.currentheart = 0;
 
 global.currentweapon = 0;
 global.weaponcharge = 0;
@@ -158,4 +157,3 @@ global.bossdifficultyadd = 0;
 
 global.gamedarknessadd = 0;
 
-global.currentheartdefense = 0;
