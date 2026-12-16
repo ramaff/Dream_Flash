@@ -1955,6 +1955,7 @@
     {"name":"spr_purple_spirit","order":14,"path":"sprites/spr_purple_spirit/spr_purple_spirit.yy",},
     {"name":"spr_Quick_Thinking_Item","order":13,"path":"sprites/spr_Quick_Thinking_Item/spr_Quick_Thinking_Item.yy",},
     {"name":"spr_Rain_Shot","order":13,"path":"sprites/spr_Rain_Shot/spr_Rain_Shot.yy",},
+    {"name":"spr_Rebuttal_Art","order":2,"path":"sprites/spr_Rebuttal_Art/spr_Rebuttal_Art.yy",},
     {"name":"spr_Reco_Hover_Cloud_Down","order":13,"path":"sprites/spr_Reco_Hover_Cloud_Down/spr_Reco_Hover_Cloud_Down.yy",},
     {"name":"spr_Reco_Hover_Cloud_Left","order":14,"path":"sprites/spr_Reco_Hover_Cloud_Left/spr_Reco_Hover_Cloud_Left.yy",},
     {"name":"spr_Recollection_Cloud_v2_p1","order":36,"path":"sprites/spr_Recollection_Cloud_v2_p1/spr_Recollection_Cloud_v2_p1.yy",},

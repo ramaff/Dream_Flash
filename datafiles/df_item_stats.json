@@ -1581,6 +1581,12 @@
         "recollectionSummary": "Free Teleport Back",
         "recollectionDescription": "+Allows the soul to teleport back to it's original position after teleporting. This is free of charge and counts as a second teleport."
     },
+    "T06": {
+        "recollectionString": "Rebuttal",
+        "recollectionSprite": "spr_Rebuttal_Art",
+        "recollectionSummary": "Revenge Volley",
+        "recollectionDescription": "+When hit, the soul shoots a 3x shot gun blast of your current weapon in the direction of the hit."
+    },
 
     "U01": {
         "recollectionString": "Stuck In My Head",
