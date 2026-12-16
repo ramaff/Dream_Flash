@@ -3,10 +3,9 @@ function scr_S06() {
 
 	if global.S[6] > 0 {
 
-	    current_weapon_stats = scr_Setup_Default_Shot_Stats();
 		var pow = 2 + 4 * global.S[6]
 		
-		current_weapon_stats = {
+		var current_weapon_stats = {
 			Shot_Spread: 0,
 			Shot_Accuracy: 360,
 			Shot_Count: 12,

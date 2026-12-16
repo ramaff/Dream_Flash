@@ -10,9 +10,7 @@ function scr_Q01() {
 			exit;	
 		}
 		
-		var _current_weapon_stats = scr_Setup_Default_Shot_Stats();
-		
-		_current_weapon_stats = scr_Setup_Default_Weapon_Stats(_c_wp)
+		var _current_weapon_stats = scr_Setup_Default_Weapon_Stats(_c_wp)
 		scr_Modify_Current_Weapon_Stats(_current_weapon_stats);
 		
 		var _delay = _current_weapon_stats.Delay;

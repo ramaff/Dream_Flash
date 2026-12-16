@@ -17,6 +17,10 @@ if weapon = 1 {
 		}
 	}
 	
+	if sprite_get_height(weapSpr) > 164 {
+			spriteSize = 0.4545;	
+		}
+	
 	draw_sprite_ext(weapSpr,0,x,y,spriteSize,spriteSize,0,c_white,1);
 } else {
 	var itemSpr = spr_Soul_Shot_Art;
@@ -29,6 +33,10 @@ if weapon = 1 {
 			if itemSpr = -1 {
 				itemSpr = spr_Soul_Shot_Art;	
 			}
+		}
+		
+		if sprite_get_height(itemSpr) > 164 {
+			spriteSize = 0.4545;
 		}
 	
 		draw_sprite_ext(itemSpr,0,x,y,spriteSize,spriteSize,0,c_white,1);

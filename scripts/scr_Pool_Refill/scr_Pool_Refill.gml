@@ -98,7 +98,7 @@ function scr_Pool_Refill(pool){
 	}
 	if pool = global.t_item_pool {
 		letter = "T"
-		totalitems = 5;
+		totalitems = 6;
 	}
 	if pool = global.u_item_pool {
 		letter = "U"

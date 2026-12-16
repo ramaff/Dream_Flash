@@ -55,6 +55,7 @@ function scr_Hit_Reactions(_damage_amount, _defense_amount) {
 	scr_XC04();
 	
 	scr_F06(dmg);
+	scr_T06();
 
 	/*if dmg > 2 {
 		var hchance = irandom(smaxhealth);
