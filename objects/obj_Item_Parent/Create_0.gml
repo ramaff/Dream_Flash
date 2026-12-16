@@ -22,7 +22,7 @@ stacks = 1;
 
 scr_Initial_Item_Memory_Get(stacks)
 //event_user(0)
-spriteSize = 0.55;
+spriteSize = 0.6;
 tempNum = 0;
 
 cloud = noone;
