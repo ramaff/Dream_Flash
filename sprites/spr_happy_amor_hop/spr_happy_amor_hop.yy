@@ -1,6 +1,6 @@
 {
   "$GMSprite":"v2",
-  "%Name":"spr_amorphous_agony_v2_minion_hop",
+  "%Name":"spr_happy_amor_hop",
   "bboxMode":0,
   "bbox_bottom":355,
   "bbox_left":208,
@@ -25,7 +25,7 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"c8e37218-d246-427d-a219-ace4463af2d9","blendMode":0,"displayName":"default","isLocked":false,"name":"c8e37218-d246-427d-a219-ace4463af2d9","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"spr_amorphous_agony_v2_minion_hop",
+  "name":"spr_happy_amor_hop",
   "nineSlice":null,
   "origin":4,
   "parent":{
@@ -37,7 +37,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"spr_amorphous_agony_v2_minion_hop",
+    "%Name":"spr_happy_amor_hop",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -61,7 +61,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"spr_amorphous_agony_v2_minion_hop",
+    "name":"spr_happy_amor_hop",
     "playback":1,
     "playbackSpeed":6.0,
     "playbackSpeedType":0,
@@ -73,19 +73,19 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"484f48c1-0524-43ca-a34e-b67ab284f270","path":"sprites/spr_amorphous_agony_v2_minion_hop/spr_amorphous_agony_v2_minion_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"484f48c1-0524-43ca-a34e-b67ab284f270","path":"sprites/spr_happy_amor_hop/spr_happy_amor_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"bc7ad68a-9e93-4c52-a58b-0aae53eab98d","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"593bd29e-c406-475b-9d31-634d39deb3f3","path":"sprites/spr_amorphous_agony_v2_minion_hop/spr_amorphous_agony_v2_minion_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"593bd29e-c406-475b-9d31-634d39deb3f3","path":"sprites/spr_happy_amor_hop/spr_happy_amor_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"b01285c8-9ff3-4ce1-92b3-31ab8f8d12e2","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"18740096-4f1c-4b71-b5f5-0c308688b4ad","path":"sprites/spr_amorphous_agony_v2_minion_hop/spr_amorphous_agony_v2_minion_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"18740096-4f1c-4b71-b5f5-0c308688b4ad","path":"sprites/spr_happy_amor_hop/spr_happy_amor_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"52bd79c7-72c4-4fcc-97b0-0f32aa4d1025","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0f75d593-d1b2-48f9-acf8-2e1fd31b17ca","path":"sprites/spr_amorphous_agony_v2_minion_hop/spr_amorphous_agony_v2_minion_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0f75d593-d1b2-48f9-acf8-2e1fd31b17ca","path":"sprites/spr_happy_amor_hop/spr_happy_amor_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"78568607-bcb0-42c6-a50a-905ce5eeb164","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8fd3f606-2090-40e5-a100-a97192b3c7e9","path":"sprites/spr_amorphous_agony_v2_minion_hop/spr_amorphous_agony_v2_minion_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8fd3f606-2090-40e5-a100-a97192b3c7e9","path":"sprites/spr_happy_amor_hop/spr_happy_amor_hop.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"5d48efcc-f590-4f6f-9028-7107a0e1588f","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],

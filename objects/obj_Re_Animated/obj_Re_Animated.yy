@@ -10,8 +10,8 @@
   "name":"obj_Re_Animated",
   "overriddenProperties":[],
   "parent":{
-    "name":"Feel Minions",
-    "path":"folders/Objects/Bosses/Minions/Feel Minions.yy",
+    "name":"v1",
+    "path":"folders/Objects/Bosses/Minions/Feel Minions/v1.yy",
   },
   "parentObjectId":{
     "name":"obj_Minion_Phase",

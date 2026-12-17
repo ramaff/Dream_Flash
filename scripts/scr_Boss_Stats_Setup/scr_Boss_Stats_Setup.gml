@@ -22,6 +22,7 @@ function scr_Boss_Stats_Setup(_version=1) {
 		
 	boss_height = 0;
 	boss_static_height = 0;
+	jump_delay = 0;
 	if _version = 1 {
 		bossHeight = 0;	
 	}

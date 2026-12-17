@@ -4,6 +4,8 @@ function scr_Boss_Step(version = 1) {
 	//scr_Boss_Status_Step();
 	//scr_Room_Depth(0);
 	
+	jump_delay -= 1
+	
 	if version = 2 {
 		if state = states.jumping || state = states.leaping {
 			if active_attack_duration < 10 and boss_height < 10 {

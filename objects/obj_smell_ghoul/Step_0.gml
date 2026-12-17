@@ -16,8 +16,6 @@ if active_attack = 2 and active_attack_delay < 0 {
 
 if scr_wall_bounce_v2(900, 8) {
 	dash_direction = direction;
-	//x += lengthdir_x(speed * 5, direction)
-	//y += lengthdir_y(speed * 5, direction)
 }
 
 //////////////////////////////////////////////////////////////////////////////////////////
