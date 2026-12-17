@@ -14,7 +14,7 @@ else {
     }
 }
 
-if _changed or music_number == 0{
+if _changed or music_number == 0 {
     var _type = get_current_music_type()
     if main_music != _type{
         main_music = _type

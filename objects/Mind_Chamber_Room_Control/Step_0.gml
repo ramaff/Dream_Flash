@@ -1,6 +1,6 @@
 
 if !scr_Room_Leavable() {
-	global.floor[global.currentroom,0] = "Chamber"	
+	global.floor[global.currentroom,0] = "Boss_Chamber"	
 }
 
 if instance_number(obj_Item_Parent) = 0 and instance_number(obj_Main_Boss_Parent) <= 0 and bossSpawn < 3 {
@@ -29,7 +29,7 @@ if instance_number(obj_Item_Parent) = 0 and instance_number(obj_Main_Boss_Parent
 
 	scr_Boss_Summon(boss,champ,boost,difficulty,0);
 	
-	global.floor[global.currentroom,0] = "Chamber"
+	global.floor[global.currentroom,0] = "Boss_Chamber"
 	
 	bossSpawn += 1;
 	

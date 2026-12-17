@@ -27,12 +27,10 @@ function scr_Room_Change_Actions() {
 	part_particles_clear(global.psystem);
 	//part_system_clear(global.psystem);
 
-	if roomType != "Boss" and roomType != "Super Boss" and roomType != "Chamber" and roomType != "State" {
+	if !variable_struct_exists(NO_SAVE_ROOM, roomType) {
 	    scr_Save();
 	}
 	
 	scr_Mini_Map_Update();
-
-
 
 }

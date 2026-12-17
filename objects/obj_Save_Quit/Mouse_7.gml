@@ -9,7 +9,7 @@ if CURRENT_HEART < 0 {
 
 var rom = global.floor[global.currentroom,0]
 
-if rom != "Boss" and rom != "Super Boss" and rom != "Chamber" and rom != "State" {
+if !variable_struct_exists(NO_SAVE_ROOM, rom) {
     scr_Save();
 }
 
