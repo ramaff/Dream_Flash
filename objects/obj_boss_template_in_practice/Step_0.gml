@@ -9,6 +9,12 @@ scr_Boss_Height_Bob(30, 1, 0);
 // Make boss shape wobble:
 scr_Boss_Wobble("Horizontal", 0.4, 1, 0);
 
+// For hopping bosses that bounce off the borders
+if scr_wall_bounce_delay(jump_delay, 60, undefined, y + boss_height) {
+	jump_delay = 15
+	dash_direction = direction;
+}
+
 //////////////////////////////////////////////////////////////////////////////////////////
 /////////////// Active Attack Prep
 //////////////////////////////////////////////////////////////////////////////////////////
@@ -16,8 +22,7 @@ scr_Boss_Wobble("Horizontal", 0.4, 1, 0);
 if active_attack_delay <= 0 and active_attack_cooldown <= 0 and active_attack_duration <= 0 {
     
 	// Pick a random attack to do
-	active_attack = choose(1, 2, 3);
-	active_attack = 1;
+	active_attack = scr_boss_attack_choose([1, 2], [3])
 	
     if active_attack = 1 {
 		// Setup how many attacks per boss move, delay, etc
@@ -33,6 +38,10 @@ if active_attack_delay <= 0 and active_attack_cooldown <= 0 and active_attack_du
 		scr_Boss_Attack_Time_Setup_v2(50, 30, 1, 30, 30, 10);
 		
 		scr_Boss_Jump_Setup_v2(0, 7 * bossmovespeed, x, y);
+		
+		// Repeat the attack thrice
+		// scr_boss_attack_repeat_set(3)
+		
 		//scr_Boss_Dash_Setup_v2(scr_Soul_Point(), 0, 7 * bossmovespeed);
     }
 	// Minion Spawn Example
@@ -106,9 +115,8 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 /// Active Attack Post
 //////////////////////////////////////////////////////////////////////////////////////////
 
-if active_attack_duration <= 0 { 
-    active_attack = 0;
-}
+// end or repeat attack
+scr_boss_attack_end_check();
 
 /// Boss Sprite Code
 
@@ -119,9 +127,7 @@ scr_Boss_Size_Lerp(0.15);
 if active_attack != 0 {
 	var _hold_frame = 1;
 	scr_Boss_Attack_Sprite_v2(spr_Boss_Template_Attack, _hold_frame, 2, 2, 20);
-	if image_index = _hold_frame {
-		scr_Boss_Wobble("Horizontal", 2, 0.4, 0)	
-	}
+	scr_boss_attack_hold_wobble(_hold_frame)
 } else {
 	sprite_index = spr_Boss_Template;
 }

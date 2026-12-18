@@ -49,18 +49,24 @@ if active_attack_delay <= 0 and pattern_cooldown <= 0 and pattern_count > 0 {
 		scr_Jump_Movement_v2(4);	
 		
 		if pattern_count = 1 {
-			image_index = 3;
 			scr_Boss_Stretch("Horizontal", 0.6)
 			
-			attack_stats.bullet_direction = scr_Boss_Bullet_Direction_Formula(90, 30)
-			attack_stats.bullet_count = 2;
-			attack_stats.bullet_spread = 180;
-		
-			scr_boss_shoot_v2();
+			attack_stats.bullet_type = "obj_damage_pool_v2"
+			attack_stats.bullet_sprite = "spr_damage_pool"
+			attack_stats.bullet_blend = #ff0090
+			attack_stats.bullet_depth = depth + 100;
+			attack_stats.bullet_speed = 0;
 			
-			attack_stats.bullet_speed += bossbulletspeed * 0.3;
+			repeat(3) {
+				attack_stats.bullet_count = 1;
+				attack_stats.boss_xoffset = -25 + random(50);
+				attack_stats.boss_yoffset = -25 + random(50);
+				attack_stats.bullet_life_span = 120 + random(60);
+				attack_stats.bullet_size = (0.3 + random(0.15));
+	
+				scr_boss_shoot_v2();
+			}
 			
-			scr_boss_shoot_v2();
 		}
 	}
 	
@@ -86,9 +92,7 @@ scr_Boss_Size_Lerp(0.15);
 if active_attack != 0 {
 	var _hold_frame = 1;
 	scr_Boss_Attack_Sprite_v2(spr_happy_amor_hop, _hold_frame, 2, 2, 20);
-	if image_index = _hold_frame {
-		scr_Boss_Wobble("Horizontal", 2, 0.25, 0)	
-	}
+	scr_boss_attack_hold_wobble(_hold_frame)
 } else {
 	sprite_index = spr_happy_amor;
 }

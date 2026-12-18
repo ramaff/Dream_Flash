@@ -14,3 +14,4 @@ function scr_Outside_Check_Bool(offset = 256) {
 	return true;
 
 }
+
